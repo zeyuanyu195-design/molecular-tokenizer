@@ -1,0 +1,329 @@
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[Fair-Bench] Mode=full | Device=cuda (NVIDIA GeForce RTX 4090, AMP=torch.bfloat16)
+[Fair-Bench] Loaded 714,866 train molecules in 3.8s
+[Shared-450] Loading cached 450-molecule pools from /root/rivermind-data/mol_warmstart/results/shared_450_pools.json
+[SAFE 450-Mining] Osi top=C1CN([*:1])CCO1 (2.28x) | Dual top=C1=CC([*:2])=NC(N[*:1])=N1 (2.57x)
+GraphDiT Loaded to device: cuda
+[DemoDiff 450-Mining] Osi top=OC[C@H]1OC[C@H](O)[C@@H]1O (2.806x) | Dual top=NC1=NC=CC=N1 (2.494x)
+
+================ PHASE 1: Two-Stage SAFE (15.4M) Track A & Track B ================
+  [TrackA SAFE     | osimertinib_mpo | unconstrained | seed=101] RF450-Top10=0.7538 (HM=0.7879) | Cons-Top10=0.7673 | Valid=97.5% | 21.37s
+  [TrackA SAFE     | osimertinib_mpo | unconstrained | seed=202] RF450-Top10=0.7586 (HM=0.7914) | Cons-Top10=0.7641 | Valid=98.0% | 17.22s
+  [TrackA SAFE     | osimertinib_mpo | unconstrained | seed=303] RF450-Top10=0.7611 (HM=0.7911) | Cons-Top10=0.7705 | Valid=98.0% | 17.55s
+  [TrackA SAFE     | osimertinib_mpo | warm450_k1    | seed=101] RF450-Top10=0.7647 (HM=0.7498) | Cons-Top10=0.7672 | Valid=97.8% | 20.20s
+  [TrackA SAFE     | osimertinib_mpo | warm450_k1    | seed=202] RF450-Top10=0.7680 (HM=0.7550) | Cons-Top10=0.7699 | Valid=97.8% | 19.86s
+  [TrackA SAFE     | osimertinib_mpo | warm450_k1    | seed=303] RF450-Top10=0.7748 (HM=0.7552) | Cons-Top10=0.7746 | Valid=98.2% | 20.08s
+  [TrackA SAFE     | osimertinib_mpo | warm450_k2    | seed=101] RF450-Top10=0.7875 (HM=0.7502) | Cons-Top10=0.7910 | Valid=98.0% | 24.35s
+  [TrackA SAFE     | osimertinib_mpo | warm450_k2    | seed=202] RF450-Top10=0.7906 (HM=0.7489) | Cons-Top10=0.7948 | Valid=98.7% | 23.56s
+  [TrackA SAFE     | osimertinib_mpo | warm450_k2    | seed=303] RF450-Top10=0.7955 (HM=0.7535) | Cons-Top10=0.7965 | Valid=97.7% | 23.49s
+  [TrackB SAFE     | osimertinib_mpo | ref_tier0_no_evo   | s=101] Top1=0.8260 Top10=0.7841 AUC10=0.7581 SA=2.82 | 50.73s
+  [TrackB SAFE     | osimertinib_mpo | ref_tier0_no_evo   | s=202] Top1=0.7982 Top10=0.7899 AUC10=0.7711 SA=3.41 | 50.66s
+  [TrackB SAFE     | osimertinib_mpo | ref_tier0_no_evo   | s=303] Top1=0.8089 Top10=0.7876 AUC10=0.7636 SA=2.82 | 51.59s
+  [TrackB SAFE     | osimertinib_mpo | ref_unconstrained  | s=101] Top1=0.8258 Top10=0.8097 AUC10=0.7712 SA=3.19 | 41.23s
+  [TrackB SAFE     | osimertinib_mpo | ref_unconstrained  | s=202] Top1=0.8157 Top10=0.8071 AUC10=0.7657 SA=2.88 | 42.89s
+  [TrackB SAFE     | osimertinib_mpo | ref_unconstrained  | s=303] Top1=0.8227 Top10=0.8109 AUC10=0.7802 SA=2.53 | 46.59s
+  [TrackB SAFE     | osimertinib_mpo | warm450_unconstrained | s=101] Top1=0.8714 Top10=0.8467 AUC10=0.8159 SA=3.93 | 77.74s
+  [TrackB SAFE     | osimertinib_mpo | warm450_unconstrained | s=202] Top1=0.8775 Top10=0.8483 AUC10=0.8214 SA=3.59 | 75.81s
+  [TrackB SAFE     | osimertinib_mpo | warm450_unconstrained | s=303] Top1=0.8485 Top10=0.8335 AUC10=0.8115 SA=3.78 | 70.77s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k1         | s=101] Top1=0.8665 Top10=0.8398 AUC10=0.8134 SA=3.78 | 75.01s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k1         | s=202] Top1=0.8814 Top10=0.8617 AUC10=0.8300 SA=3.75 | 83.18s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k1         | s=303] Top1=0.8715 Top10=0.8513 AUC10=0.8303 SA=3.71 | 82.84s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k2         | s=101] Top1=0.8750 Top10=0.8646 AUC10=0.8289 SA=3.93 | 69.74s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k2         | s=202] Top1=0.8619 Top10=0.8526 AUC10=0.8287 SA=4.26 | 79.63s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k2         | s=303] Top1=0.8435 Top10=0.8378 AUC10=0.8219 SA=3.87 | 74.17s
+  [TrackB SAFE     | osimertinib_mpo | ref_k1             | s=101] Top1=0.8788 Top10=0.8651 AUC10=0.8265 SA=2.81 | 64.67s
+  [TrackB SAFE     | osimertinib_mpo | ref_k1             | s=202] Top1=0.8519 Top10=0.8363 AUC10=0.8137 SA=2.82 | 47.21s
+  [TrackB SAFE     | osimertinib_mpo | ref_k1             | s=303] Top1=0.8518 Top10=0.8422 AUC10=0.8166 SA=2.71 | 52.76s
+  [TrackB SAFE     | osimertinib_mpo | ref_k2             | s=101] Top1=0.8692 Top10=0.8587 AUC10=0.8313 SA=2.93 | 43.05s
+  [TrackB SAFE     | osimertinib_mpo | ref_k2             | s=202] Top1=0.8555 Top10=0.8493 AUC10=0.8259 SA=2.97 | 48.94s
+  [TrackB SAFE     | osimertinib_mpo | ref_k2             | s=303] Top1=0.8561 Top10=0.8528 AUC10=0.8272 SA=3.20 | 42.77s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k1         | s=101] Top1=0.8728 Top10=0.8576 AUC10=0.8320 SA=2.84 | 73.84s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k1         | s=202] Top1=0.8909 Top10=0.8603 AUC10=0.8396 SA=3.09 | 81.47s
+  [TrackB SAFE     | osimertinib_mpo | warm450_k1         | s=303] Top1=0.8826 Top10=0.8645 AUC10=0.8392 SA=3.22 | 79.81s
+  [TrackB SAFE     | osimertinib_mpo | ref_k1             | s=101] Top1=0.8768 Top10=0.8608 AUC10=0.8381 SA=2.59 | 58.12s
+  [TrackB SAFE     | osimertinib_mpo | ref_k1             | s=202] Top1=0.8644 Top10=0.8570 AUC10=0.8401 SA=2.97 | 41.53s
+  [TrackB SAFE     | osimertinib_mpo | ref_k1             | s=303] Top1=0.8645 Top10=0.8523 AUC10=0.8298 SA=2.78 | 47.35s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | unconstrained | seed=101] RF450-Top10=0.3743 (HM=0.5176) | Cons-Top10=0.3709 | Valid=97.5% | 21.00s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | unconstrained | seed=202] RF450-Top10=0.2906 (HM=0.4318) | Cons-Top10=0.2285 | Valid=98.0% | 17.04s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | unconstrained | seed=303] RF450-Top10=0.4003 (HM=0.5415) | Cons-Top10=0.4003 | Valid=98.0% | 16.64s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | warm450_k1    | seed=101] RF450-Top10=0.6628 (HM=0.6939) | Cons-Top10=0.6624 | Valid=97.4% | 19.95s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | warm450_k1    | seed=202] RF450-Top10=0.6781 (HM=0.7022) | Cons-Top10=0.6781 | Valid=98.7% | 20.00s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | warm450_k1    | seed=303] RF450-Top10=0.6958 (HM=0.7161) | Cons-Top10=0.6932 | Valid=97.9% | 20.52s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | warm450_k2    | seed=101] RF450-Top10=0.6511 (HM=0.6811) | Cons-Top10=0.6475 | Valid=99.1% | 19.79s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | warm450_k2    | seed=202] RF450-Top10=0.5915 (HM=0.6433) | Cons-Top10=0.5997 | Valid=98.7% | 21.78s
+  [TrackA SAFE     | gsk3b_jnk3_mpo | warm450_k2    | seed=303] RF450-Top10=0.6910 (HM=0.6987) | Cons-Top10=0.6892 | Valid=98.3% | 20.84s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_tier0_no_evo   | s=101] Top1=0.5883 Top10=0.4515 AUC10=0.3626 SA=2.54 Quad=1 (Nov=1) | 59.90s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_tier0_no_evo   | s=202] Top1=0.5003 Top10=0.4217 AUC10=0.3330 SA=2.52 Quad=0 (Nov=0) | 59.19s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_tier0_no_evo   | s=303] Top1=0.5550 Top10=0.4610 AUC10=0.3802 SA=2.52 Quad=0 (Nov=0) | 60.16s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_unconstrained  | s=101] Top1=0.7837 Top10=0.7519 AUC10=0.6247 SA=2.22 Quad=105 (Nov=38) | 46.13s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_unconstrained  | s=202] Top1=0.8062 Top10=0.7403 AUC10=0.5292 SA=2.45 Quad=31 (Nov=13) | 55.29s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_unconstrained  | s=303] Top1=0.8082 Top10=0.7651 AUC10=0.6385 SA=2.48 Quad=108 (Nov=69) | 55.47s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_unconstrained | s=101] Top1=0.7990 Top10=0.7767 AUC10=0.7335 SA=2.43 Quad=84 (Nov=28) | 48.43s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_unconstrained | s=202] Top1=0.8544 Top10=0.7655 AUC10=0.7043 SA=2.56 Quad=65 (Nov=30) | 51.38s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_unconstrained | s=303] Top1=0.7697 Top10=0.7514 AUC10=0.6738 SA=2.40 Quad=75 (Nov=26) | 57.75s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_k1         | s=101] Top1=0.7994 Top10=0.7661 AUC10=0.7046 SA=2.45 Quad=109 (Nov=51) | 56.11s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_k1         | s=202] Top1=0.8293 Top10=0.7821 AUC10=0.6823 SA=2.61 Quad=88 (Nov=46) | 58.44s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_k1         | s=303] Top1=0.8293 Top10=0.7992 AUC10=0.7447 SA=2.63 Quad=71 (Nov=31) | 54.60s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_k2         | s=101] Top1=0.8031 Top10=0.7456 AUC10=0.6609 SA=2.77 Quad=117 (Nov=77) | 63.63s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_k2         | s=202] Top1=0.7318 Top10=0.7077 AUC10=0.6536 SA=2.75 Quad=70 (Nov=64) | 65.18s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | warm450_k2         | s=303] Top1=0.7594 Top10=0.7354 AUC10=0.6613 SA=2.56 Quad=129 (Nov=95) | 61.02s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_k1             | s=101] Top1=0.9073 Top10=0.8326 AUC10=0.7577 SA=2.12 Quad=228 (Nov=108) | 56.54s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_k1             | s=202] Top1=0.9073 Top10=0.8553 AUC10=0.7563 SA=2.18 Quad=273 (Nov=114) | 56.79s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_k1             | s=303] Top1=0.9073 Top10=0.8483 AUC10=0.7817 SA=2.26 Quad=189 (Nov=67) | 50.73s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_k2             | s=101] Top1=0.7547 Top10=0.7272 AUC10=0.6656 SA=2.77 Quad=149 (Nov=138) | 48.07s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_k2             | s=202] Top1=0.8585 Top10=0.8024 AUC10=0.7158 SA=3.34 Quad=223 (Nov=71) | 50.57s
+  [TrackB SAFE     | gsk3b_jnk3_mpo | ref_k2             | s=303] Top1=0.7560 Top10=0.7195 AUC10=0.6541 SA=2.86 Quad=173 (Nov=149) | 45.03s
+
+================ PHASE 2: DemoDiff-0.7B (739.6M) Track A One-Shot ================
+[LowRank-Verify] Exact algebraic identity max |diff|: prob_X=3.33e-04, prob_E=2.50e-01
+[LowRank-Verify] Falling back to dense step fn!
+=== RESUMING WITH LOW-RANK GPU + 6-CORE CPU DECODE ===
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[Fair-Bench] Mode=full | Device=cuda (NVIDIA GeForce RTX 4090, AMP=torch.bfloat16)
+[Fair-Bench] Loaded 714,866 train molecules in 3.8s
+[Shared-450] Loading cached 450-molecule pools from /root/rivermind-data/mol_warmstart/results/shared_450_pools.json
+[SAFE 450-Mining] Osi top=C1CN([*:1])CCO1 (2.28x) | Dual top=C1=CC([*:2])=NC(N[*:1])=N1 (2.57x)
+GraphDiT Loaded to device: cuda
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[DemoDiff 450-Mining] Osi top=OC[C@H]1OC[C@H](O)[C@@H]1O (2.806x) | Dual top=NC1=NC=CC=N1 (2.494x)
+
+================ PHASE 1: Two-Stage SAFE (15.4M) Track A & Track B ================
+
+================ PHASE 2: DemoDiff-0.7B (739.6M) Track A One-Shot ================
+[LowRank-Verify] Exact algebraic identity max |diff|: prob_X=4.18e-06, prob_E=3.58e-07
+  [TrackA DemoDiff | osimertinib_mpo | vanilla_icl | seed=101] Cons-Top10=0.7596 (HM=0.7867) | RF450-Top10=0.7595 | Valid=18.2% Single=13.0% | 2641.3s
+=== RESUMING WITH EXACT POS-VERIFIED LOW-RANK + TRACK-B FIRST ===
+/opt/conda/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[Fair-Bench] Mode=full | Device=cuda (NVIDIA GeForce RTX 4090, AMP=torch.bfloat16)
+[Fair-Bench] Loaded 714,866 train molecules in 4.6s
+[Shared-450] Loading cached 450-molecule pools from /root/rivermind-data/mol_warmstart/results/shared_450_pools.json
+[SAFE 450-Mining] Osi top=C1CN([*:1])CCO1 (2.28x) | Dual top=C1=CC([*:2])=NC(N[*:1])=N1 (2.57x)
+GraphDiT Loaded to device: cuda
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/opt/conda/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[DemoDiff 450-Mining] Osi top=OC[C@H]1OC[C@H](O)[C@@H]1O (2.806x) | Dual top=NC1=NC=CC=N1 (2.494x)
+
+================ PHASE 1: Two-Stage SAFE (15.4M) Track A & Track B ================
+
+================ PHASE 2: DemoDiff-0.7B (739.6M) Track B Warm-Start Loop ================
+[LowRank-Verify] Exact algebraic identity max |diff|: prob_X=4.45e-06, prob_E=3.58e-07, prob_pos=7.38e-05
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R1/10 (eval=92, raw=320, valid=28.7%) | Top1=0.3452 Top10=0.2434 | QuadHits=0 | 83.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R2/10 (eval=177, raw=640, valid=27.7%) | Top1=0.3533 Top10=0.2833 | QuadHits=0 | 167.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R3/10 (eval=260, raw=960, valid=27.1%) | Top1=0.3711 Top10=0.3098 | QuadHits=0 | 247.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R4/10 (eval=343, raw=1280, valid=26.8%) | Top1=0.3711 Top10=0.3306 | QuadHits=0 | 328.3s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R5/10 (eval=423, raw=1600, valid=26.4%) | Top1=0.6870 Top10=0.3945 | QuadHits=1 | 407.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R6/10 (eval=504, raw=1920, valid=26.2%) | Top1=0.6870 Top10=0.4312 | QuadHits=2 | 486.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R7/10 (eval=588, raw=2240, valid=26.2%) | Top1=0.6870 Top10=0.4380 | QuadHits=2 | 565.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R8/10 (eval=678, raw=2560, valid=26.5%) | Top1=0.7894 Top10=0.4890 | QuadHits=3 | 646.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R9/10 (eval=754, raw=2880, valid=26.2%) | Top1=0.7894 Top10=0.5385 | QuadHits=3 | 725.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=101] R10/10 (eval=839, raw=3200, valid=26.2%) | Top1=0.7894 Top10=0.5385 | QuadHits=3 | 803.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R1/10 (eval=94, raw=320, valid=29.4%) | Top1=0.6550 Top10=0.3623 | QuadHits=1 | 80.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R2/10 (eval=171, raw=640, valid=26.7%) | Top1=0.6550 Top10=0.4077 | QuadHits=1 | 157.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R3/10 (eval=263, raw=960, valid=27.4%) | Top1=0.6550 Top10=0.4316 | QuadHits=1 | 236.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R4/10 (eval=352, raw=1280, valid=27.5%) | Top1=0.6550 Top10=0.4321 | QuadHits=1 | 315.3s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R5/10 (eval=430, raw=1600, valid=26.9%) | Top1=0.6550 Top10=0.4350 | QuadHits=1 | 396.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R6/10 (eval=508, raw=1920, valid=26.5%) | Top1=0.6550 Top10=0.4538 | QuadHits=1 | 466.5s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R7/10 (eval=608, raw=2240, valid=27.1%) | Top1=0.6550 Top10=0.4664 | QuadHits=1 | 551.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R8/10 (eval=690, raw=2560, valid=27.0%) | Top1=0.6550 Top10=0.4712 | QuadHits=1 | 638.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R9/10 (eval=787, raw=2880, valid=27.3%) | Top1=0.6550 Top10=0.4815 | QuadHits=1 | 725.0s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=202] R10/10 (eval=878, raw=3200, valid=27.4%) | Top1=0.6550 Top10=0.4832 | QuadHits=1 | 812.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R1/10 (eval=89, raw=320, valid=27.8%) | Top1=0.4408 Top10=0.2057 | QuadHits=0 | 88.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R2/10 (eval=196, raw=640, valid=30.6%) | Top1=0.5592 Top10=0.3009 | QuadHits=0 | 168.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R3/10 (eval=284, raw=960, valid=29.6%) | Top1=0.6305 Top10=0.3876 | QuadHits=1 | 247.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R4/10 (eval=369, raw=1280, valid=28.8%) | Top1=0.6305 Top10=0.4063 | QuadHits=1 | 323.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R5/10 (eval=465, raw=1600, valid=29.1%) | Top1=0.6305 Top10=0.4472 | QuadHits=1 | 417.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R6/10 (eval=530, raw=1920, valid=27.6%) | Top1=0.6305 Top10=0.4661 | QuadHits=1 | 511.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R7/10 (eval=623, raw=2240, valid=27.8%) | Top1=0.6305 Top10=0.4791 | QuadHits=1 | 606.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R8/10 (eval=705, raw=2560, valid=27.5%) | Top1=0.6305 Top10=0.4791 | QuadHits=1 | 702.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R9/10 (eval=796, raw=2880, valid=27.6%) | Top1=0.6305 Top10=0.4791 | QuadHits=1 | 798.5s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_vanilla_icl | s=303] R10/10 (eval=869, raw=3200, valid=27.2%) | Top1=0.6305 Top10=0.4791 | QuadHits=1 | 894.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R1/10 (eval=68, raw=320, valid=21.2%) | Top1=0.7256 Top10=0.2121 | QuadHits=1 | 94.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R2/10 (eval=131, raw=640, valid=20.5%) | Top1=0.7256 Top10=0.3820 | QuadHits=2 | 188.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R3/10 (eval=208, raw=960, valid=21.7%) | Top1=0.7256 Top10=0.4130 | QuadHits=2 | 282.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R4/10 (eval=274, raw=1280, valid=21.4%) | Top1=0.7256 Top10=0.4544 | QuadHits=3 | 363.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R5/10 (eval=339, raw=1600, valid=21.2%) | Top1=0.7256 Top10=0.4614 | QuadHits=3 | 453.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R6/10 (eval=425, raw=1920, valid=22.1%) | Top1=0.7256 Top10=0.4828 | QuadHits=3 | 532.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R7/10 (eval=495, raw=2240, valid=22.1%) | Top1=0.7256 Top10=0.5065 | QuadHits=3 | 619.5s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R8/10 (eval=571, raw=2560, valid=22.3%) | Top1=0.7256 Top10=0.5174 | QuadHits=3 | 709.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R9/10 (eval=637, raw=2880, valid=22.1%) | Top1=0.7256 Top10=0.5174 | QuadHits=3 | 801.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=101] R10/10 (eval=695, raw=3200, valid=21.7%) | Top1=0.7256 Top10=0.5174 | QuadHits=3 | 891.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R1/10 (eval=61, raw=320, valid=19.1%) | Top1=0.4833 Top10=0.2195 | QuadHits=0 | 90.3s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R2/10 (eval=118, raw=640, valid=18.4%) | Top1=0.6740 Top10=0.3218 | QuadHits=1 | 180.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R3/10 (eval=169, raw=960, valid=17.6%) | Top1=0.6776 Top10=0.4113 | QuadHits=2 | 270.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R4/10 (eval=226, raw=1280, valid=17.7%) | Top1=0.6776 Top10=0.4457 | QuadHits=2 | 360.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R5/10 (eval=290, raw=1600, valid=18.1%) | Top1=0.6907 Top10=0.4810 | QuadHits=3 | 451.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R6/10 (eval=343, raw=1920, valid=17.9%) | Top1=0.6907 Top10=0.5118 | QuadHits=3 | 528.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R7/10 (eval=415, raw=2240, valid=18.5%) | Top1=0.6907 Top10=0.5149 | QuadHits=3 | 617.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R8/10 (eval=481, raw=2560, valid=18.8%) | Top1=0.6907 Top10=0.5232 | QuadHits=3 | 696.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R9/10 (eval=540, raw=2880, valid=18.8%) | Top1=0.6961 Top10=0.5548 | QuadHits=4 | 792.5s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=202] R10/10 (eval=608, raw=3200, valid=19.0%) | Top1=0.6961 Top10=0.5548 | QuadHits=4 | 887.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R1/10 (eval=53, raw=320, valid=16.6%) | Top1=0.3937 Top10=0.1191 | QuadHits=0 | 96.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R2/10 (eval=104, raw=640, valid=16.2%) | Top1=0.4299 Top10=0.2644 | QuadHits=0 | 192.0s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R3/10 (eval=160, raw=960, valid=16.7%) | Top1=0.6971 Top10=0.4209 | QuadHits=1 | 287.0s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R4/10 (eval=220, raw=1280, valid=17.2%) | Top1=0.6971 Top10=0.5053 | QuadHits=2 | 382.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R5/10 (eval=293, raw=1600, valid=18.3%) | Top1=0.6971 Top10=0.5539 | QuadHits=2 | 477.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R6/10 (eval=360, raw=1920, valid=18.8%) | Top1=0.6971 Top10=0.5627 | QuadHits=2 | 574.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R7/10 (eval=430, raw=2240, valid=19.2%) | Top1=0.6971 Top10=0.5774 | QuadHits=2 | 653.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R8/10 (eval=486, raw=2560, valid=19.0%) | Top1=0.6971 Top10=0.5774 | QuadHits=2 | 740.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R9/10 (eval=554, raw=2880, valid=19.2%) | Top1=0.7256 Top10=0.6091 | QuadHits=3 | 827.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k1_remask | s=303] R10/10 (eval=624, raw=3200, valid=19.5%) | Top1=0.7256 Top10=0.6091 | QuadHits=3 | 915.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R1/10 (eval=50, raw=320, valid=15.6%) | Top1=0.6336 Top10=0.1946 | QuadHits=1 | 86.3s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R2/10 (eval=97, raw=640, valid=15.2%) | Top1=0.6336 Top10=0.3115 | QuadHits=1 | 170.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R3/10 (eval=150, raw=960, valid=15.6%) | Top1=0.6336 Top10=0.3589 | QuadHits=1 | 249.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R4/10 (eval=186, raw=1280, valid=14.5%) | Top1=0.6336 Top10=0.3746 | QuadHits=1 | 329.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R5/10 (eval=237, raw=1600, valid=14.8%) | Top1=0.6336 Top10=0.3920 | QuadHits=1 | 401.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R6/10 (eval=287, raw=1920, valid=14.9%) | Top1=0.6336 Top10=0.4047 | QuadHits=1 | 481.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R7/10 (eval=333, raw=2240, valid=14.9%) | Top1=0.6336 Top10=0.4047 | QuadHits=1 | 562.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R8/10 (eval=380, raw=2560, valid=14.8%) | Top1=0.6336 Top10=0.4180 | QuadHits=1 | 644.0s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R9/10 (eval=413, raw=2880, valid=14.3%) | Top1=0.6336 Top10=0.4182 | QuadHits=1 | 724.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=101] R10/10 (eval=461, raw=3200, valid=14.4%) | Top1=0.6336 Top10=0.4373 | QuadHits=1 | 805.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R1/10 (eval=50, raw=320, valid=15.6%) | Top1=0.3857 Top10=0.1155 | QuadHits=0 | 81.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R2/10 (eval=99, raw=640, valid=15.5%) | Top1=0.3857 Top10=0.1708 | QuadHits=0 | 163.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R3/10 (eval=155, raw=960, valid=16.1%) | Top1=0.4363 Top10=0.2730 | QuadHits=0 | 244.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R4/10 (eval=197, raw=1280, valid=15.4%) | Top1=0.4363 Top10=0.3056 | QuadHits=0 | 326.3s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R5/10 (eval=245, raw=1600, valid=15.3%) | Top1=0.4363 Top10=0.3302 | QuadHits=0 | 407.8s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R6/10 (eval=304, raw=1920, valid=15.8%) | Top1=0.4363 Top10=0.3450 | QuadHits=0 | 489.0s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R7/10 (eval=340, raw=2240, valid=15.2%) | Top1=0.6660 Top10=0.3879 | QuadHits=0 | 571.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R8/10 (eval=389, raw=2560, valid=15.2%) | Top1=0.6660 Top10=0.4007 | QuadHits=0 | 652.3s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R9/10 (eval=437, raw=2880, valid=15.2%) | Top1=0.6660 Top10=0.4007 | QuadHits=0 | 733.7s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=202] R10/10 (eval=483, raw=3200, valid=15.1%) | Top1=0.6660 Top10=0.4029 | QuadHits=0 | 815.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R1/10 (eval=64, raw=320, valid=20.0%) | Top1=0.6280 Top10=0.3306 | QuadHits=1 | 81.1s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R2/10 (eval=107, raw=640, valid=16.7%) | Top1=0.6280 Top10=0.4161 | QuadHits=2 | 149.5s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R3/10 (eval=159, raw=960, valid=16.6%) | Top1=0.6280 Top10=0.4808 | QuadHits=4 | 202.6s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R4/10 (eval=210, raw=1280, valid=16.4%) | Top1=0.6280 Top10=0.4852 | QuadHits=4 | 256.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R5/10 (eval=264, raw=1600, valid=16.5%) | Top1=0.6280 Top10=0.4912 | QuadHits=4 | 360.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R6/10 (eval=310, raw=1920, valid=16.1%) | Top1=0.6280 Top10=0.5055 | QuadHits=4 | 473.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R7/10 (eval=364, raw=2240, valid=16.2%) | Top1=0.6280 Top10=0.5205 | QuadHits=4 | 587.4s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R8/10 (eval=410, raw=2560, valid=16.0%) | Top1=0.6280 Top10=0.5319 | QuadHits=4 | 698.2s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R9/10 (eval=466, raw=2880, valid=16.2%) | Top1=0.6280 Top10=0.5348 | QuadHits=4 | 811.9s
+  [TrackB DemoDiff | gsk3b_jnk3_mpo | warm450_k2_remask | s=303] R10/10 (eval=517, raw=3200, valid=16.2%) | Top1=0.6326 Top10=0.5609 | QuadHits=5 | 927.0s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R1/10 (eval=109, raw=320, valid=34.1%) | Top1=0.7809 Top10=0.7068 | 113.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R2/10 (eval=204, raw=640, valid=31.9%) | Top1=0.7809 Top10=0.7212 | 224.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R3/10 (eval=290, raw=960, valid=30.2%) | Top1=0.7809 Top10=0.7229 | 336.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R4/10 (eval=395, raw=1280, valid=30.9%) | Top1=0.7809 Top10=0.7243 | 450.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R5/10 (eval=500, raw=1600, valid=31.2%) | Top1=0.7809 Top10=0.7304 | 563.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R6/10 (eval=593, raw=1920, valid=30.9%) | Top1=0.7809 Top10=0.7390 | 673.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R7/10 (eval=700, raw=2240, valid=31.2%) | Top1=0.7809 Top10=0.7443 | 786.1s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R8/10 (eval=816, raw=2560, valid=31.9%) | Top1=0.7809 Top10=0.7505 | 898.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R9/10 (eval=899, raw=2880, valid=31.2%) | Top1=0.7825 Top10=0.7589 | 1011.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=101] R10/10 (eval=1006, raw=3200, valid=31.4%) | Top1=0.7825 Top10=0.7638 | 1121.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R1/10 (eval=100, raw=320, valid=31.2%) | Top1=0.7212 Top10=0.5176 | 112.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R2/10 (eval=193, raw=640, valid=30.2%) | Top1=0.7945 Top10=0.7375 | 225.0s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R3/10 (eval=300, raw=960, valid=31.2%) | Top1=0.7945 Top10=0.7501 | 336.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R4/10 (eval=395, raw=1280, valid=30.9%) | Top1=0.7945 Top10=0.7517 | 449.1s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R5/10 (eval=508, raw=1600, valid=31.8%) | Top1=0.7945 Top10=0.7524 | 561.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R6/10 (eval=602, raw=1920, valid=31.4%) | Top1=0.7945 Top10=0.7578 | 674.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R7/10 (eval=713, raw=2240, valid=31.8%) | Top1=0.7945 Top10=0.7663 | 784.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R8/10 (eval=822, raw=2560, valid=32.1%) | Top1=0.7945 Top10=0.7679 | 897.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R9/10 (eval=937, raw=2880, valid=32.5%) | Top1=0.7945 Top10=0.7679 | 1010.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=202] R10/10 (eval=1032, raw=3200, valid=32.2%) | Top1=0.7945 Top10=0.7683 | 1123.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R1/10 (eval=104, raw=320, valid=32.5%) | Top1=0.7641 Top10=0.7288 | 110.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R2/10 (eval=218, raw=640, valid=34.1%) | Top1=0.7783 Top10=0.7567 | 223.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R3/10 (eval=325, raw=960, valid=33.9%) | Top1=0.7855 Top10=0.7622 | 336.0s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R4/10 (eval=419, raw=1280, valid=32.7%) | Top1=0.7855 Top10=0.7635 | 448.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R5/10 (eval=520, raw=1600, valid=32.5%) | Top1=0.7855 Top10=0.7635 | 558.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R6/10 (eval=624, raw=1920, valid=32.5%) | Top1=0.7855 Top10=0.7644 | 670.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R7/10 (eval=736, raw=2240, valid=32.9%) | Top1=0.7855 Top10=0.7664 | 783.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R8/10 (eval=834, raw=2560, valid=32.6%) | Top1=0.7855 Top10=0.7664 | 894.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R9/10 (eval=940, raw=2880, valid=32.6%) | Top1=0.7855 Top10=0.7664 | 1007.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_vanilla_icl | s=303] R10/10 (eval=1036, raw=3200, valid=32.4%) | Top1=0.7855 Top10=0.7664 | 1120.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R1/10 (eval=83, raw=320, valid=25.9%) | Top1=0.7477 Top10=0.7132 | 113.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R2/10 (eval=132, raw=640, valid=20.6%) | Top1=0.7477 Top10=0.7275 | 224.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R3/10 (eval=198, raw=960, valid=20.6%) | Top1=0.7778 Top10=0.7491 | 338.0s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R4/10 (eval=266, raw=1280, valid=20.8%) | Top1=0.7870 Top10=0.7582 | 451.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R5/10 (eval=338, raw=1600, valid=21.1%) | Top1=0.7870 Top10=0.7582 | 565.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R6/10 (eval=420, raw=1920, valid=21.9%) | Top1=0.7938 Top10=0.7691 | 676.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R7/10 (eval=494, raw=2240, valid=22.1%) | Top1=0.7938 Top10=0.7720 | 790.1s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R8/10 (eval=566, raw=2560, valid=22.1%) | Top1=0.7938 Top10=0.7724 | 904.0s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R9/10 (eval=625, raw=2880, valid=21.7%) | Top1=0.7938 Top10=0.7724 | 1017.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=101] R10/10 (eval=686, raw=3200, valid=21.4%) | Top1=0.7938 Top10=0.7724 | 1131.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R1/10 (eval=77, raw=320, valid=24.1%) | Top1=0.7897 Top10=0.7435 | 113.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R2/10 (eval=133, raw=640, valid=20.8%) | Top1=0.7897 Top10=0.7559 | 227.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R3/10 (eval=198, raw=960, valid=20.6%) | Top1=0.8179 Top10=0.7710 | 338.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R4/10 (eval=252, raw=1280, valid=19.7%) | Top1=0.8179 Top10=0.7758 | 451.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R5/10 (eval=308, raw=1600, valid=19.2%) | Top1=0.8179 Top10=0.7816 | 565.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R6/10 (eval=381, raw=1920, valid=19.8%) | Top1=0.8179 Top10=0.7875 | 679.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R7/10 (eval=448, raw=2240, valid=20.0%) | Top1=0.8179 Top10=0.7875 | 791.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R8/10 (eval=513, raw=2560, valid=20.0%) | Top1=0.8179 Top10=0.7907 | 905.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R9/10 (eval=574, raw=2880, valid=19.9%) | Top1=0.8179 Top10=0.7907 | 1018.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=202] R10/10 (eval=632, raw=3200, valid=19.8%) | Top1=0.8179 Top10=0.7915 | 1132.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R1/10 (eval=77, raw=320, valid=24.1%) | Top1=0.8034 Top10=0.7494 | 111.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R2/10 (eval=142, raw=640, valid=22.2%) | Top1=0.8034 Top10=0.7587 | 225.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R3/10 (eval=217, raw=960, valid=22.6%) | Top1=0.8034 Top10=0.7596 | 339.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R4/10 (eval=291, raw=1280, valid=22.7%) | Top1=0.8034 Top10=0.7676 | 450.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R5/10 (eval=354, raw=1600, valid=22.1%) | Top1=0.8034 Top10=0.7748 | 564.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R6/10 (eval=422, raw=1920, valid=22.0%) | Top1=0.8034 Top10=0.7778 | 677.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R7/10 (eval=487, raw=2240, valid=21.7%) | Top1=0.8034 Top10=0.7788 | 791.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R8/10 (eval=555, raw=2560, valid=21.7%) | Top1=0.8034 Top10=0.7788 | 901.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R9/10 (eval=627, raw=2880, valid=21.8%) | Top1=0.8034 Top10=0.7811 | 1015.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k1_remask | s=303] R10/10 (eval=704, raw=3200, valid=22.0%) | Top1=0.8034 Top10=0.7811 | 1128.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R1/10 (eval=73, raw=320, valid=22.8%) | Top1=0.7767 Top10=0.7225 | 113.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R2/10 (eval=126, raw=640, valid=19.7%) | Top1=0.7774 Top10=0.7604 | 224.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R3/10 (eval=183, raw=960, valid=19.1%) | Top1=0.7774 Top10=0.7623 | 337.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R4/10 (eval=240, raw=1280, valid=18.8%) | Top1=0.8363 Top10=0.7777 | 451.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R5/10 (eval=301, raw=1600, valid=18.8%) | Top1=0.8363 Top10=0.7829 | 563.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R6/10 (eval=350, raw=1920, valid=18.2%) | Top1=0.8363 Top10=0.7833 | 677.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R7/10 (eval=411, raw=2240, valid=18.3%) | Top1=0.8363 Top10=0.7881 | 791.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R8/10 (eval=468, raw=2560, valid=18.3%) | Top1=0.8363 Top10=0.7890 | 905.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R9/10 (eval=527, raw=2880, valid=18.3%) | Top1=0.8363 Top10=0.7911 | 1016.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=101] R10/10 (eval=582, raw=3200, valid=18.2%) | Top1=0.8363 Top10=0.7925 | 1130.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R1/10 (eval=69, raw=320, valid=21.6%) | Top1=0.7645 Top10=0.7350 | 114.1s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R2/10 (eval=132, raw=640, valid=20.6%) | Top1=0.7645 Top10=0.7483 | 229.0s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R3/10 (eval=191, raw=960, valid=19.9%) | Top1=0.7760 Top10=0.7585 | 340.1s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R4/10 (eval=236, raw=1280, valid=18.4%) | Top1=0.7760 Top10=0.7609 | 453.6s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R5/10 (eval=294, raw=1600, valid=18.4%) | Top1=0.7760 Top10=0.7612 | 567.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R6/10 (eval=354, raw=1920, valid=18.4%) | Top1=0.7760 Top10=0.7624 | 680.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R7/10 (eval=417, raw=2240, valid=18.6%) | Top1=0.7845 Top10=0.7663 | 794.1s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R8/10 (eval=473, raw=2560, valid=18.5%) | Top1=0.7882 Top10=0.7745 | 907.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R9/10 (eval=541, raw=2880, valid=18.8%) | Top1=0.7882 Top10=0.7751 | 1022.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=202] R10/10 (eval=589, raw=3200, valid=18.4%) | Top1=0.7882 Top10=0.7757 | 1134.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R1/10 (eval=65, raw=320, valid=20.3%) | Top1=0.7633 Top10=0.7264 | 114.7s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R2/10 (eval=117, raw=640, valid=18.3%) | Top1=0.7633 Top10=0.7486 | 229.8s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R3/10 (eval=177, raw=960, valid=18.4%) | Top1=0.7815 Top10=0.7620 | 344.1s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R4/10 (eval=233, raw=1280, valid=18.2%) | Top1=0.7841 Top10=0.7692 | 454.9s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R5/10 (eval=286, raw=1600, valid=17.9%) | Top1=0.7841 Top10=0.7719 | 568.5s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R6/10 (eval=354, raw=1920, valid=18.4%) | Top1=0.7841 Top10=0.7734 | 682.2s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R7/10 (eval=399, raw=2240, valid=17.8%) | Top1=0.7841 Top10=0.7760 | 795.4s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R8/10 (eval=461, raw=2560, valid=18.0%) | Top1=0.7841 Top10=0.7760 | 907.0s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R9/10 (eval=521, raw=2880, valid=18.1%) | Top1=0.7869 Top10=0.7779 | 1020.3s
+  [TrackB DemoDiff | osimertinib_mpo | warm450_k2_remask | s=303] R10/10 (eval=570, raw=3200, valid=17.8%) | Top1=0.7871 Top10=0.7802 | 1133.6s
+
+================ PHASE 3: DemoDiff-0.7B (739.6M) Track A One-Shot ================
+  [TrackA DemoDiff | osimertinib_mpo | vanilla_icl | seed=101] Cons-Top10=0.7400 (HM=0.7829) | RF450-Top10=0.7566 | Valid=32.0% Single=10.9% | 1375.2s
+  [TrackA DemoDiff | osimertinib_mpo | vanilla_icl | seed=202] Cons-Top10=0.7390 (HM=0.7833) | RF450-Top10=0.7502 | Valid=31.4% Single=10.9% | 1372.5s
+  [TrackA DemoDiff | osimertinib_mpo | vanilla_icl | seed=303] Cons-Top10=0.7252 (HM=0.7779) | RF450-Top10=0.7502 | Valid=31.8% Single=10.4% | 1375.8s
+  [TrackA DemoDiff | osimertinib_mpo | warm450_k1 | seed=101] Cons-Top10=0.7545 (HM=0.7852) | RF450-Top10=0.7725 | Valid=30.2% Single=8.3% | 1691.9s
+  [TrackA DemoDiff | osimertinib_mpo | warm450_k1 | seed=202] Cons-Top10=0.7592 (HM=0.7945) | RF450-Top10=0.7539 | Valid=30.0% Single=8.5% | 1232.2s
+  [TrackA DemoDiff | osimertinib_mpo | warm450_k1 | seed=303] Cons-Top10=0.7706 (HM=0.7972) | RF450-Top10=0.7720 | Valid=30.9% Single=8.4% | 1197.3s
+  [TrackA DemoDiff | gsk3b_jnk3_mpo | vanilla_icl | seed=101] Cons-Top10=0.5369 (HM=0.6227) | RF450-Top10=0.5396 | Valid=25.7% Single=7.6% | 1481.2s
+  [TrackA DemoDiff | gsk3b_jnk3_mpo | vanilla_icl | seed=202] Cons-Top10=0.6208 (HM=0.6694) | RF450-Top10=0.6738 | Valid=28.2% Single=8.6% | 1589.7s
+  [TrackA DemoDiff | gsk3b_jnk3_mpo | vanilla_icl | seed=303] Cons-Top10=0.5164 (HM=0.5992) | RF450-Top10=0.5549 | Valid=26.6% Single=8.1% | 1647.0s
+  [TrackA DemoDiff | gsk3b_jnk3_mpo | warm450_k1 | seed=101] Cons-Top10=0.4077 (HM=0.5341) | RF450-Top10=0.4077 | Valid=25.4% Single=5.9% | 1286.4s
+  [TrackA DemoDiff | gsk3b_jnk3_mpo | warm450_k1 | seed=202] Cons-Top10=0.3945 (HM=0.5218) | RF450-Top10=0.3954 | Valid=25.7% Single=6.4% | 784.1s
+  [TrackA DemoDiff | gsk3b_jnk3_mpo | warm450_k1 | seed=303] Cons-Top10=0.3894 (HM=0.5158) | RF450-Top10=0.3894 | Valid=25.4% Single=5.9% | 802.1s
+
+[Fair-Bench] ALL BENCHMARKS COMPLETE! Saved to /root/rivermind-data/mol_warmstart/results/warmstart_4090_report.json

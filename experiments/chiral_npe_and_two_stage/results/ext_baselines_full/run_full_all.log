@@ -1,0 +1,28 @@
+[Ext-Baselines] Mode=full | Phase=all | Device=cuda (NVIDIA GeForce RTX 4090)
+[Ext-Baselines] Loaded splits (714,866 train / 89,792 test) in 11.8s
+[Ext-Baselines] Prepared 400 aligned SAFE multi-motif items and 400 chiral 2A items
+[Scenario 4 GraphGA | osimertinib_mpo] Top10=0.8804+/-0.0093 | SA=3.62 | Single=100.0%
+[Scenario 4 GraphGA | perindopril_mpo] Top10=0.6179+/-0.0162 | SA=4.08 | Single=100.0%
+[Scenario 4 GraphGA | gsk3b_jnk3_mpo] Top10=0.8022+/-0.0095 | SA=2.30 | Single=100.0% | QuadHits=317.0 (UniqScaf=172.7, NovScaf=111.0)
+[Scenario 4 REINVENT4 | osimertinib_mpo] Top10=0.8278+/-0.0048 | SA=2.71 | Single=82.9%
+[Scenario 4 REINVENT4 | perindopril_mpo] Top10=0.5679+/-0.0236 | SA=3.01 | Single=89.0%
+[Scenario 4 REINVENT4 | gsk3b_jnk3_mpo] Top10=0.8111+/-0.0027 | SA=2.21 | Single=91.3% | QuadHits=438.3 (UniqScaf=92.7, NovScaf=45.0)
+/opt/conda/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+[Scenario 1 SAFE-GPT 87M] DeNovo StrictSingle=94.30% (AnyValid=99.93%) SA=3.32 | Inpaint k=1/2/3=83.8%/0.8%/0.0% | SwapGap=0.78%
+[Scenario 1 NV-GenMol-v2 89M] DeNovo StrictSingle=98.77% (AnyValid=100.00%) SA=2.49 | Inpaint k=1/2/3=78.8%/72.5%/57.8% | SwapGap=10.33%
+[Scenario 2 NV-GenMol-v2 89M | r_albuterol_chiral_mpo] Top10=0.5584+/-0.0107 | ActiveEnantiomerPref=50.0%
+[Scenario 2 NV-GenMol-v2 89M | s_escitalopram_chiral_mpo] Top10=0.6908+/-0.0046 | ActiveEnantiomerPref=50.0%
+[Scenario 3 NV-GenMol-v2 89M OneShot | osimertinib_mpo] Top10=0.7963+/-0.0014 | Single=94.9%
+[Scenario 3 NV-GenMol-v2 89M OneShot | perindopril_mpo] Top10=0.5846+/-0.0042 | Single=95.2%
+[Scenario 3 NV-GenMol-v2 89M OneShot | gsk3b_jnk3_mpo] Top10=0.6994+/-0.0054 | Single=95.0%
+GraphDiT Loaded to device: cuda
+[LowRank-Verify] Exact algebraic identity max |diff|: prob_X=3.96e-06, prob_E=4.17e-07, prob_pos=2.29e-05
+[Scenario 2A DemoDiff-0.7B] n=400 StrictValid=6.5% ChiralRetain=6.5%
+[Scenario 2 DemoDiff-0.7B | r_albuterol_chiral_mpo] Top10=0.3751+/-0.0083 | ActiveEnantiomerPref=58.3%
+[Scenario 2 DemoDiff-0.7B | s_escitalopram_chiral_mpo] Top10=0.3048+/-0.0075 | ActiveEnantiomerPref=50.0%
+[Scenario 3 DemoDiff-0.7B OneShot | osimertinib_mpo] Top10(OfficialLargest)=0.7449+/-0.0163 | Top10(StrictSingle)=0.7356 | Single=10.7%
+[Scenario 3 DemoDiff-0.7B OneShot | perindopril_mpo] Top10(OfficialLargest)=0.3785+/-0.0063 | Top10(StrictSingle)=0.3600 | Single=8.3%
+[Scenario 3 DemoDiff-0.7B OneShot | gsk3b_jnk3_mpo] Top10(OfficialLargest)=0.3544+/-0.0204 | Top10(StrictSingle)=0.1803 | Single=12.7%
+
+[Ext-Baselines] Phase=all ALL COMPLETE! Report saved to /root/rivermind-data/mol_exp/ext_baselines_full/external_4scenario_report.json

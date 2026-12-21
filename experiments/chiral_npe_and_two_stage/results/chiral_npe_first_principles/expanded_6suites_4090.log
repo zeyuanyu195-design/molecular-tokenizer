@@ -1,0 +1,230 @@
+[1/3] Syntax compiling suites_3def_and_hsf.py and run_module3_expanded_6suites.py...
+[1/3] Syntax OK.
+[2/3] Running fast smoke gate (--phase smoke-3f-only) verifying Suite 3F across all 16 models...
+[OracleCache] Loaded 2185 CD + 3584 smina cached scores
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.4s
+[OfflineHSF] Mined 36 1-port R-groups, 36 2-port linkers, 36 Chiral-NPE drug-like motifs
+BertForMaskedLM has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+GraphDiT Loaded to device: cuda
+
+================ SUITE 3D: STEREOATLAS (2026) 4-TARGET CHIRAL CLIFF BENCHMARK ================
+
+================ SUITE 3E: BIOACTIVE SO(3) 3D PHARMACOPHORE SCAFFOLD HOPPING ================
+
+================ SUITE 3F: STEREOSPECIFIC DUAL-CHIRAL-WARHEAD FRAGMENT LINKING ================
+  [Suite3F | vhl_protac_dual] M4_Full uniq_eut=100.0% (3D=71.88%) | M2_HSF=9.38% | SAFE-GPT=0.0% | GenMol=0.0% (2D=96.88%)
+  [Suite3F | nirmatrelvir_paxlovid_dual] M4_Full uniq_eut=100.0% (3D=0.0%) | M2_HSF=3.12% | SAFE-GPT=3.12% | GenMol=0.0% (2D=90.62%)
+  [Suite3F | indinavir_hiv_dual] M4_Full uniq_eut=100.0% (3D=62.5%) | M2_HSF=3.12% | SAFE-GPT=0.0% | GenMol=0.0% (2D=15.62%)
+  [Suite3F | perindopril_ace_dual] M4_Full uniq_eut=100.0% (3D=25.0%) | M2_HSF=0.0% | SAFE-GPT=0.0% | GenMol=0.0% (2D=18.75%)
+
+[EXPANDED_6SUITES_DONE] Saved complete report to /root/rivermind-data/mol_fp/out/module3_expanded/module3_expanded_smoke.json in 172.5s
+[2/3] Smoke gate PASSED.
+[3/3] Running full 3-seed production evaluation (--phase full)...
+[OracleCache] Loaded 2185 CD + 3584 smina cached scores
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.3s
+[OfflineHSF] Mined 36 1-port R-groups, 36 2-port linkers, 36 Chiral-NPE drug-like motifs
+BertForMaskedLM has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+GraphDiT Loaded to device: cuda
+
+================ SUITE 3B (+HSF): PNAS NEXUS 7-TASK SYMMETRIC HSF EVALUATION ================
+  [Suite3B | Orig_NPE_GraphDiT_M1_HSF_15M] done: albuterol=0.204 | mestranol=0.2217 | CD_Rvel_top10=30.608 | 4LDE_top10=7.9
+  [Suite3B | Ours_M2_ChiralNPE_GraphDiT_HSF_15M] done: albuterol=0.2082 | mestranol=0.2285 | CD_Rvel_top10=233.212 | 4LDE_top10=8.11
+  [Suite3B | Ours_M4_Full_PortNPE_TwoStage_HSF_15M] done: albuterol=0.3329 | mestranol=0.3573 | CD_Rvel_top10=388.721 | 4LDE_top10=9.893
+
+================ SUITE 3C (+HSF): WIKIPEDIA CLINICAL EUTOMER HSF EVALUATION ================
+  [Suite3C+HSF | levalbuterol_beta2] M4_Full eut=100.0% qed_eut=48.89% | M2_HSF eut=91.11% qed_eut=42.78%
+  [Suite3C+HSF | arformoterol_beta2] M4_Full eut=100.0% qed_eut=5.0% | M2_HSF eut=82.777% qed_eut=10.28%
+  [Suite3C+HSF | s_carvedilol_beta2] M4_Full eut=100.0% qed_eut=10.557% | M2_HSF eut=83.61% qed_eut=9.443%
+  [Suite3C+HSF | escitalopram_sert] M4_Full eut=100.0% qed_eut=75.0% | M2_HSF eut=88.333% qed_eut=18.89%
+  [Suite3C+HSF | ethambutol_antitb] M4_Full eut=100.0% qed_eut=0.277% | M2_HSF eut=85.0% qed_eut=4.443%
+  [Suite3C+HSF | esomeprazole_sulfoxide] M4_Full eut=0.0% qed_eut=0.0% | M2_HSF eut=50.28% qed_eut=11.39%
+
+================ SUITE 3D: STEREOATLAS (2026) 4-TARGET CHIRAL CLIFF BENCHMARK ================
+  [Suite3D | JANUS_NonStereo] Macro MPO_top10=7.2838 | pChEMBL_top10=6.8803 | CliffDelta=0.0 | Lock=0.0%
+  [Suite3D | JANUS_Stereo] Macro MPO_top10=7.4991 | pChEMBL_top10=7.179 | CliffDelta=0.1082 | Lock=43.3325%
+  [Suite3D | REINVENT_NonStereo] Macro MPO_top10=7.5766 | pChEMBL_top10=6.9745 | CliffDelta=0.0 | Lock=0.0%
+  [Suite3D | REINVENT_Stereo] Macro MPO_top10=7.6979 | pChEMBL_top10=7.1205 | CliffDelta=0.1444 | Lock=52.5%
+  [Suite3D | SE3_Chiral_MiDi_3D] Macro MPO_top10=7.7422 | pChEMBL_top10=7.2748 | CliffDelta=0.2383 | Lock=65.0%
+  [Suite3D | ChiDFM_AtomFlow] Macro MPO_top10=7.4197 | pChEMBL_top10=7.0092 | CliffDelta=0.1451 | Lock=30.8325%
+  [Suite3D | SAFE_GPT_87M] Macro MPO_top10=7.8619 | pChEMBL_top10=7.3622 | CliffDelta=0.1389 | Lock=31.665%
+  [Suite3D | NV_GenMol_v2_89M] Macro MPO_top10=7.8808 | pChEMBL_top10=7.3274 | CliffDelta=0.0 | Lock=0.0%
+  [Suite3D | DemoDiff_07B_740M] Macro MPO_top10=7.1349 | pChEMBL_top10=6.6879 | CliffDelta=-0.0011 | Lock=0.8325%
+  [Suite3D | Orig_NPE_GraphDiT_M1_15M] Macro MPO_top10=7.3872 | pChEMBL_top10=6.9128 | CliffDelta=0.0001 | Lock=0.8325%
+  [Suite3D | Orig_NPE_GraphDiT_M1_HSF_15M] Macro MPO_top10=7.5177 | pChEMBL_top10=7.1044 | CliffDelta=0.0015 | Lock=0.8325%
+  [Suite3D | Ours_M2_ChiralNPE_GraphDiT_15M] Macro MPO_top10=7.4691 | pChEMBL_top10=7.0284 | CliffDelta=0.0578 | Lock=17.5%
+  [Suite3D | Ours_M2_ChiralNPE_GraphDiT_HSF_15M] Macro MPO_top10=7.5278 | pChEMBL_top10=7.1099 | CliffDelta=0.0371 | Lock=15.8325%
+  [Suite3D | Ours_M4_PortNPE_TwoStage_15M] Macro MPO_top10=7.8635 | pChEMBL_top10=7.3657 | CliffDelta=0.0605 | Lock=20.8325%
+  [Suite3D | Ours_M4_Full_PortNPE_TwoStage_HSF_15M] Macro MPO_top10=8.0133 | pChEMBL_top10=7.5135 | CliffDelta=0.1061 | Lock=37.5%
+
+================ SUITE 3E: BIOACTIVE SO(3) 3D PHARMACOPHORE SCAFFOLD HOPPING ================
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/suites_3def_and_hsf.py", line 889, in _worker_so3_eval
+    confs = _embed_mmff_confs(eval_smi, n_confs=3, seed=abs(seed_i) % 100000 + 17)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/suites_3def_and_hsf.py", line 805, in _embed_mmff_confs
+    no_h = Chem.RemoveHs(mh)
+           ^^^^^^^^^^^^^^^^^
+rdkit.Chem.rdchem.KekulizeException: Can't kekulize mol.  Unkekulized atoms: 14 15 16 18
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_expanded_6suites.py", line 917, in <module>
+    main()
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_expanded_6suites.py", line 802, in main
+    r_fn(_so3_batch_fn, bud_3e, bs_3e, sd, init_sc, ban_3e)
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_expanded_6suites.py", line 679, in <lambda>
+    ("JANUS_NonStereo", lambda ofn, bud, bs, sd, init_sc, ban_2d: janus_nonstereo.run_optimization(ofn, seed_pool, bud, bs, sd, init_seed_and_scores=init_sc, forbid_s2d_set=ban_2d)),
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/module3_baselines.py", line 473, in run_optimization
+    scs = batch_oracle_fn(cands[:need])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_expanded_6suites.py", line 793, in _so3_batch_fn
+    tups = so3_suite.score_batch_detailed(_tid, clean, _ban, seed_base=_sd * 100 + len(sel_log))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/suites_3def_and_hsf.py", line 970, in score_batch_detailed
+    res = self.pool.map(_worker_so3_eval, todo_args) if self.pool else [_worker_so3_eval(a) for a in todo_args]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+rdkit.Chem.rdchem.KekulizeException: Can't kekulize mol.  Unkekulized atoms: 14 15 16 18
+[1/3] Syntax compiling suites_3def_and_hsf.py and run_module3_expanded_6suites.py...
+[1/3] Syntax OK.
+[2/2] Resuming full 3-seed production evaluation (--phase full) from Suite 3E & Suite 3F...
+[Expanded-Resume] Resumed existing checkpoint module3_expanded_6suite_report.json
+[OracleCache] Loaded 2185 CD + 3584 smina cached scores
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.3s
+[OfflineHSF] Mined 36 1-port R-groups, 36 2-port linkers, 36 Chiral-NPE drug-like motifs
+BertForMaskedLM has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+GraphDiT Loaded to device: cuda
+
+================ SUITE 3B (+HSF): PNAS NEXUS 7-TASK SYMMETRIC HSF EVALUATION ================
+  [Suite3B | Orig_NPE_GraphDiT_M1_HSF_15M] skipped (already in checkpoint)
+  [Suite3B | Ours_M2_ChiralNPE_GraphDiT_HSF_15M] skipped (already in checkpoint)
+  [Suite3B | Ours_M4_Full_PortNPE_TwoStage_HSF_15M] skipped (already in checkpoint)
+
+================ SUITE 3C (+HSF): WIKIPEDIA CLINICAL EUTOMER HSF EVALUATION ================
+  [Suite3C | levalbuterol_beta2] HSF skipped (already in checkpoint)
+  [Suite3C | arformoterol_beta2] HSF skipped (already in checkpoint)
+  [Suite3C | s_carvedilol_beta2] HSF skipped (already in checkpoint)
+  [Suite3C | escitalopram_sert] HSF skipped (already in checkpoint)
+  [Suite3C | ethambutol_antitb] HSF skipped (already in checkpoint)
+  [Suite3C | esomeprazole_sulfoxide] HSF skipped (already in checkpoint)
+
+================ SUITE 3D: STEREOATLAS (2026) 4-TARGET CHIRAL CLIFF BENCHMARK ================
+  [Suite3D | JANUS_NonStereo] skipped (already in checkpoint)
+  [Suite3D | JANUS_Stereo] skipped (already in checkpoint)
+  [Suite3D | REINVENT_NonStereo] skipped (already in checkpoint)
+  [Suite3D | REINVENT_Stereo] skipped (already in checkpoint)
+  [Suite3D | SE3_Chiral_MiDi_3D] skipped (already in checkpoint)
+  [Suite3D | ChiDFM_AtomFlow] skipped (already in checkpoint)
+  [Suite3D | SAFE_GPT_87M] skipped (already in checkpoint)
+  [Suite3D | NV_GenMol_v2_89M] skipped (already in checkpoint)
+  [Suite3D | DemoDiff_07B_740M] skipped (already in checkpoint)
+  [Suite3D | Orig_NPE_GraphDiT_M1_15M] skipped (already in checkpoint)
+  [Suite3D | Orig_NPE_GraphDiT_M1_HSF_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M2_ChiralNPE_GraphDiT_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M2_ChiralNPE_GraphDiT_HSF_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M4_PortNPE_TwoStage_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M4_Full_PortNPE_TwoStage_HSF_15M] skipped (already in checkpoint)
+
+================ SUITE 3E: BIOACTIVE SO(3) 3D PHARMACOPHORE SCAFFOLD HOPPING ================
+  [Suite3E | JANUS_NonStereo] Macro Sel_top10=0.3919 | Combo_top10=0.3919 | EnantioGap=0.0
+  [Suite3E | JANUS_Stereo] Macro Sel_top10=0.4271 | Combo_top10=0.4021 | EnantioGap=0.0266
+  [Suite3E | REINVENT_NonStereo] Macro Sel_top10=0.3856 | Combo_top10=0.3856 | EnantioGap=0.0
+  [Suite3E | REINVENT_Stereo] Macro Sel_top10=0.4292 | Combo_top10=0.3929 | EnantioGap=0.042
+  [Suite3E | SE3_Chiral_MiDi_3D] Macro Sel_top10=0.4485 | Combo_top10=0.3986 | EnantioGap=0.0513
+  [Suite3E | ChiDFM_AtomFlow] Macro Sel_top10=0.3827 | Combo_top10=0.379 | EnantioGap=0.0042
+  [Suite3E | SAFE_GPT_87M] Macro Sel_top10=0.4828 | Combo_top10=0.4307 | EnantioGap=0.0581
+  [Suite3E | NV_GenMol_v2_89M] Macro Sel_top10=0.4374 | Combo_top10=0.4374 | EnantioGap=0.0
+  [Suite3E | DemoDiff_07B_740M] Macro Sel_top10=0.3561 | Combo_top10=0.3562 | EnantioGap=-0.0001
+  [Suite3E | Orig_NPE_GraphDiT_M1_15M] Macro Sel_top10=0.353 | Combo_top10=0.3526 | EnantioGap=0.0006
+[1/3] Syntax compiling suites_3def_and_hsf.py and run_module3_expanded_6suites.py...
+[1/3] Syntax OK.
+[2/2] Resuming full 3-seed production evaluation (--phase full) from Suite 3E & Suite 3F...
+[Expanded-Resume] Resumed existing checkpoint module3_expanded_6suite_report.json
+[OracleCache] Loaded 2185 CD + 3584 smina cached scores
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.3s
+[OfflineHSF] Mined 36 1-port R-groups, 36 2-port linkers, 36 Chiral-NPE drug-like motifs
+BertForMaskedLM has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+GraphDiT Loaded to device: cuda
+
+================ SUITE 3B (+HSF): PNAS NEXUS 7-TASK SYMMETRIC HSF EVALUATION ================
+  [Suite3B | Orig_NPE_GraphDiT_M1_HSF_15M] skipped (already in checkpoint)
+  [Suite3B | Ours_M2_ChiralNPE_GraphDiT_HSF_15M] skipped (already in checkpoint)
+  [Suite3B | Ours_M4_Full_PortNPE_TwoStage_HSF_15M] skipped (already in checkpoint)
+
+================ SUITE 3C (+HSF): WIKIPEDIA CLINICAL EUTOMER HSF EVALUATION ================
+  [Suite3C | levalbuterol_beta2] HSF skipped (already in checkpoint)
+  [Suite3C | arformoterol_beta2] HSF skipped (already in checkpoint)
+  [Suite3C | s_carvedilol_beta2] HSF skipped (already in checkpoint)
+  [Suite3C | escitalopram_sert] HSF skipped (already in checkpoint)
+  [Suite3C | ethambutol_antitb] HSF skipped (already in checkpoint)
+  [Suite3C | esomeprazole_sulfoxide] HSF skipped (already in checkpoint)
+
+================ SUITE 3D: STEREOATLAS (2026) 4-TARGET CHIRAL CLIFF BENCHMARK ================
+  [Suite3D | JANUS_NonStereo] skipped (already in checkpoint)
+  [Suite3D | JANUS_Stereo] skipped (already in checkpoint)
+  [Suite3D | REINVENT_NonStereo] skipped (already in checkpoint)
+  [Suite3D | REINVENT_Stereo] skipped (already in checkpoint)
+  [Suite3D | SE3_Chiral_MiDi_3D] skipped (already in checkpoint)
+  [Suite3D | ChiDFM_AtomFlow] skipped (already in checkpoint)
+  [Suite3D | SAFE_GPT_87M] skipped (already in checkpoint)
+  [Suite3D | NV_GenMol_v2_89M] skipped (already in checkpoint)
+  [Suite3D | DemoDiff_07B_740M] skipped (already in checkpoint)
+  [Suite3D | Orig_NPE_GraphDiT_M1_15M] skipped (already in checkpoint)
+  [Suite3D | Orig_NPE_GraphDiT_M1_HSF_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M2_ChiralNPE_GraphDiT_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M2_ChiralNPE_GraphDiT_HSF_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M4_PortNPE_TwoStage_15M] skipped (already in checkpoint)
+  [Suite3D | Ours_M4_Full_PortNPE_TwoStage_HSF_15M] skipped (already in checkpoint)
+
+================ SUITE 3E: BIOACTIVE SO(3) 3D PHARMACOPHORE SCAFFOLD HOPPING ================
+  [Suite3E | JANUS_NonStereo] skipped (already in checkpoint)
+  [Suite3E | JANUS_Stereo] skipped (already in checkpoint)
+  [Suite3E | REINVENT_NonStereo] skipped (already in checkpoint)
+  [Suite3E | REINVENT_Stereo] skipped (already in checkpoint)
+  [Suite3E | SE3_Chiral_MiDi_3D] skipped (already in checkpoint)
+  [Suite3E | ChiDFM_AtomFlow] skipped (already in checkpoint)
+  [Suite3E | SAFE_GPT_87M] skipped (already in checkpoint)
+  [Suite3E | NV_GenMol_v2_89M] skipped (already in checkpoint)
+  [Suite3E | DemoDiff_07B_740M] skipped (already in checkpoint)
+  [Suite3E | Orig_NPE_GraphDiT_M1_15M] skipped (already in checkpoint)
+  [Suite3E | Orig_NPE_GraphDiT_M1_HSF_15M] Macro Sel_top10=0.3642 | Combo_top10=0.363 | EnantioGap=0.001
+  [Suite3E | Ours_M2_ChiralNPE_GraphDiT_15M] Macro Sel_top10=0.3569 | Combo_top10=0.3501 | EnantioGap=0.007
+  [Suite3E | Ours_M2_ChiralNPE_GraphDiT_HSF_15M] Macro Sel_top10=0.3734 | Combo_top10=0.3646 | EnantioGap=0.0096
+  [Suite3E | Ours_M4_PortNPE_TwoStage_15M] Macro Sel_top10=0.4113 | Combo_top10=0.3946 | EnantioGap=0.0197
+  [Suite3E | Ours_M4_Full_PortNPE_TwoStage_HSF_15M] Macro Sel_top10=0.4587 | Combo_top10=0.4241 | EnantioGap=0.0397
+
+================ SUITE 3F: STEREOSPECIFIC DUAL-CHIRAL-WARHEAD FRAGMENT LINKING ================
+  [Suite3F | vhl_protac_dual] M4_Full uniq_eut=100.0% (3D=20.84%) | M2_HSF=3.89% | SAFE-GPT=0.0% | GenMol=0.0% (2D=91.11%)
+  [Suite3F | nirmatrelvir_paxlovid_dual] M4_Full uniq_eut=100.0% (3D=0.0%) | M2_HSF=6.67% | SAFE-GPT=0.83% | GenMol=0.0% (2D=87.5%)
+  [Suite3F | indinavir_hiv_dual] M4_Full uniq_eut=98.33% (3D=21.66%) | M2_HSF=4.44% | SAFE-GPT=0.0% | GenMol=0.0% (2D=12.5%)
+  [Suite3F | perindopril_ace_dual] M4_Full uniq_eut=100.0% (3D=14.17%) | M2_HSF=0.28% | SAFE-GPT=0.28% | GenMol=0.0% (2D=20.0%)
+
+[EXPANDED_6SUITES_DONE] Saved complete report to /root/rivermind-data/mol_fp/out/module3_expanded/module3_expanded_6suite_report.json in 1253.5s
+[ALL_EXPANDED_6SUITES_FINISHED_OK] at 2026-12-20T18:23:54Z

@@ -1,0 +1,121 @@
+[H100-overnight_dec14] Starting at 2026-12-14T13:46:36Z
+[H100-overnight_dec14] Extracting bundle, code_patch, wheels, and syslibs onto local NVMe /tmp...
+DEPRECATION: Loading egg at /usr/local/lib/python3.12/dist-packages/nvfuser-0.2.27a0+9bf5aca-py3.12-linux-x86_64.egg is deprecated. pip 24.3 will enforce this behaviour change. A possible replacement is to use pip for package installation.. Discussion can be found at https://github.com/pypa/pip/issues/12330
+Installing 164 exact+extra wheels into /tmp/venv...
+1 molecule converted
+[H100 OVERNIGHT ENV 100% OK] numpy= 1.26.4 sklearn= 1.9.1 vocab= 1882 CUDA= True NVIDIA H100 80GB HBM3
+[H100-Overnight] mode=full | device=cuda (NVIDIA H100 80GB HBM3) | amp=torch.bfloat16
+[H100-Overnight] Launched concurrent 16-CPU 6.2M corpus & 1K/8K vocab builder (PID=364)!
+[Vocab-Align] Verified 100% port-slot alignment (1265/3000 IDs remapped)
+
+================ STAGE 0: LITERATURE BENCHMARKS ON EXISTING MODELS ================
+  [Table2-5Modes | safe_gpt | linker_design] {'validity_pct': 100.0, 'strict_single_pct': 0.333, 'uniqueness_pct': 41.154, 'anchor_match_pct': 7.538, 'chiral_anchor_retention_pct': 50.5, 'quality_pct': 15.359, 'diversity': 0.651, 'distance': 0.715, 'validity_std': 0.0, 'quality_std': 0.57}
+  [Table2-5Modes | safe_gpt | scaffold_morphing] {'validity_pct': 100.0, 'strict_single_pct': 0.333, 'uniqueness_pct': 41.154, 'anchor_match_pct': 7.538, 'chiral_anchor_retention_pct': 50.5, 'quality_pct': 15.359, 'diversity': 0.651, 'distance': 0.715, 'validity_std': 0.0, 'quality_std': 0.57}
+  [Table2-5Modes | safe_gpt | motif_extension] {'validity_pct': 98.231, 'strict_single_pct': 93.615, 'uniqueness_pct': 69.893, 'anchor_match_pct': 96.171, 'chiral_anchor_retention_pct': 99.5, 'quality_pct': 18.949, 'diversity': 0.574, 'distance': 0.699, 'validity_std': 0.063, 'quality_std': 0.48}
+  [Table2-5Modes | safe_gpt | scaffold_decoration] {'validity_pct': 99.889, 'strict_single_pct': 94.639, 'uniqueness_pct': 72.053, 'anchor_match_pct': 72.35, 'chiral_anchor_retention_pct': 64.946, 'quality_pct': 3.556, 'diversity': 0.56, 'distance': 0.615, 'validity_std': 0.039, 'quality_std': 0.208}
+  [Table2-5Modes | safe_gpt | superstructure_generation] {'validity_pct': 100.0, 'strict_single_pct': 98.687, 'uniqueness_pct': 54.55, 'anchor_match_pct': 99.013, 'chiral_anchor_retention_pct': 99.867, 'quality_pct': 15.479, 'diversity': 0.392, 'distance': 0.703, 'validity_std': 0.0, 'quality_std': 0.398}
+  [StdDist | safe_gpt] {'validity_pct': 58.47, 'strict_single_pct': 55.13, 'uniqueness_pct': 75.14, 'novelty_vs_715k_pct': 99.7, 'morgan_fcd': 7.3898, 'snn': 0.3161, 'frag_sim': 0.9524, 'scaf_sim': 0.6401, 'w1_sa': 0.358, 'mean_qed': 0.7026, 'mean_sa': 3.318, 'medchem_17filter_pass_pct': 56.67, 'chiral_generated_pct': 63.17}
+  [MultiChiral-PNAS25 | safe_gpt] {'mestranol_5chiral_opt': {'top1_chiral_sim': 0.5149, 'top10_chiral_sim': 0.4894, 'top10_mean_stereocenters': 5.0667, 'high_chiral_hits_ge3_centers': 28.0}}
+  [Table2-5Modes | genmol_v2 | linker_design] {'validity_pct': 99.821, 'strict_single_pct': 87.308, 'uniqueness_pct': 94.886, 'anchor_match_pct': 91.394, 'chiral_anchor_retention_pct': 0.0, 'quality_pct': 34.615, 'diversity': 0.59, 'distance': 0.601, 'validity_std': 0.096, 'quality_std': 0.063}
+  [Table2-5Modes | genmol_v2 | scaffold_morphing] {'validity_pct': 99.897, 'strict_single_pct': 87.026, 'uniqueness_pct': 93.843, 'anchor_match_pct': 91.041, 'chiral_anchor_retention_pct': 0.0, 'quality_pct': 34.308, 'diversity': 0.588, 'distance': 0.597, 'validity_std': 0.036, 'quality_std': 1.509}
+  [Table2-5Modes | genmol_v2 | motif_extension] {'validity_pct': 99.974, 'strict_single_pct': 92.205, 'uniqueness_pct': 98.462, 'anchor_match_pct': 97.41, 'chiral_anchor_retention_pct': 0.0, 'quality_pct': 45.513, 'diversity': 0.645, 'distance': 0.692, 'validity_std': 0.036, 'quality_std': 1.081}
+  [Table2-5Modes | genmol_v2 | scaffold_decoration] {'validity_pct': 99.694, 'strict_single_pct': 82.306, 'uniqueness_pct': 96.019, 'anchor_match_pct': 60.709, 'chiral_anchor_retention_pct': 0.0, 'quality_pct': 19.75, 'diversity': 0.556, 'distance': 0.601, 'validity_std': 0.142, 'quality_std': 0.491}
+  [Table2-5Modes | genmol_v2 | superstructure_generation] {'validity_pct': 99.837, 'strict_single_pct': 89.91, 'uniqueness_pct': 96.022, 'anchor_match_pct': 97.285, 'chiral_anchor_retention_pct': 0.0, 'quality_pct': 22.354, 'diversity': 0.473, 'distance': 0.691, 'validity_std': 0.116, 'quality_std': 1.316}
+  [StdDist | genmol_v2] {'validity_pct': 99.27, 'strict_single_pct': 68.33, 'uniqueness_pct': 97.72, 'novelty_vs_715k_pct': 97.11, 'morgan_fcd': 7.1409, 'snn': 0.3063, 'frag_sim': 0.9637, 'scaf_sim': 0.8174, 'w1_sa': 0.1795, 'mean_qed': 0.6986, 'mean_sa': 3.006, 'medchem_17filter_pass_pct': 61.99, 'chiral_generated_pct': 30.62}
+  [MultiChiral-PNAS25 | genmol_v2] {'mestranol_5chiral_opt': {'top1_chiral_sim': 0.4796, 'top10_chiral_sim': 0.4593, 'top10_mean_stereocenters': 0.0, 'high_chiral_hits_ge3_centers': 0.0}}
+  [Table2-5Modes | b2_base_715k | linker_design] {'validity_pct': 88.385, 'strict_single_pct': 88.385, 'uniqueness_pct': 87.142, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 22.615, 'diversity': 0.572, 'distance': 0.573, 'validity_std': 0.831, 'quality_std': 0.599}
+  [Table2-5Modes | b2_base_715k | scaffold_morphing] {'validity_pct': 88.333, 'strict_single_pct': 88.333, 'uniqueness_pct': 84.36, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 23.538, 'diversity': 0.567, 'distance': 0.573, 'validity_std': 0.512, 'quality_std': 1.223}
+  [Table2-5Modes | b2_base_715k | motif_extension] {'validity_pct': 89.103, 'strict_single_pct': 89.103, 'uniqueness_pct': 98.179, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 86.905, 'quality_pct': 23.752, 'diversity': 0.664, 'distance': 0.687, 'validity_std': 0.363, 'quality_std': 0.845}
+  [Table2-5Modes | b2_base_715k | scaffold_decoration] {'validity_pct': 87.667, 'strict_single_pct': 87.667, 'uniqueness_pct': 82.772, 'anchor_match_pct': 43.419, 'chiral_anchor_retention_pct': 34.339, 'quality_pct': 5.139, 'diversity': 0.603, 'distance': 0.627, 'validity_std': 0.656, 'quality_std': 0.759}
+  [Table2-5Modes | b2_base_715k | superstructure_generation] {'validity_pct': 74.24, 'strict_single_pct': 74.24, 'uniqueness_pct': 92.957, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 100.0, 'quality_pct': 10.889, 'diversity': 0.468, 'distance': 0.702, 'validity_std': 2.401, 'quality_std': 1.263}
+  [StdDist | b2_base_715k] {'validity_pct': 96.73, 'strict_single_pct': 96.73, 'uniqueness_pct': 100.0, 'novelty_vs_715k_pct': 98.35, 'morgan_fcd': 2.6289, 'snn': 0.3426, 'frag_sim': 0.9936, 'scaf_sim': 0.6135, 'w1_sa': 0.0409, 'mean_qed': 0.6288, 'mean_sa': 2.964, 'medchem_17filter_pass_pct': 55.27, 'chiral_generated_pct': 24.6}
+  [MultiChiral-PNAS25 | b2_base_715k] {'mestranol_5chiral_opt': {'top1_chiral_sim': 0.4306, 'top10_chiral_sim': 0.3923, 'top10_mean_stereocenters': 0.7, 'high_chiral_hits_ge3_centers': 0.0}, 'multichiral_ge3_shuffled_assembly': {'n_unseen_ge3_chiral_mols': 400, 'top1_2d_exact_pct': 48.75, 'top1_exact_stereoisomer_pct': 45.5, 'top8_2d_exact_pct': 62.25, 'top8_exact_stereoisomer_pct': 57.75}}
+  [Table2-5Modes | b2_xl_715k | linker_design] {'validity_pct': 90.897, 'strict_single_pct': 90.897, 'uniqueness_pct': 81.518, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 23.462, 'diversity': 0.567, 'distance': 0.566, 'validity_std': 0.666, 'quality_std': 0.724}
+  [Table2-5Modes | b2_xl_715k | scaffold_morphing] {'validity_pct': 90.513, 'strict_single_pct': 90.513, 'uniqueness_pct': 81.323, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 21.718, 'diversity': 0.568, 'distance': 0.564, 'validity_std': 0.428, 'quality_std': 0.254}
+  [Table2-5Modes | b2_xl_715k | motif_extension] {'validity_pct': 89.667, 'strict_single_pct': 89.667, 'uniqueness_pct': 97.629, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 22.615, 'diversity': 0.668, 'distance': 0.678, 'validity_std': 0.428, 'quality_std': 0.628}
+  [Table2-5Modes | b2_xl_715k | scaffold_decoration] {'validity_pct': 86.972, 'strict_single_pct': 86.972, 'uniqueness_pct': 81.703, 'anchor_match_pct': 45.266, 'chiral_anchor_retention_pct': 36.775, 'quality_pct': 5.056, 'diversity': 0.598, 'distance': 0.622, 'validity_std': 0.991, 'quality_std': 0.685}
+  [Table2-5Modes | b2_xl_715k | superstructure_generation] {'validity_pct': 77.579, 'strict_single_pct': 77.579, 'uniqueness_pct': 90.795, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 100.0, 'quality_pct': 10.252, 'diversity': 0.472, 'distance': 0.72, 'validity_std': 0.188, 'quality_std': 1.207}
+  [StdDist | b2_xl_715k] {'validity_pct': 98.27, 'strict_single_pct': 98.27, 'uniqueness_pct': 100.0, 'novelty_vs_715k_pct': 96.61, 'morgan_fcd': 2.4942, 'snn': 0.3469, 'frag_sim': 0.9927, 'scaf_sim': 0.6992, 'w1_sa': 0.0806, 'mean_qed': 0.6257, 'mean_sa': 2.911, 'medchem_17filter_pass_pct': 58.68, 'chiral_generated_pct': 21.51}
+  [MultiChiral-PNAS25 | b2_xl_715k] {'mestranol_5chiral_opt': {'top1_chiral_sim': 0.4801, 'top10_chiral_sim': 0.4245, 'top10_mean_stereocenters': 3.1667, 'high_chiral_hits_ge3_centers': 1.6667}, 'multichiral_ge3_shuffled_assembly': {'n_unseen_ge3_chiral_mols': 400, 'top1_2d_exact_pct': 61.25, 'top1_exact_stereoisomer_pct': 55.75, 'top8_2d_exact_pct': 73.0, 'top8_exact_stereoisomer_pct': 68.25}}
+  [StepPareto | B2-Base-715k | k=1] 98.9 mol/s | Strict=96.9% | FCD=3.3597 | W1_SA=0.0538
+  [StepPareto | B2-Base-715k | k=2] 156.0 mol/s | Strict=97.1% | FCD=3.345 | W1_SA=0.0523
+  [StepPareto | B2-Base-715k | k=4] 162.1 mol/s | Strict=96.3% | FCD=3.4873 | W1_SA=0.085
+  [StepPareto | B2-Base-715k | k=8] 170.5 mol/s | Strict=94.8% | FCD=3.5002 | W1_SA=0.1175
+  [StepPareto | B2-Base-715k | k=32] 168.2 mol/s | Strict=93.9% | FCD=3.642 | W1_SA=0.2446
+  [StepPareto | B2-XL-715k | k=1] 140.8 mol/s | Strict=98.4% | FCD=3.1943 | W1_SA=0.0973
+  [StepPareto | B2-XL-715k | k=2] 151.8 mol/s | Strict=97.4% | FCD=3.2459 | W1_SA=0.0887
+  [StepPareto | B2-XL-715k | k=4] 158.2 mol/s | Strict=96.9% | FCD=3.3548 | W1_SA=0.0745
+  [StepPareto | B2-XL-715k | k=8] 166.6 mol/s | Strict=97.2% | FCD=3.3937 | W1_SA=0.1216
+  [StepPareto | B2-XL-715k | k=32] 163.5 mol/s | Strict=96.0% | FCD=3.6511 | W1_SA=0.2411
+[H100-Overnight] Waiting for background 16-CPU multi-million corpus & 1K/8K vocab builder to finish...
+[H100-Overnight] Background CPU builder exited with code 1
+[CorpusLoader] Loaded 19,680 molecules (chiral=26.7%, RAM=1.6 MB) in 0.0s
+[H100-Overnight] Found 12 corpus shards: ['shard_00.npz', 'shard_01.npz', 'shard_02.npz', 'shard_03.npz', 'shard_04.npz', 'shard_05.npz', 'shard_06.npz', 'shard_07.npz', 'shard_08.npz', 'shard_09.npz', 'shard_10.npz', 'shard_11.npz']
+
+================ STAGE 1: B2-XL-2.5M (86.89M on 2.5M ChEMBL+ZINC) ================
+[CorpusLoader] Loaded 2,500,000 molecules (chiral=29.3%, RAM=198.9 MB) in 1.5s
+  [B2-XL-2.5M S1] Ep 01/08 (317.7s) | train=4.2613 | val=4.1232 [saved best]
+  [B2-XL-2.5M S1] Ep 02/08 (633.8s) | train=4.0335 | val=4.0340 [saved best]
+  [B2-XL-2.5M S1] Ep 03/08 (950.1s) | train=3.9755 | val=4.0064 [saved best]
+  [B2-XL-2.5M S1] Ep 04/08 (1266.1s) | train=3.9359 | val=3.9480 [saved best]
+  [B2-XL-2.5M S1] Ep 05/08 (1582.4s) | train=3.9039 | val=3.9170 [saved best]
+  [B2-XL-2.5M S1] Ep 06/08 (1898.2s) | train=3.8780 | val=3.8939 [saved best]
+  [B2-XL-2.5M S1] Ep 07/08 (2214.4s) | train=3.8576 | val=3.8842 [saved best]
+  [B2-XL-2.5M S1] Ep 08/08 (2530.5s) | train=3.8473 | val=3.8792 [saved best]
+  [B2-XL-2.5M S2] Ep 01/07 (929.6s) | train=1.4624 | val=1.2870 [saved best]
+  [B2-XL-2.5M S2] Ep 02/07 (1857.9s) | train=1.1671 | val=1.1845 [saved best]
+  [B2-XL-2.5M S2] Ep 03/07 (2785.8s) | train=1.0757 | val=1.1134 [saved best]
+  [B2-XL-2.5M S2] Ep 04/07 (3716.0s) | train=1.0154 | val=1.0500 [saved best]
+  [B2-XL-2.5M S2] Ep 05/07 (4647.4s) | train=0.9661 | val=1.0143 [saved best]
+  [B2-XL-2.5M S2] Ep 06/07 (5579.1s) | train=0.9293 | val=0.9944 [saved best]
+  [B2-XL-2.5M S2] Ep 07/07 (6509.1s) | train=0.9089 | val=0.9803 [saved best]
+[B2-XL (2.50M Corpus) | Assembly] Gen Top1/Top8=55.2%/65.6% | Complex(L>=14) Top1/Top8=22.2%/35.6% | Chiral Top8=82.3%
+[B2-XL (2.50M Corpus) | Scenario 1] DeNovo Single=98.67% SA=2.97 W1_MW=38.5 | Inpaint k=3=78.0% | SwapGap=1.78%
+[B2-XL (2.50M Corpus) | Scenario 2 r_albuterol_chiral_mpo] Top10=0.7096+/-0.0385 | ActiveEnantiomerPref=88.3%
+[B2-XL (2.50M Corpus) | Scenario 2 s_escitalopram_chiral_mpo] Top10=0.7413+/-0.0130 | ActiveEnantiomerPref=55.0%
+[B2-XL (2.50M Corpus) | Scenario 3&4 osimertinib_mpo] OneShot Top10=0.7765 | ClosedLoop Top10=0.8612+/-0.0031 (Single=96.7%, SA=3.38)
+[B2-XL (2.50M Corpus) | Scenario 3&4 perindopril_mpo] OneShot Top10=0.4741 | ClosedLoop Top10=0.5526+/-0.0089 (Single=97.4%, SA=3.36)
+[B2-XL (2.50M Corpus) | Scenario 3&4 gsk3b_jnk3_mpo] OneShot Top10=0.6601 | ClosedLoop Top10=0.7720+/-0.0042 (Single=97.7%, SA=2.53)
+  [Table2-5Modes | b2_xl_2p5m | linker_design] {'validity_pct': 92.615, 'strict_single_pct': 92.615, 'uniqueness_pct': 81.738, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 24.949, 'diversity': 0.559, 'distance': 0.56, 'validity_std': 0.226, 'quality_std': 1.441}
+  [Table2-5Modes | b2_xl_2p5m | scaffold_morphing] {'validity_pct': 92.718, 'strict_single_pct': 92.718, 'uniqueness_pct': 81.563, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 24.641, 'diversity': 0.562, 'distance': 0.562, 'validity_std': 0.158, 'quality_std': 0.798}
+  [Table2-5Modes | b2_xl_2p5m | motif_extension] {'validity_pct': 92.051, 'strict_single_pct': 92.051, 'uniqueness_pct': 96.735, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 86.31, 'quality_pct': 26.609, 'diversity': 0.663, 'distance': 0.678, 'validity_std': 0.404, 'quality_std': 0.363}
+  [Table2-5Modes | b2_xl_2p5m | scaffold_decoration] {'validity_pct': 90.611, 'strict_single_pct': 90.611, 'uniqueness_pct': 84.904, 'anchor_match_pct': 47.074, 'chiral_anchor_retention_pct': 36.869, 'quality_pct': 4.528, 'diversity': 0.604, 'distance': 0.62, 'validity_std': 0.904, 'quality_std': 0.157}
+  [Table2-5Modes | b2_xl_2p5m | superstructure_generation] {'validity_pct': 79.974, 'strict_single_pct': 79.974, 'uniqueness_pct': 93.423, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 100.0, 'quality_pct': 11.524, 'diversity': 0.472, 'distance': 0.703, 'validity_std': 2.112, 'quality_std': 0.522}
+  [MultiChiral-PNAS25 | b2_xl_2p5m] {'mestranol_5chiral_opt': {'top1_chiral_sim': 0.5412, 'top10_chiral_sim': 0.413, 'top10_mean_stereocenters': 1.9333, 'high_chiral_hits_ge3_centers': 1.3333}, 'multichiral_ge3_shuffled_assembly': {'n_unseen_ge3_chiral_mols': 400, 'top1_2d_exact_pct': 52.5, 'top1_exact_stereoisomer_pct': 47.5, 'top8_2d_exact_pct': 63.75, 'top8_exact_stereoisomer_pct': 58.75}}
+
+================ STAGE 2: B2-XL-FULL (~6.2M ChEMBL+ZINC) ================
+[CorpusLoader] Loaded 6,103,181 molecules (chiral=44.8%, RAM=460.1 MB) in 3.3s
+  [B2-XL-MultiM S1] Ep 01/06 (755.2s) | train=4.1397 | val=4.1871 [saved best]
+  [B2-XL-MultiM S1] Ep 02/06 (1508.0s) | train=3.9630 | val=4.1193 [saved best]
+  [B2-XL-MultiM S1] Ep 03/06 (2258.2s) | train=3.9174 | val=4.0742 [saved best]
+  [B2-XL-MultiM S1] Ep 04/06 (3008.8s) | train=3.8848 | val=4.0318 [saved best]
+  [B2-XL-MultiM S1] Ep 05/06 (3759.1s) | train=3.8611 | val=4.0070 [saved best]
+  [B2-XL-MultiM S1] Ep 06/06 (4510.2s) | train=3.8465 | val=3.9959 [saved best]
+  [B2-XL-MultiM S2] Ep 01/05 (2212.9s) | train=1.1683 | val=1.2679 [saved best]
+  [B2-XL-MultiM S2] Ep 02/05 (4421.8s) | train=0.9187 | val=1.1583 [saved best]
+  [B2-XL-MultiM S2] Ep 03/05 (6630.5s) | train=0.8468 | val=1.0754 [saved best]
+  [B2-XL-MultiM S2] Ep 04/05 (8838.2s) | train=0.7976 | val=1.0512 [saved best]
+  [B2-XL-MultiM S2] Ep 05/05 (11047.4s) | train=0.7681 | val=1.0070 [saved best]
+[B2-XL (6.10M Corpus) | Assembly] Gen Top1/Top8=53.6%/63.8% | Complex(L>=14) Top1/Top8=20.2%/35.0% | Chiral Top8=80.1%
+[B2-XL (6.10M Corpus) | Scenario 1] DeNovo Single=98.53% SA=3.14 W1_MW=52.5 | Inpaint k=3=79.5% | SwapGap=0.89%
+[B2-XL (6.10M Corpus) | Scenario 2 r_albuterol_chiral_mpo] Top10=0.6276+/-0.0203 | ActiveEnantiomerPref=75.0%
+[B2-XL (6.10M Corpus) | Scenario 2 s_escitalopram_chiral_mpo] Top10=0.7367+/-0.0070 | ActiveEnantiomerPref=50.0%
+[B2-XL (6.10M Corpus) | Scenario 3&4 osimertinib_mpo] OneShot Top10=0.7767 | ClosedLoop Top10=0.8569+/-0.0073 (Single=95.7%, SA=3.29)
+[B2-XL (6.10M Corpus) | Scenario 3&4 perindopril_mpo] OneShot Top10=0.4747 | ClosedLoop Top10=0.5525+/-0.0158 (Single=97.4%, SA=3.24)
+[B2-XL (6.10M Corpus) | Scenario 3&4 gsk3b_jnk3_mpo] OneShot Top10=0.6809 | ClosedLoop Top10=0.7748+/-0.0103 (Single=97.4%, SA=2.51)
+  [Table2-5Modes | b2_xl_multim | linker_design] {'validity_pct': 92.308, 'strict_single_pct': 92.308, 'uniqueness_pct': 81.857, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 25.205, 'diversity': 0.557, 'distance': 0.564, 'validity_std': 0.0, 'quality_std': 0.404}
+  [Table2-5Modes | b2_xl_multim | scaffold_morphing] {'validity_pct': 92.718, 'strict_single_pct': 92.718, 'uniqueness_pct': 82.064, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 25.179, 'diversity': 0.56, 'distance': 0.566, 'validity_std': 0.57, 'quality_std': 0.238}
+  [Table2-5Modes | b2_xl_multim | motif_extension] {'validity_pct': 91.718, 'strict_single_pct': 91.718, 'uniqueness_pct': 97.663, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 87.5, 'quality_pct': 28.795, 'diversity': 0.669, 'distance': 0.675, 'validity_std': 0.542, 'quality_std': 1.052}
+  [Table2-5Modes | b2_xl_multim | scaffold_decoration] {'validity_pct': 88.917, 'strict_single_pct': 88.917, 'uniqueness_pct': 85.146, 'anchor_match_pct': 46.523, 'chiral_anchor_retention_pct': 35.431, 'quality_pct': 4.25, 'diversity': 0.601, 'distance': 0.624, 'validity_std': 0.136, 'quality_std': 0.068}
+  [Table2-5Modes | b2_xl_multim | superstructure_generation] {'validity_pct': 82.582, 'strict_single_pct': 82.582, 'uniqueness_pct': 92.269, 'anchor_match_pct': 100.0, 'chiral_anchor_retention_pct': 100.0, 'quality_pct': 11.774, 'diversity': 0.471, 'distance': 0.702, 'validity_std': 0.706, 'quality_std': 1.532}
+  [MultiChiral-PNAS25 | b2_xl_multim] {'mestranol_5chiral_opt': {'top1_chiral_sim': 0.4865, 'top10_chiral_sim': 0.4112, 'top10_mean_stereocenters': 3.1333, 'high_chiral_hits_ge3_centers': 2.0}, 'multichiral_ge3_shuffled_assembly': {'n_unseen_ge3_chiral_mols': 400, 'top1_2d_exact_pct': 49.75, 'top1_exact_stereoisomer_pct': 43.5, 'top8_2d_exact_pct': 60.25, 'top8_exact_stereoisomer_pct': 55.25}}
+
+================ STAGE 3: B2-XXL (~225M on ~6.2M ChEMBL+ZINC) ================
+[B2-XXL Architecture] Stage-1=153.21M + Stage-2=43.84M = 197.05M params
+  [B2-XXL-MultiM S1] Ep 01/05 (1402.3s) | train=4.1212 | val=4.1895 [saved best]
+  [B2-XXL-MultiM S1] Ep 02/05 (2802.7s) | train=3.9526 | val=4.1154 [saved best]
+  [B2-XXL-MultiM S1] Ep 03/05 (4202.1s) | train=3.9019 | val=4.0617 [saved best]
+  [B2-XXL-MultiM S1] Ep 04/05 (5602.1s) | train=3.8647 | val=4.0303 [saved best]
+  [B2-XXL-MultiM S1] Ep 05/05 (7003.2s) | train=3.8429 | val=4.0082 [saved best]
+  [B2-XXL-MultiM S2] Ep 01/04 (2852.9s) | train=1.1326 | val=1.2252 [saved best]
+  [B2-XXL-MultiM S2] Ep 02/04 (5707.1s) | train=0.8836 | val=1.0926 [saved best]

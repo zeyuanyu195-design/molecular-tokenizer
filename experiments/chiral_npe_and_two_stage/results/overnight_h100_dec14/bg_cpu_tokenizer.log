@@ -1,0 +1,26 @@
+[Vocab-Align] Remapped 1265/3000 IDs in train & test to match safe_data/vocab_3k.json
+[Zero-Leakage Filter] Ready in 15.9s: forbidden_s2d=180,032 (valid+test+450pools+safe_drugs+actives), base_train=714,866
+[Shard 0] Saved shard_00.npz (700,092 base ChEMBL-35 mols, 28.0s)
+[Shard 0] Saved shard_01.npz (500,000 mols, chiral=17.7%, rate=694 mol/s, 720.2s)
+[Shard 0] Saved shard_02.npz (500,000 mols, chiral=17.3%, rate=1025 mol/s, 975.9s)
+[Shard 0] Saved shard_03.npz (500,000 mols, chiral=36.2%, rate=1219 mol/s, 1230.2s)
+[Shard 0] Saved shard_04.npz (500,000 mols, chiral=59.1%, rate=1422 mol/s, 1406.7s)
+[Shard 0] Saved shard_05.npz (500,000 mols, chiral=58.3%, rate=1564 mol/s, 1598.8s)
+[Shard 0] Saved shard_06.npz (500,000 mols, chiral=57.3%, rate=1680 mol/s, 1785.8s)
+[Shard 0] Saved shard_07.npz (500,000 mols, chiral=56.3%, rate=1769 mol/s, 1978.3s)
+[Shard 0] Saved shard_08.npz (500,000 mols, chiral=55.1%, rate=1829 mol/s, 2187.4s)
+[Shard 0] Saved shard_09.npz (500,000 mols, chiral=54.1%, rate=1883 mol/s, 2390.1s)
+[Shard 0] Saved shard_10.npz (500,000 mols, chiral=53.0%, rate=1927 mol/s, 2594.1s)
+[Shard 0] Flushed partial shard_11.npz (403,089 mols, chiral=52.0%, 2763.9s)
+[Vocab-Granularity] Counting NPE templates on 714,866 ChEMBL-35 train molecules...
+[Vocab-Granularity] Built & encoded vocab_1000 (811.8s): {'vocab_size': 1000, 'n_1atom': 197, 'n_multiatom': 803, 'test_covered': 82567, 'test_total': 89792, 'test_coverage_rate': 0.91954, 'mean_tokens_per_mol': 13.315}
+[Vocab-Granularity] Built & encoded vocab_8000 (1252.7s): {'vocab_size': 7751, 'n_1atom': 197, 'n_multiatom': 7554, 'test_covered': 84095, 'test_total': 89792, 'test_coverage_rate': 0.93655, 'mean_tokens_per_mol': 8.887}
+Traceback (most recent call last):
+  File "/tmp/mol_exp/safe_exp/build_10m_corpus_and_vocab_ablations_cpu.py", line 629, in <module>
+    main()
+  File "/tmp/mol_exp/safe_exp/build_10m_corpus_and_vocab_ablations_cpu.py", line 579, in main
+    build_vocab_granularity_and_multichiral_audit(
+  File "/tmp/mol_exp/safe_exp/build_10m_corpus_and_vocab_ablations_cpu.py", line 398, in build_vocab_granularity_and_multichiral_audit
+    if (Chem.rdMolDescriptors.CalcNumBridgeheadAtoms(m) > 0 or Chem.rdMolDescriptors.CalcNumSpiroAtoms(m) > 0) and len(by_ncenters["bridged_or_spiro_chiral"]) < 400:
+        ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'rdkit.Chem' has no attribute 'rdMolDescriptors'

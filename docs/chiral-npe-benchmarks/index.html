@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+</head>
+<body class="bg-transparent text-[var(--foreground)] antialiased p-0 m-0">
+  <div class="py-2 space-y-2 min-w-0">
+    <div class="flex flex-wrap items-center justify-between gap-1.5 pb-1.5 border-b border-[var(--card-border)]">
+      <div class="flex flex-wrap items-center gap-1 text-xs" id="tabs">
+        <button data-tab="s3f" class="px-2 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">双弹头连接 (3F)</button>
+        <button data-tab="s3d" class="px-2 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">手性悬崖 (3D StereoAtlas)</button>
+        <button data-tab="s3b" class="px-2 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">PNAS 量子手性 (3B)</button>
+        <button data-tab="s3c" class="px-2 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">临床优效体 (3C)</button>
+        <button data-tab="s3e" class="px-2 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">3D 骨架跃迁 (3E)</button>
+        <button data-tab="mod2" class="px-2 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">零打分消融 (M1-M4)</button>
+      </div>
+      <div class="flex items-center gap-2.5 text-xs text-[var(--muted-foreground)]">
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#a62828"></span>Ours M4 (+HSF)</span>
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#c96a44"></span>Ours M2 (+HSF)</span>
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#4a608a"></span>手性基线</span>
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#9ca3af"></span>无手性/Orig-NPE</span>
+      </div>
+    </div>
+
+    <div id="subtitle" class="text-xs text-[var(--muted-foreground)]"></div>
+    <div id="rows" class="space-y-1 min-w-0"></div>
+  </div>
+
+  <script>
+    const DATA = {
+      s3f: {
+        sub: "Suite 3F (VHL-PROTAC / Paxlovid / Indinavir / Perindopril 双手性弹头连接)：实心条 = 唯一新颖双手性优效体产率 (%)；浅底条 = 2D 无手性连接率 (%)",
+        min: 0, max: 100,
+        items: [
+          { name: "Ours M4 Full (+HSF, 15.4M)", val: 99.58, bg: 99.58, tag: "99.6% 唯一双手性优效体 (#1) | 100% 合法", color: "#a62828", bold: true },
+          { name: "Ours M4 (基础两阶段, 无HSF)", val: 58.26, bg: 93.27, tag: "58.3% 唯一 / 93.3% 总双手性 | 3D匹配 25.6%", color: "#ce6868", bold: true },
+          { name: "JANUS-Stereo (手性局部 SELFIES)", val: 13.75, bg: 21.11, tag: "13.8% 唯一 / 21.0% 总双手性", color: "#4a608a" },
+          { name: "Ours M2 + HSF (Chiral-NPE + HSF)", val: 3.82, bg: 5.76, tag: "3.8% 唯一 (单阶段双锚点受限) | 基础 M2: 2.3%", color: "#c96a44", bold: true },
+          { name: "SE(3)-Chiral-MiDi / E(3)-MiDi (3D)", val: 0.48, bg: 25.00, tag: "0.5% 唯一 / 25.0% 2D 连接 (3D 去噪翻转立体中心)", color: "#7c93b8" },
+          { name: "SAFE-GPT (87M, 自回归线性化)", val: 0.28, bg: 0.28, tag: "0.3% (双多手性弹头环编号重排坍缩)", color: "#4a608a" },
+          { name: "NV-GenMol-v2 (89M, ICML 2025)", val: 0.00, bg: 52.78, tag: "0.0% 手性 (2D 连接 52.8%, PROTAC 91%, 丢弃全部手性)", color: "#9ca3af" },
+          { name: "Orig-NPE M1+HSF / REINVENT / DemoDiff", val: 0.00, bg: 4.03, tag: "0.0% 双手性保持 (M1+HSF 2D 连接 4.0%)", color: "#9ca3af" }
+        ]
+      },
+      s3d: {
+        sub: "Suite 3D (StereoAtlas 2026 湿实验对映体活性悬崖 FXIa / BACE1 / P2X7R / MDM2)：展示 MPO Top-10 (160 次评估预算 × 3 seeds) 与活性对映体锁定率",
+        min: 7.0, max: 8.1,
+        items: [
+          { name: "Ours M4 Full (+HSF, 15.4M)", val: 8.013, tag: "MPO 8.013 (#1) | pChEMBL 7.5135 (#1) | 锁定 37.5%", color: "#a62828", bold: true },
+          { name: "NV-GenMol-v2 (89M, 无手性)", val: 7.881, tag: "MPO 7.881 | pChEMBL 7.327 | 悬崖增益 0.00 / 锁定 0%", color: "#9ca3af" },
+          { name: "Ours M4 (基础两阶段, 无HSF)", val: 7.864, tag: "MPO 7.864 | pChEMBL 7.366 | 锁定 20.8%", color: "#ce6868", bold: true },
+          { name: "SAFE-GPT (87M, 11亿语料)", val: 7.862, tag: "MPO 7.862 | pChEMBL 7.362 | 锁定 31.7%", color: "#4a608a" },
+          { name: "SE(3)-Chiral-MiDi (3D 手性扩散)", val: 7.742, tag: "MPO 7.742 | pChEMBL 7.275 | 锁定 65.0%", color: "#7c93b8" },
+          { name: "REINVENT-Stereo (官方手性 Prior)", val: 7.698, tag: "MPO 7.698 | pChEMBL 7.121 | 锁定 52.5%", color: "#4a608a" },
+          { name: "Ours M2 + HSF (Chiral-NPE + HSF)", val: 7.528, tag: "MPO 7.528 (基础 M2: 7.469) | 锁定 15.8%", color: "#c96a44", bold: true },
+          { name: "Orig-NPE M1 + HSF (无手性 NPE)", val: 7.518, tag: "MPO 7.518 (基础 M1: 7.387) | 锁定 0.8%", color: "#9ca3af" },
+          { name: "JANUS-Stereo / ChiDFM", val: 7.499, tag: "MPO 7.499 / 7.420 | 锁定 43.3% / 30.8%", color: "#4a608a" }
+        ]
+      },
+      s3b: {
+        sub: "Suite 3B (PNAS Nexus 2025 官方 7 任务 + 对称 +HSF)：量子化学 sTDA-xTB 圆二色谱 CD Top-10 (R_vel)，附 Mestranol (5手性中心) 与 4LDE 对接",
+        min: 0, max: 400,
+        items: [
+          { name: "Ours M4 Full (+HSF, 15.4M)", val: 388.7, tag: "CD 388.7 (#1) | Mestranol 0.357 (#1) | 4LDE 11.20", color: "#a62828", bold: true },
+          { name: "SAFE-GPT (87M, 含片段进化)", val: 301.3, tag: "CD 301.3 | Mestranol 0.229 | 4LDE 11.03", color: "#4a608a" },
+          { name: "Ours M4 (基础两阶段, 无HSF)", val: 261.8, tag: "CD 261.8 | Mestranol 0.206 | 4LDE 11.67 (#1)", color: "#ce6868", bold: true },
+          { name: "Ours M2 + HSF (Chiral-NPE + HSF)", val: 233.2, tag: "CD 233.2 (+49.6% vs M2 155.9) | Mestranol 0.229", color: "#c96a44", bold: true },
+          { name: "REINVENT-Stereo (官方手性 Prior)", val: 211.5, tag: "CD 211.5 | Mestranol 0.219 | 4LDE 10.97", color: "#4a608a" },
+          { name: "JANUS-Stereo / ChiDFM", val: 197.2, tag: "CD 197.2 / 182.3 | Mestranol 0.205 / 0.186", color: "#4a608a" },
+          { name: "SE(3)-Chiral-MiDi (3D) / 基础 M2", val: 167.5, tag: "MiDi 167.5 / 基础 M2 155.9 | 4LDE 9.30 / 10.43", color: "#7c93b8" },
+          { name: "Orig-NPE M1 + HSF / 基础 M1", val: 30.6, tag: "CD 30.6 / 8.3 (即使加 +HSF 仍因丢手性受限)", color: "#9ca3af" },
+          { name: "NV-GenMol-v2 / NonStereo", val: 0.0, tag: "CD 0.0 (严格无手性) | GenMol Mestranol 0.260", color: "#9ca3af" }
+        ]
+      },
+      s3c: {
+        sub: "Suite 3C (Wikipedia 临床单一对映体药物 R 基团衍生，5 种碳手性药均值)：实心条 = 唯一新颖优效体产率 (%)；浅底条 = 总优效体保持率 (%)",
+        min: 0, max: 100,
+        items: [
+          { name: "Ours M4 Full (+HSF, 15.4M)", val: 99.72, bg: 100.0, tag: "99.7% 唯一 / 100% 总 (#1, 0% 劣效体污染; 全6药宏均 83.1% #1)", color: "#a62828", bold: true },
+          { name: "JANUS-Stereo (局部图变异)", val: 80.28, bg: 99.89, tag: "80.3% 唯一 / 99.9% 总 (全6药宏均 81.0%)", color: "#4a608a" },
+          { name: "Ours M4 (基础两阶段, 无HSF)", val: 79.83, bg: 88.11, tag: "79.8% 唯一 / 88.1% 总 (0% 劣效体污染)", color: "#ce6868", bold: true },
+          { name: "SAFE-GPT (87M, 11亿语料)", val: 72.06, bg: 75.89, tag: "72.1% 唯一 / 75.9% 总 (22.9% 劣效体污染)", color: "#4a608a" },
+          { name: "Ours M2 + HSF (Chiral-NPE + HSF)", val: 68.78, bg: 86.17, tag: "68.8% 唯一 / 86.2% 总 (且非碳亚砜 Esomeprazole 达 24.4%)", color: "#c96a44", bold: true },
+          { name: "Ours M2 (基础单阶段, 无HSF)", val: 52.56, bg: 53.17, tag: "52.6% 唯一 / 53.2% 总 (亚砜 Esomeprazole 15.8%)", color: "#e09a7a", bold: true },
+          { name: "REINVENT-Stereo (禁原样复制)", val: 18.44, bg: 82.44, tag: "18.4% 唯一 / 82.4% 总 (甲基末端重复坍缩)", color: "#4a608a" },
+          { name: "Orig-NPE M1+HSF / NV-GenMol-v2", val: 0.00, bg: 0.00, tag: "0.0% 优效体 (58.3% 外消旋毒副污染)", color: "#9ca3af" }
+        ]
+      },
+      s3e: {
+        sub: "Suite 3E (共晶活性构象 SO(3) 3D 形状+药效团严格新 Murcko 骨架跃迁，4 靶点)：SO(3) 对映选择性 3D 重叠 Top-10 与对映选择差值 EnantioGap",
+        min: 0.33, max: 0.50,
+        items: [
+          { name: "SAFE-GPT (87M, 11亿语料)", val: 0.4828, tag: "Sel 0.4828 | 3D Combo 0.4307 | EnantioGap +0.0581", color: "#4a608a" },
+          { name: "Ours M4 Full (+HSF, 15.4M)", val: 0.4587, tag: "Sel 0.4587 (#2, 仅 15.4M) | Combo 0.4241 | Gap +0.0397", color: "#a62828", bold: true },
+          { name: "SE(3)-Chiral-MiDi (3D 手性扩散)", val: 0.4485, tag: "Sel 0.4485 | 3D Combo 0.3986 | EnantioGap +0.0513", color: "#7c93b8" },
+          { name: "NV-GenMol-v2 (89M, 无手性)", val: 0.4374, tag: "Sel 0.4374 | 3D Combo 0.4374 | EnantioGap +0.0000", color: "#9ca3af" },
+          { name: "REINVENT-Stereo / JANUS-Stereo", val: 0.4292, tag: "Sel 0.4292 / 0.4271 | EnantioGap +0.0420 / +0.0266", color: "#4a608a" },
+          { name: "Ours M4 (基础两阶段, 无HSF)", val: 0.4113, tag: "Sel 0.4113 | 3D Combo 0.3946 | EnantioGap +0.0197", color: "#ce6868", bold: true },
+          { name: "Ours M2 + HSF (Chiral-NPE + HSF)", val: 0.3734, tag: "Sel 0.3734 (基础 M2: 0.3569) | EnantioGap +0.0096", color: "#c96a44", bold: true },
+          { name: "Orig-NPE M1 + HSF / 基础 M1", val: 0.3642, tag: "Sel 0.3642 / 0.3530 | EnantioGap +0.0010 / +0.0006", color: "#9ca3af" }
+        ]
+      },
+      mod2: {
+        sub: "Module 1 & 2 (全程 0 属性打分、0 高分片段筛选，同 ~15.4M 参数)：严格隔离分词器手性保持与两阶段双射端口解码的纯架构增益 (%)",
+        min: 0, max: 100,
+        items: [
+          { name: "M4 (Port-NPE + 两阶段双射端口指针)", val: 96.27, bg: 98.89, tag: "从头单连通 96.3% | 乱序重组 44.0% | k=3 多药效团 98.9%", color: "#a62828", bold: true },
+          { name: "M3 (Chiral-NPE + 两阶段无端口边扩散)", val: 71.83, bg: 74.91, tag: "从头单连通 71.8% | 乱序重组 1.5%  | k=3 多药效团 74.9%", color: "#7c93b8" },
+          { name: "M2 (Chiral-NPE + 单阶段 Graph DiT)", val: 35.77, bg: 91.22, tag: "从头单连通 35.8% | 连通条件手性 91.2% | 词表压缩 3.38x", color: "#c96a44", bold: true },
+          { name: "M1 (Orig-NPE + 单阶段 Graph DiT)", val: 30.00, bg: 27.07, tag: "从头单连通 30.0% | 连通条件手性 27.1% | 乱序手性仅 4.2%", color: "#9ca3af" }
+        ]
+      }
+    };
+
+    function render(key) {
+      const cfg = DATA[key];
+      document.getElementById("subtitle").textContent = cfg.sub;
+      const box = document.getElementById("rows");
+      box.innerHTML = "";
+      const span = Math.max(1e-6, cfg.max - cfg.min);
+      cfg.items.forEach(it => {
+        const pct = Math.max(1.0, Math.min(100, ((it.val - cfg.min) / span) * 100));
+        const bgPct = it.bg !== undefined ? Math.max(0, Math.min(100, ((it.bg - cfg.min) / span) * 100)) : 0;
+        const row = document.createElement("div");
+        row.className = "grid grid-cols-1 sm:grid-cols-12 items-center gap-1 sm:gap-2 text-xs";
+        row.innerHTML = `
+          <div class="sm:col-span-4 truncate ${it.bold ? 'font-semibold text-[var(--foreground)]' : 'text-[var(--muted-foreground)]'}" title="${it.name}">${it.name}</div>
+          <div class="sm:col-span-4 h-3.5 rounded bg-[var(--card)] border border-[var(--card-border)] relative overflow-hidden">
+            ${bgPct > 0 ? `<div class="h-full absolute left-0 top-0 opacity-25" style="width:${bgPct}%;background:${it.color}"></div>` : ''}
+            <div class="h-full relative rounded-r" style="width:${pct}%;background:${it.color}"></div>
+          </div>
+          <div class="sm:col-span-4 font-mono tabular-nums truncate ${it.bold ? 'font-semibold text-[var(--foreground)]' : 'text-[var(--muted-foreground)]'}" title="${it.tag}">${it.tag}</div>
+        `;
+        box.appendChild(row);
+      });
+      document.querySelectorAll("#tabs button").forEach(btn => {
+        const active = btn.dataset.tab === key;
+        btn.className = active
+          ? "px-2 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]"
+          : "px-2 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]";
+      });
+    }
+
+    document.querySelectorAll("#tabs button").forEach(btn => {
+      btn.addEventListener("click", () => render(btn.dataset.tab));
+    });
+    render("s3f");
+  </script>
+</body>
+</html>

@@ -1,8 +1,51 @@
-# Reversible GraphBPE + SAFE tokenization
+# Reversible GraphBPE + SAFE tokenization & Chirality-Preserving Two-Stage Port-NPE
 
-[Interactive results and token-by-token example](https://zeyuanyu195-design.github.io/molecular-tokenizer/#vocabulary-results)
+- [Interactive 6-Suite Chirality Benchmark & First-Principles Ablation Explorer](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/chiral-npe-benchmarks/) ([source HTML](docs/chiral-npe-benchmarks/index.html) · [5-slide visual summary PDF](docs/chiral-npe-benchmarks/chiral_npe_6suites_5pages.pdf) · [full audited report](experiments/chiral_npe_and_two_stage/results/chiral_npe_first_principles/first_principles_complete_report.md))
+- [Interactive GenMol-guided optimization & DemoDiff-0.7B vs Two-Stage explorer](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/genmol-demodiff/) ([source HTML](docs/genmol-demodiff/index.html))
+- [Interactive two-stage permutation-invariant 3k NPE + port-pointer report](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/two-stage-safe/) ([source HTML](docs/two-stage-safe/index.html))
+- [Interactive tokenization results and token-by-token example](https://zeyuanyu195-design.github.io/molecular-tokenizer/#vocabulary-results)
 
-## Latest result — 44,329 boundary-preserving records
+## Latest update — First-principles chirality-preserving NPE (`Chiral-NPE` & `Port-NPE`), two-stage port assembly, and 6-suite chirality benchmarks
+
+All reproducible code, evaluation suites, and raw 3-seed JSON outputs (`4,160` audited cells, zero seed/reference leakage) are organized under [`experiments/chiral_npe_and_two_stage/`](experiments/chiral_npe_and_two_stage/) and [`experiments/single_id_3k_ablation/`](experiments/single_id_3k_ablation/).
+
+![First-principles chirality benchmark overview](docs/chiral-npe-benchmarks/fig_chiral_benchmark_overview.png)
+
+### 1. Two chirality-preserving NPE representations (`|V| = 3,000`, `89,792` unseen ChEMBL-35 test molecules)
+
+- **`Chiral-NPE` (unported half-edge chiral slots, [`codec_chiral_npe.py`](experiments/chiral_npe_and_two_stage/codec_chiral_npe.py)):** Retains original unported NPE motifs and compression (`3.38x` atoms/node) while attaching a discrete 21-class stereo/charge slot to each directed inter-motif half-edge, recovering tetrahedral and *E/Z* stereochemistry directly on 2D graphs via neighbor-permutation parity.
+- **`Port-NPE` (explicit attachment ports, [`codec_ported_safe.py`](experiments/chiral_npe_and_two_stage/codec_ported_safe.py)):** Retains explicit open ports (`[*:1]..[*:d]`) on Kekulized NPE motifs (`2.54x` compression) with hierarchical merge-tree backoff so local tetrahedral chirality is locked inside each motif token without 1D sequence linearization.
+
+| Tokenizer (`\|V\| = 3,000`) | Atoms / Node (↑) | Shuffled 2D Exact (%) | Shuffled Tetrahedral Exact (%) | Shuffled *E/Z* Exact (%) | Wiki-26 Clinical Exact |
+|---|---:|---:|---:|---:|---:|
+| `Orig-NPE` (DemoDiff 3k) | 3.455x | 94.73 | 4.20 | 6.18 | 3 / 26 (11.54%) |
+| `Port-NPE` (Ported 3k) | 2.543x | 95.14 | **95.37** | 47.11 | 24 / 26 (92.31%) |
+| `Chiral-NPE` (Half-edge slot 3k) | 3.378x | 95.07 | 95.22 | **91.92** | **26 / 26 (100.00%)** |
+
+### 2. Zero-oracle parameter-matched (`~15.4M`) backbone ablation (`0` property calls, `0` `HSF`)
+
+| Model (~15.4M) | Representation & Architecture | De Novo Strict Single (%) | Shuffled Chiral Assembly (%) | Conditional `Chiral \| 2D` (Wiki-11 %) | Multi-Pharmacophore `k=3` (%) |
+|---|---|---:|---:|---:|---:|
+| `M1` (15.03M) | `Orig-NPE` + Single-Stage Graph DiT | 30.00 | 0.00 | 27.07 | 13.61 |
+| `M2` (15.24M) | `Chiral-NPE` + Single-Stage Graph DiT | 35.77 | 0.00 | 91.22 | 15.65 |
+| `M3` (15.82M) | `Chiral-NPE` + Two-Stage Set DiT + Edge DiT | 71.83 | 1.50 | 89.10 | 74.91 |
+| **`M4` (15.43M)** | **`Port-NPE` + Two-Stage Set DiT + Bijective Port Pointer** | **96.27** | **44.00** | **100.00** | **98.89** |
+
+### 3. Five downstream chirality-sensitive drug design benchmarks + symmetric High-Score Fragment (`+HSF`) mechanism
+
+Under matched oracle evaluation budgets (`0` extra oracle calls, `0` online gradient fine-tuning, 3 seeds `[101, 202, 303]`), **`Ours M4 Full (Port-NPE + Two-Stage Port Pointer + HSF, 15.4M)`** ranks **#1 on 4 of 5 downstream suites and #2 on 1** against 1D (`SAFE-GPT 87M`, `NV-GenMol-v2 89M`, `REINVENT-Stereo`), 2D (`JANUS-Stereo`, `DemoDiff-0.7B`, `ChiDFM`), and 3D (`E(3)-EDM`, `E(3)-MiDi`, `SE(3)-Chiral-MiDi`) baselines:
+
+- **Suite 3F — Dual-chiral-warhead fragment linking (`VHL-PROTAC`, `Paxlovid`, `Indinavir`, `Perindopril`):** `99.58%` unique dual-eutomer yield (**#1/16**; `Base M4` `58.26%`, `JANUS-Stereo` `13.75%`, `NV-GenMol-v2` `0.00%` chiral / `52.78%` 2D, `SAFE-GPT` `0.28%`).
+- **Suite 3C — Clinical enantiopure analog generation (`Wikipedia: Enantiopure_drug`):** `99.72%` unique novel eutomer yield with `0.00%` distomer contamination across the 5 carbon-chiral drugs (**#1/16**, `83.10%` macro across all 6 drugs **#1/16**); non-carbon sulfoxide `Esomeprazole` (`[S@@]=O`, OOV in 3k `Port-NPE`) is covered by `Ours M2 + HSF` (`24.44%`).
+- **Suite 3B — *PNAS Nexus* (2025) 7-task stereogeneration benchmark:** **#1/15** on quantum `sTDA-xTB` circular dichroism (`388.72` vs `SAFE-GPT` `301.31`, `M4 Base` `261.83`, `M2+HSF` `233.21`, `REINVENT-Stereo` `211.50`, `M1+HSF` `30.61`), **#1/15** on 5-stereocenter `fp-mestranol` (`0.3573`), and **#1/15** on `fp-albuterol` (`0.3329`).
+- **Suite 3D — *StereoAtlas* (*Nature Scientific Data* 2026) wet-lab chiral-cliff optimization (`FXIa`, `BACE1`, `P2X7R`, `MDM2`):** **#1/15** on both Macro `MPO Top-10` (`8.0133`) and `pChEMBL Top-10` (`7.5135`).
+- **Suite 3E — Bioactive co-crystal $SO(3)$ 3D shape + pharmacophore novel-Murcko scaffold hopping:** **#2/15** (`0.4587`), behind `1.1B`-corpus `SAFE-GPT (87M)` (`0.4828`, #1) and ahead of `SE(3)-Chiral-MiDi` (`0.4485`, #3) and `NV-GenMol-v2` (`0.4374`, #4).
+
+See [`first_principles_complete_report.md`](experiments/chiral_npe_and_two_stage/results/chiral_npe_first_principles/first_principles_complete_report.md) and [`module3_expanded_6suite_report.json`](experiments/chiral_npe_and_two_stage/results/chiral_npe_first_principles/module3_expanded_6suite_report.json) for full per-task metrics and methodological boundary notes.
+
+---
+
+## Earlier result — 44,329 boundary-preserving records
 
 We compare **whole-fragment lookup with base-token fallback** against **whole-fragment lookup with within-fragment BPE fallback**, at the same total model vocabulary budget. Both preserve complete SAFE strings, including connection labels, bond/stereo symbols and dots.
 

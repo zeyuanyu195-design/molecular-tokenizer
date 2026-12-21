@@ -1,0 +1,4477 @@
+{
+  "phase": "expanded_6suites_full",
+  "selected_single_primary_model": {
+    "selected_arch": "M4",
+    "module2_composite_breakdown": {
+      "M2": {
+        "eval2a_strict_pct": 35.767,
+        "eval2a_morgan_fcd": 5.96,
+        "eval2b_chiral_assembly_pct": 0.0,
+        "eval2c_mean_chiral_core_pct": 49.72,
+        "eval2d_k2_chiral_pct": 26.94,
+        "composite_score": 42.855
+      },
+      "M3": {
+        "eval2a_strict_pct": 71.833,
+        "eval2a_morgan_fcd": 9.114,
+        "eval2b_chiral_assembly_pct": 1.5,
+        "eval2c_mean_chiral_core_pct": 77.72,
+        "eval2d_k2_chiral_pct": 77.78,
+        "composite_score": 60.884
+      },
+      "M4": {
+        "eval2a_strict_pct": 96.267,
+        "eval2a_morgan_fcd": 3.435,
+        "eval2b_chiral_assembly_pct": 44.0,
+        "eval2c_mean_chiral_core_pct": 93.03,
+        "eval2d_k2_chiral_pct": 98.43,
+        "composite_score": 84.169
+      }
+    },
+    "reason": "Selected SINGLE primary model M4 from Module 2 ablation (M2=42.855, M3=60.884, M4=84.169; zero variant soup in Module 3)."
+  },
+  "theoretical_reflection_verification": {
+    "e3_edm_reflection_equivariance_max_err": 0.0,
+    "e3_midi_reflection_equivariance_max_err": 0.0,
+    "se3_chiral_midi_reflection_asymmetry_signal": 0.003702710382640362
+  },
+  "suite3a_enantiomeric_distribution_vs_3d_models": {
+    "cmcds_imb_70_30": {
+      "target_r_pct": 70.0,
+      "target_ee_pct": 40.0,
+      "training_info": {
+        "E3_EDM": {
+          "params": 1572688,
+          "final_loss": 1.78677,
+          "wall_seconds": 461.78
+        },
+        "E3_MiDi": {
+          "params": 1209578,
+          "final_loss": 2.49661,
+          "wall_seconds": 327.8
+        },
+        "SE3_Chiral_MiDi": {
+          "params": 1256906,
+          "final_loss": 2.48891,
+          "wall_seconds": 362.27
+        },
+        "ChiDFM": {
+          "params": 2491247,
+          "final_loss": 2.57902,
+          "wall_seconds": 309.35
+        },
+        "DeFoG": {
+          "params": 2491247,
+          "final_loss": 1.86674,
+          "wall_seconds": 302.51
+        }
+      },
+      "models": {
+        "E3_EDM_3D": {
+          "largest_comp_valid_pct": 96.73,
+          "strict_valid_pct": 0.0,
+          "unique_valid_pct": 0.0,
+          "chiral_mol_pct_of_valid": 0.0,
+          "r_fraction_pct": 50.0,
+          "ee_pct": 0.0,
+          "abs_ee_error_pct": 40.0,
+          "abs_r_error_pct": 20.0,
+          "molecules_per_sec": 27.81,
+          "ee_std": 0.0
+        },
+        "E3_MiDi_2D3D": {
+          "largest_comp_valid_pct": 30.93,
+          "strict_valid_pct": 1.07,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 85.93,
+          "r_fraction_pct": 45.03,
+          "ee_pct": -9.94,
+          "abs_ee_error_pct": 49.94,
+          "abs_r_error_pct": 24.97,
+          "molecules_per_sec": 96.11,
+          "ee_std": 23.88
+        },
+        "SE3_Chiral_MiDi_2D3D": {
+          "largest_comp_valid_pct": 44.93,
+          "strict_valid_pct": 0.27,
+          "unique_valid_pct": 33.33,
+          "chiral_mol_pct_of_valid": 16.67,
+          "r_fraction_pct": 44.02,
+          "ee_pct": -11.96,
+          "abs_ee_error_pct": 51.96,
+          "abs_r_error_pct": 25.98,
+          "molecules_per_sec": 89.3,
+          "ee_std": 9.96
+        },
+        "ChiDFM_AtomFlow": {
+          "largest_comp_valid_pct": 34.33,
+          "strict_valid_pct": 13.67,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 78.4,
+          "r_fraction_pct": 70.77,
+          "ee_pct": 41.53,
+          "abs_ee_error_pct": 22.64,
+          "abs_r_error_pct": 11.32,
+          "molecules_per_sec": 253.22,
+          "ee_std": 24.89
+        },
+        "DeFoG_AchiralFlow": {
+          "largest_comp_valid_pct": 36.0,
+          "strict_valid_pct": 14.93,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 0.0,
+          "r_fraction_pct": 50.0,
+          "ee_pct": 0.0,
+          "abs_ee_error_pct": 40.0,
+          "abs_r_error_pct": 20.0,
+          "molecules_per_sec": 254.05,
+          "ee_std": 0.0
+        },
+        "Orig_NPE_GraphDiT_M1": {
+          "largest_comp_valid_pct": 100.0,
+          "strict_valid_pct": 49.93,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 11.02,
+          "r_fraction_pct": 49.1,
+          "ee_pct": -1.8,
+          "abs_ee_error_pct": 41.8,
+          "abs_r_error_pct": 20.9,
+          "molecules_per_sec": 563.94,
+          "ee_std": 16.71
+        },
+        "Ours_M2_ChiralNPE_GraphDiT": {
+          "largest_comp_valid_pct": 99.6,
+          "strict_valid_pct": 35.27,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 51.47,
+          "r_fraction_pct": 51.03,
+          "ee_pct": 2.06,
+          "abs_ee_error_pct": 37.94,
+          "abs_r_error_pct": 18.97,
+          "molecules_per_sec": 518.74,
+          "ee_std": 8.42
+        },
+        "Ours_M4_PortNPE_TwoStage": {
+          "largest_comp_valid_pct": 93.8,
+          "strict_valid_pct": 93.27,
+          "unique_valid_pct": 99.58,
+          "chiral_mol_pct_of_valid": 87.92,
+          "r_fraction_pct": 54.36,
+          "ee_pct": 8.73,
+          "abs_ee_error_pct": 31.27,
+          "abs_r_error_pct": 15.64,
+          "molecules_per_sec": 88.01,
+          "ee_std": 5.74
+        }
+      }
+    },
+    "enantiopure_100_0": {
+      "target_r_pct": 100.0,
+      "target_ee_pct": 100.0,
+      "training_info": {
+        "E3_EDM": {
+          "params": 1572688,
+          "final_loss": 1.77375,
+          "wall_seconds": 392.92
+        },
+        "E3_MiDi": {
+          "params": 1209578,
+          "final_loss": 2.51736,
+          "wall_seconds": 281.74
+        },
+        "SE3_Chiral_MiDi": {
+          "params": 1256906,
+          "final_loss": 2.50639,
+          "wall_seconds": 316.13
+        },
+        "ChiDFM": {
+          "params": 2491247,
+          "final_loss": 2.44325,
+          "wall_seconds": 262.34
+        },
+        "DeFoG": {
+          "params": 2491247,
+          "final_loss": 1.85851,
+          "wall_seconds": 262.09
+        }
+      },
+      "models": {
+        "E3_EDM_3D": {
+          "largest_comp_valid_pct": 96.0,
+          "strict_valid_pct": 0.0,
+          "unique_valid_pct": 0.0,
+          "chiral_mol_pct_of_valid": 0.0,
+          "r_fraction_pct": 66.67,
+          "ee_pct": 33.33,
+          "abs_ee_error_pct": 66.67,
+          "abs_r_error_pct": 33.33,
+          "molecules_per_sec": 27.79,
+          "ee_std": 47.14
+        },
+        "E3_MiDi_2D3D": {
+          "largest_comp_valid_pct": 32.87,
+          "strict_valid_pct": 0.13,
+          "unique_valid_pct": 66.67,
+          "chiral_mol_pct_of_valid": 66.67,
+          "r_fraction_pct": 55.72,
+          "ee_pct": 11.44,
+          "abs_ee_error_pct": 88.56,
+          "abs_r_error_pct": 44.28,
+          "molecules_per_sec": 97.05,
+          "ee_std": 7.6
+        },
+        "SE3_Chiral_MiDi_2D3D": {
+          "largest_comp_valid_pct": 28.6,
+          "strict_valid_pct": 0.73,
+          "unique_valid_pct": 66.67,
+          "chiral_mol_pct_of_valid": 61.11,
+          "r_fraction_pct": 46.11,
+          "ee_pct": -7.78,
+          "abs_ee_error_pct": 107.78,
+          "abs_r_error_pct": 53.89,
+          "molecules_per_sec": 89.71,
+          "ee_std": 36.95
+        },
+        "ChiDFM_AtomFlow": {
+          "largest_comp_valid_pct": 27.73,
+          "strict_valid_pct": 10.87,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 82.94,
+          "r_fraction_pct": 98.47,
+          "ee_pct": 96.93,
+          "abs_ee_error_pct": 3.07,
+          "abs_r_error_pct": 1.53,
+          "molecules_per_sec": 253.92,
+          "ee_std": 2.17
+        },
+        "DeFoG_AchiralFlow": {
+          "largest_comp_valid_pct": 31.6,
+          "strict_valid_pct": 15.87,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 0.0,
+          "r_fraction_pct": 50.0,
+          "ee_pct": 0.0,
+          "abs_ee_error_pct": 100.0,
+          "abs_r_error_pct": 50.0,
+          "molecules_per_sec": 254.84,
+          "ee_std": 0.0
+        },
+        "Orig_NPE_GraphDiT_M1": {
+          "largest_comp_valid_pct": 100.0,
+          "strict_valid_pct": 50.07,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 5.71,
+          "r_fraction_pct": 66.67,
+          "ee_pct": 33.33,
+          "abs_ee_error_pct": 66.67,
+          "abs_r_error_pct": 33.33,
+          "molecules_per_sec": 562.69,
+          "ee_std": 13.61
+        },
+        "Ours_M2_ChiralNPE_GraphDiT": {
+          "largest_comp_valid_pct": 99.53,
+          "strict_valid_pct": 50.13,
+          "unique_valid_pct": 100.0,
+          "chiral_mol_pct_of_valid": 48.05,
+          "r_fraction_pct": 54.32,
+          "ee_pct": 8.64,
+          "abs_ee_error_pct": 91.36,
+          "abs_r_error_pct": 45.68,
+          "molecules_per_sec": 516.16,
+          "ee_std": 3.9
+        },
+        "Ours_M4_PortNPE_TwoStage": {
+          "largest_comp_valid_pct": 93.8,
+          "strict_valid_pct": 93.0,
+          "unique_valid_pct": 99.93,
+          "chiral_mol_pct_of_valid": 90.18,
+          "r_fraction_pct": 64.6,
+          "ee_pct": 29.21,
+          "abs_ee_error_pct": 70.79,
+          "abs_r_error_pct": 35.4,
+          "molecules_per_sec": 86.04,
+          "ee_std": 5.15
+        }
+      }
+    }
+  },
+  "suite3b_pnas_nexus_2025_stereogeneration": {
+    "JANUS_NonStereo": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.173,
+        "direct_chiral_top10": 0.1568,
+        "pnas_racemic_draw_top1": 0.173,
+        "pnas_racemic_draw_top10": 0.1568,
+        "achiral_2d_top1": 0.173,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2097,
+        "direct_chiral_top10": 0.1871,
+        "pnas_racemic_draw_top1": 0.2133,
+        "pnas_racemic_draw_top10": 0.1889,
+        "achiral_2d_top1": 0.2133,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 0.0,
+        "rotatory_strength_top10": 0.0,
+        "cd_uv_210_380_auc_top10": 0.0,
+        "cd_vis_450_550_auc_top10": 0.0
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 6.9,
+        "top10_ds_kcal": 2.593,
+        "top25_ds_kcal": 1.037,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.6,
+        "top10_ds_kcal": 7.287,
+        "top25_ds_kcal": 3.547,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 9.633,
+        "top10_ds_kcal": 7.67,
+        "top25_ds_kcal": 3.463,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.233,
+        "top10_ds_kcal": 5.417,
+        "top25_ds_kcal": 2.851,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      }
+    },
+    "JANUS_Stereo": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.1939,
+        "direct_chiral_top10": 0.1742,
+        "pnas_racemic_draw_top1": 0.1939,
+        "pnas_racemic_draw_top10": 0.1742,
+        "achiral_2d_top1": 0.1939,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2051,
+        "direct_chiral_top10": 0.1872,
+        "pnas_racemic_draw_top1": 0.2051,
+        "pnas_racemic_draw_top10": 0.1875,
+        "achiral_2d_top1": 0.2078,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 320.422,
+        "rotatory_strength_top10": 197.146,
+        "cd_uv_210_380_auc_top10": 1356.535,
+        "cd_vis_450_550_auc_top10": 168.1652
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 8.1,
+        "top10_ds_kcal": 2.423,
+        "top25_ds_kcal": 0.969,
+        "top_hits_enantioselective_gap_kcal": 0.425
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.467,
+        "top10_ds_kcal": 4.933,
+        "top25_ds_kcal": 1.973,
+        "top_hits_enantioselective_gap_kcal": 0.177
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 10.067,
+        "top10_ds_kcal": 3.013,
+        "top25_ds_kcal": 1.205,
+        "top_hits_enantioselective_gap_kcal": -0.35
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.367,
+        "top10_ds_kcal": 5.473,
+        "top25_ds_kcal": 2.189,
+        "top_hits_enantioselective_gap_kcal": 0.12
+      }
+    },
+    "REINVENT_NonStereo": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.198,
+        "direct_chiral_top10": 0.1659,
+        "pnas_racemic_draw_top1": 0.198,
+        "pnas_racemic_draw_top10": 0.1664,
+        "achiral_2d_top1": 0.198,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2031,
+        "direct_chiral_top10": 0.1647,
+        "pnas_racemic_draw_top1": 0.206,
+        "pnas_racemic_draw_top10": 0.165,
+        "achiral_2d_top1": 0.2089,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 0.0,
+        "rotatory_strength_top10": 0.0,
+        "cd_uv_210_380_auc_top10": 0.0,
+        "cd_vis_450_550_auc_top10": 0.0
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 7.9,
+        "top10_ds_kcal": 6.213,
+        "top25_ds_kcal": 4.107,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.4,
+        "top10_ds_kcal": 8.697,
+        "top25_ds_kcal": 8.083,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 11.267,
+        "top10_ds_kcal": 10.26,
+        "top25_ds_kcal": 9.572,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.267,
+        "top10_ds_kcal": 6.91,
+        "top25_ds_kcal": 6.492,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      }
+    },
+    "REINVENT_Stereo": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.1917,
+        "direct_chiral_top10": 0.1653,
+        "pnas_racemic_draw_top1": 0.1917,
+        "pnas_racemic_draw_top10": 0.1653,
+        "achiral_2d_top1": 0.1941,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2187,
+        "direct_chiral_top10": 0.1646,
+        "pnas_racemic_draw_top1": 0.2187,
+        "pnas_racemic_draw_top10": 0.1646,
+        "achiral_2d_top1": 0.2187,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 365.555,
+        "rotatory_strength_top10": 211.499,
+        "cd_uv_210_380_auc_top10": 480.636,
+        "cd_vis_450_550_auc_top10": 25.6079
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 8.267,
+        "top10_ds_kcal": 6.23,
+        "top25_ds_kcal": 4.301,
+        "top_hits_enantioselective_gap_kcal": 0.213
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.2,
+        "top10_ds_kcal": 8.58,
+        "top25_ds_kcal": 7.964,
+        "top_hits_enantioselective_gap_kcal": 0.173
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 10.967,
+        "top10_ds_kcal": 10.197,
+        "top25_ds_kcal": 9.445,
+        "top_hits_enantioselective_gap_kcal": 0.267
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.5,
+        "top10_ds_kcal": 6.89,
+        "top25_ds_kcal": 6.449,
+        "top_hits_enantioselective_gap_kcal": 0.127
+      }
+    },
+    "SE3_Chiral_MiDi_3D": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.166,
+        "direct_chiral_top10": 0.1483,
+        "pnas_racemic_draw_top1": 0.166,
+        "pnas_racemic_draw_top10": 0.1483,
+        "achiral_2d_top1": 0.166,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.1916,
+        "direct_chiral_top10": 0.188,
+        "pnas_racemic_draw_top1": 0.1916,
+        "pnas_racemic_draw_top10": 0.1885,
+        "achiral_2d_top1": 0.1916,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 209.988,
+        "rotatory_strength_top10": 167.482,
+        "cd_uv_210_380_auc_top10": 1273.603,
+        "cd_vis_450_550_auc_top10": 931.0668
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 7.467,
+        "top10_ds_kcal": 6.767,
+        "top25_ds_kcal": 5.28,
+        "top_hits_enantioselective_gap_kcal": -0.0
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.9,
+        "top10_ds_kcal": 8.54,
+        "top25_ds_kcal": 7.641,
+        "top_hits_enantioselective_gap_kcal": 0.227
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 9.3,
+        "top10_ds_kcal": 8.74,
+        "top25_ds_kcal": 7.757,
+        "top_hits_enantioselective_gap_kcal": 0.38
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.533,
+        "top10_ds_kcal": 7.233,
+        "top25_ds_kcal": 6.633,
+        "top_hits_enantioselective_gap_kcal": 0.393
+      }
+    },
+    "ChiDFM_AtomFlow": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.1591,
+        "direct_chiral_top10": 0.13,
+        "pnas_racemic_draw_top1": 0.1591,
+        "pnas_racemic_draw_top10": 0.13,
+        "achiral_2d_top1": 0.1591,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.1859,
+        "direct_chiral_top10": 0.1853,
+        "pnas_racemic_draw_top1": 0.1859,
+        "pnas_racemic_draw_top10": 0.1853,
+        "achiral_2d_top1": 0.1859,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 250.0,
+        "rotatory_strength_top10": 182.26,
+        "cd_uv_210_380_auc_top10": 1494.217,
+        "cd_vis_450_550_auc_top10": 498.5864
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 7.133,
+        "top10_ds_kcal": 5.817,
+        "top25_ds_kcal": 4.149,
+        "top_hits_enantioselective_gap_kcal": 0.17
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.833,
+        "top10_ds_kcal": 5.173,
+        "top25_ds_kcal": 4.101,
+        "top_hits_enantioselective_gap_kcal": 0.461
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 9.4,
+        "top10_ds_kcal": 5.417,
+        "top25_ds_kcal": 4.329,
+        "top_hits_enantioselective_gap_kcal": 0.743
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.567,
+        "top10_ds_kcal": 7.33,
+        "top25_ds_kcal": 5.847,
+        "top_hits_enantioselective_gap_kcal": 0.38
+      }
+    },
+    "SAFE_GPT_87M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.2013,
+        "direct_chiral_top10": 0.1689,
+        "pnas_racemic_draw_top1": 0.2013,
+        "pnas_racemic_draw_top10": 0.1689,
+        "achiral_2d_top1": 0.2013,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2292,
+        "direct_chiral_top10": 0.205,
+        "pnas_racemic_draw_top1": 0.2292,
+        "pnas_racemic_draw_top10": 0.205,
+        "achiral_2d_top1": 0.2292,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 780.196,
+        "rotatory_strength_top10": 301.31,
+        "cd_uv_210_380_auc_top10": 1082.38,
+        "cd_vis_450_550_auc_top10": 710.5371
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 8.9,
+        "top10_ds_kcal": 7.73,
+        "top25_ds_kcal": 5.981,
+        "top_hits_enantioselective_gap_kcal": 0.227
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.333,
+        "top10_ds_kcal": 8.537,
+        "top25_ds_kcal": 7.539,
+        "top_hits_enantioselective_gap_kcal": -0.013
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 11.033,
+        "top10_ds_kcal": 9.98,
+        "top25_ds_kcal": 9.067,
+        "top_hits_enantioselective_gap_kcal": 0.447
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.567,
+        "top10_ds_kcal": 6.98,
+        "top25_ds_kcal": 5.992,
+        "top_hits_enantioselective_gap_kcal": 0.047
+      }
+    },
+    "NV_GenMol_v2_89M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.2396,
+        "direct_chiral_top10": 0.2038,
+        "pnas_racemic_draw_top1": 0.2396,
+        "pnas_racemic_draw_top10": 0.2038,
+        "achiral_2d_top1": 0.2396,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2597,
+        "direct_chiral_top10": 0.2354,
+        "pnas_racemic_draw_top1": 0.2654,
+        "pnas_racemic_draw_top10": 0.2376,
+        "achiral_2d_top1": 0.2654,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 0.0,
+        "rotatory_strength_top10": 0.0,
+        "cd_uv_210_380_auc_top10": 0.0,
+        "cd_vis_450_550_auc_top10": 0.0
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 8.633,
+        "top10_ds_kcal": 7.627,
+        "top25_ds_kcal": 6.457,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.7,
+        "top10_ds_kcal": 8.623,
+        "top25_ds_kcal": 7.839,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 11.533,
+        "top10_ds_kcal": 9.703,
+        "top25_ds_kcal": 8.568,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.367,
+        "top10_ds_kcal": 6.71,
+        "top25_ds_kcal": 6.117,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      }
+    },
+    "DemoDiff_07B_740M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.154,
+        "direct_chiral_top10": 0.1334,
+        "pnas_racemic_draw_top1": 0.154,
+        "pnas_racemic_draw_top10": 0.1334,
+        "achiral_2d_top1": 0.154,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.134,
+        "direct_chiral_top10": 0.1123,
+        "pnas_racemic_draw_top1": 0.134,
+        "pnas_racemic_draw_top10": 0.1128,
+        "achiral_2d_top1": 0.134,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 84.254,
+        "rotatory_strength_top10": 22.748,
+        "cd_uv_210_380_auc_top10": 0.681,
+        "cd_vis_450_550_auc_top10": 24.9537
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 7.933,
+        "top10_ds_kcal": 2.39,
+        "top25_ds_kcal": 2.261,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 7.367,
+        "top10_ds_kcal": 2.991,
+        "top25_ds_kcal": 1.648,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 8.633,
+        "top10_ds_kcal": 2.447,
+        "top25_ds_kcal": 1.633,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 4.367,
+        "top10_ds_kcal": 0.86,
+        "top25_ds_kcal": 0.521,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_15M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.1659,
+        "direct_chiral_top10": 0.1477,
+        "pnas_racemic_draw_top1": 0.1659,
+        "pnas_racemic_draw_top10": 0.1477,
+        "achiral_2d_top1": 0.1659,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.1555,
+        "direct_chiral_top10": 0.1394,
+        "pnas_racemic_draw_top1": 0.1572,
+        "pnas_racemic_draw_top10": 0.1405,
+        "achiral_2d_top1": 0.1572,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 53.678,
+        "rotatory_strength_top10": 8.288,
+        "cd_uv_210_380_auc_top10": 0.0,
+        "cd_vis_450_550_auc_top10": 0.0
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 8.2,
+        "top10_ds_kcal": 2.96,
+        "top25_ds_kcal": 1.222,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.333,
+        "top10_ds_kcal": 3.06,
+        "top25_ds_kcal": 1.305,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 8.8,
+        "top10_ds_kcal": 4.213,
+        "top25_ds_kcal": 1.685,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.133,
+        "top10_ds_kcal": 3.747,
+        "top25_ds_kcal": 1.541,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_15M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.2015,
+        "direct_chiral_top10": 0.1621,
+        "pnas_racemic_draw_top1": 0.2015,
+        "pnas_racemic_draw_top10": 0.1621,
+        "achiral_2d_top1": 0.2015,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.1697,
+        "direct_chiral_top10": 0.1513,
+        "pnas_racemic_draw_top1": 0.1697,
+        "pnas_racemic_draw_top10": 0.1519,
+        "achiral_2d_top1": 0.1697,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 270.529,
+        "rotatory_strength_top10": 155.907,
+        "cd_uv_210_380_auc_top10": 289.348,
+        "cd_vis_450_550_auc_top10": 11.5065
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 6.8,
+        "top10_ds_kcal": 2.69,
+        "top25_ds_kcal": 1.076,
+        "top_hits_enantioselective_gap_kcal": -0.25
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.833,
+        "top10_ds_kcal": 3.92,
+        "top25_ds_kcal": 1.568,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 10.433,
+        "top10_ds_kcal": 3.913,
+        "top25_ds_kcal": 1.565,
+        "top_hits_enantioselective_gap_kcal": -0.1
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.067,
+        "top10_ds_kcal": 4.09,
+        "top25_ds_kcal": 1.636,
+        "top_hits_enantioselective_gap_kcal": 0.011
+      }
+    },
+    "Ours_M4_PortNPE_TwoStage_15M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.2238,
+        "direct_chiral_top10": 0.1693,
+        "pnas_racemic_draw_top1": 0.2238,
+        "pnas_racemic_draw_top10": 0.1696,
+        "achiral_2d_top1": 0.2238,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2055,
+        "direct_chiral_top10": 0.1768,
+        "pnas_racemic_draw_top1": 0.211,
+        "pnas_racemic_draw_top10": 0.1775,
+        "achiral_2d_top1": 0.211,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 610.972,
+        "rotatory_strength_top10": 261.83,
+        "cd_uv_210_380_auc_top10": 421.283,
+        "cd_vis_450_550_auc_top10": 48.2947
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 8.1,
+        "top10_ds_kcal": 6.263,
+        "top25_ds_kcal": 2.864,
+        "top_hits_enantioselective_gap_kcal": 0.087
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.167,
+        "top10_ds_kcal": 8.427,
+        "top25_ds_kcal": 7.188,
+        "top_hits_enantioselective_gap_kcal": 0.007
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 11.667,
+        "top10_ds_kcal": 9.963,
+        "top25_ds_kcal": 7.523,
+        "top_hits_enantioselective_gap_kcal": -0.318
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.767,
+        "top10_ds_kcal": 6.92,
+        "top25_ds_kcal": 5.941,
+        "top_hits_enantioselective_gap_kcal": -0.047
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_HSF_15M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.204,
+        "direct_chiral_top10": 0.1739,
+        "pnas_racemic_draw_top1": 0.204,
+        "pnas_racemic_draw_top10": 0.1742,
+        "achiral_2d_top1": 0.2138,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2217,
+        "direct_chiral_top10": 0.1727,
+        "pnas_racemic_draw_top1": 0.2268,
+        "pnas_racemic_draw_top10": 0.1738,
+        "achiral_2d_top1": 0.2268,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 141.669,
+        "rotatory_strength_top10": 30.608,
+        "cd_uv_210_380_auc_top10": 71.816,
+        "cd_vis_450_550_auc_top10": 0.0
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 7.767,
+        "top10_ds_kcal": 3.86,
+        "top25_ds_kcal": 1.544,
+        "top_hits_enantioselective_gap_kcal": 3.2
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.933,
+        "top10_ds_kcal": 6.437,
+        "top25_ds_kcal": 2.575,
+        "top_hits_enantioselective_gap_kcal": -0.6
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 10.433,
+        "top10_ds_kcal": 7.9,
+        "top25_ds_kcal": 3.384,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.867,
+        "top10_ds_kcal": 5.55,
+        "top25_ds_kcal": 2.435,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_HSF_15M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.2082,
+        "direct_chiral_top10": 0.1715,
+        "pnas_racemic_draw_top1": 0.2082,
+        "pnas_racemic_draw_top10": 0.1715,
+        "achiral_2d_top1": 0.2082,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2285,
+        "direct_chiral_top10": 0.1761,
+        "pnas_racemic_draw_top1": 0.2392,
+        "pnas_racemic_draw_top10": 0.1775,
+        "achiral_2d_top1": 0.2392,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 423.187,
+        "rotatory_strength_top10": 233.212,
+        "cd_uv_210_380_auc_top10": 495.727,
+        "cd_vis_450_550_auc_top10": 44.3579
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 6.9,
+        "top10_ds_kcal": 2.863,
+        "top25_ds_kcal": 1.145,
+        "top_hits_enantioselective_gap_kcal": 0.26
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 8.533,
+        "top10_ds_kcal": 6.497,
+        "top25_ds_kcal": 2.768,
+        "top_hits_enantioselective_gap_kcal": -0.003
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 10.667,
+        "top10_ds_kcal": 8.11,
+        "top25_ds_kcal": 3.495,
+        "top_hits_enantioselective_gap_kcal": 0.026
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.2,
+        "top10_ds_kcal": 4.9,
+        "top25_ds_kcal": 1.96,
+        "top_hits_enantioselective_gap_kcal": 0.073
+      }
+    },
+    "Ours_M4_Full_PortNPE_TwoStage_HSF_15M": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.3329,
+        "direct_chiral_top10": 0.2535,
+        "pnas_racemic_draw_top1": 0.3571,
+        "pnas_racemic_draw_top10": 0.2617,
+        "achiral_2d_top1": 0.3991,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.3573,
+        "direct_chiral_top10": 0.2858,
+        "pnas_racemic_draw_top1": 0.3573,
+        "pnas_racemic_draw_top10": 0.2858,
+        "achiral_2d_top1": 0.3648,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 620.057,
+        "rotatory_strength_top10": 388.721,
+        "cd_uv_210_380_auc_top10": 781.571,
+        "cd_vis_450_550_auc_top10": 120.7731
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 7.567,
+        "top10_ds_kcal": 5.027,
+        "top25_ds_kcal": 2.011,
+        "top_hits_enantioselective_gap_kcal": 0.113
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.267,
+        "top10_ds_kcal": 8.693,
+        "top25_ds_kcal": 6.631,
+        "top_hits_enantioselective_gap_kcal": 0.173
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 11.2,
+        "top10_ds_kcal": 9.893,
+        "top25_ds_kcal": 6.796,
+        "top_hits_enantioselective_gap_kcal": 0.093
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.567,
+        "top10_ds_kcal": 6.75,
+        "top25_ds_kcal": 4.248,
+        "top_hits_enantioselective_gap_kcal": -0.08
+      }
+    }
+  },
+  "suite3c_wikipedia_enantiopure_clinical_panel": {
+    "REINVENT_NonStereo": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 99.723,
+        "strict_valid_pct": 99.723,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 75.0,
+        "effective_ee_pct": -50.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 85.833,
+        "strict_valid_pct": 85.833,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 56.11,
+        "strict_valid_pct": 56.11,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 84.443,
+        "strict_valid_pct": 84.443,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 66.67,
+        "effective_ee_pct": -33.33,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 58.333,
+        "strict_valid_pct": 58.333,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 94.723,
+        "strict_valid_pct": 94.723,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "REINVENT_Stereo": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 99.167,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.175,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 7.575,
+        "eutomer_retention_pct": 99.443,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 7.75,
+        "scaffold_2d_match_pct": 99.443,
+        "strict_valid_pct": 99.443,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 11.11,
+        "unique_novel_eutomer_yield_pct": 11.387,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 91.113,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.064,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 9.836,
+        "eutomer_retention_pct": 91.39,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 9.9,
+        "scaffold_2d_match_pct": 91.39,
+        "strict_valid_pct": 91.39,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 18.333,
+        "unique_novel_eutomer_yield_pct": 18.61,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 66.387,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.118,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 10.445,
+        "eutomer_retention_pct": 71.11,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 10.564,
+        "scaffold_2d_match_pct": 71.11,
+        "strict_valid_pct": 71.11,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 30.557,
+        "unique_novel_eutomer_yield_pct": 35.28,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 92.5,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 92.5,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 92.5,
+        "strict_valid_pct": 92.5,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 15.833,
+        "unique_novel_eutomer_yield_pct": 15.833,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 57.223,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 57.777,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 57.777,
+        "strict_valid_pct": 57.777,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 10.553,
+        "unique_novel_eutomer_yield_pct": 11.11,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 88.053,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 88.053,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 88.053,
+        "strict_valid_pct": 88.053,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 28.057,
+        "unique_novel_eutomer_yield_pct": 28.057,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "E3_MiDi_2D3D": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 36.67,
+        "effective_distomer_contamination_pct": 48.01,
+        "effective_ee_pct": 3.98,
+        "enantioselective_smina_gap_kcal": 0.156,
+        "eutomer_given_2d_pct": 50.3,
+        "eutomer_mean_smina_ds": 8.689,
+        "eutomer_retention_pct": 37.223,
+        "explicit_distomer_pct": 46.317,
+        "inverted_distomer_mean_smina_ds": 8.533,
+        "scaffold_2d_match_pct": 73.887,
+        "strict_valid_pct": 91.113,
+        "unassigned_racemic_leak_pct": 3.387,
+        "unique_druglike_eutomer_yield_pct": 5.833,
+        "unique_novel_eutomer_yield_pct": 6.387,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 4.443,
+        "effective_distomer_contamination_pct": 79.03,
+        "effective_ee_pct": -58.067,
+        "enantioselective_smina_gap_kcal": 0.05,
+        "eutomer_given_2d_pct": 19.527,
+        "eutomer_mean_smina_ds": 10.0,
+        "eutomer_retention_pct": 8.333,
+        "explicit_distomer_pct": 74.713,
+        "inverted_distomer_mean_smina_ds": 9.95,
+        "scaffold_2d_match_pct": 42.78,
+        "strict_valid_pct": 77.5,
+        "unassigned_racemic_leak_pct": 5.76,
+        "unique_druglike_eutomer_yield_pct": 4.167,
+        "unique_novel_eutomer_yield_pct": 5.833,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 52.777,
+        "effective_ee_pct": -5.553,
+        "eutomer_given_2d_pct": 45.943,
+        "eutomer_retention_pct": 13.613,
+        "explicit_distomer_pct": 51.493,
+        "scaffold_2d_match_pct": 30.0,
+        "strict_valid_pct": 85.833,
+        "unassigned_racemic_leak_pct": 2.56,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 1.11,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 13.057,
+        "effective_distomer_contamination_pct": 48.96,
+        "effective_ee_pct": 2.077,
+        "eutomer_given_2d_pct": 51.04,
+        "eutomer_retention_pct": 13.057,
+        "explicit_distomer_pct": 48.96,
+        "scaffold_2d_match_pct": 25.553,
+        "strict_valid_pct": 80.003,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 1.39,
+        "unique_novel_eutomer_yield_pct": 1.39,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 97.78,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 36.67
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 11.113,
+        "effective_distomer_contamination_pct": 53.937,
+        "effective_ee_pct": -7.877,
+        "eutomer_given_2d_pct": 39.44,
+        "eutomer_retention_pct": 11.943,
+        "explicit_distomer_pct": 47.317,
+        "scaffold_2d_match_pct": 30.277,
+        "strict_valid_pct": 83.887,
+        "unassigned_racemic_leak_pct": 13.247,
+        "unique_druglike_eutomer_yield_pct": 3.89,
+        "unique_novel_eutomer_yield_pct": 4.723,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "SE3_Chiral_MiDi_2D3D": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 39.723,
+        "effective_distomer_contamination_pct": 46.94,
+        "effective_ee_pct": 6.12,
+        "enantioselective_smina_gap_kcal": 0.178,
+        "eutomer_given_2d_pct": 48.223,
+        "eutomer_mean_smina_ds": 8.722,
+        "eutomer_retention_pct": 40.557,
+        "explicit_distomer_pct": 42.103,
+        "inverted_distomer_mean_smina_ds": 8.544,
+        "scaffold_2d_match_pct": 83.887,
+        "strict_valid_pct": 95.833,
+        "unassigned_racemic_leak_pct": 9.67,
+        "unique_druglike_eutomer_yield_pct": 6.39,
+        "unique_novel_eutomer_yield_pct": 6.943,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 6.113,
+        "effective_distomer_contamination_pct": 77.907,
+        "effective_ee_pct": -55.813,
+        "enantioselective_smina_gap_kcal": -0.1,
+        "eutomer_given_2d_pct": 20.993,
+        "eutomer_mean_smina_ds": 9.875,
+        "eutomer_retention_pct": 11.943,
+        "explicit_distomer_pct": 74.61,
+        "inverted_distomer_mean_smina_ds": 9.975,
+        "scaffold_2d_match_pct": 56.947,
+        "strict_valid_pct": 92.5,
+        "unassigned_racemic_leak_pct": 4.397,
+        "unique_druglike_eutomer_yield_pct": 3.887,
+        "unique_novel_eutomer_yield_pct": 5.277,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 54.04,
+        "effective_ee_pct": -8.09,
+        "eutomer_given_2d_pct": 44.247,
+        "eutomer_retention_pct": 14.167,
+        "explicit_distomer_pct": 52.333,
+        "scaffold_2d_match_pct": 31.667,
+        "strict_valid_pct": 91.113,
+        "unassigned_racemic_leak_pct": 3.42,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.83,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 12.777,
+        "effective_distomer_contamination_pct": 50.257,
+        "effective_ee_pct": -0.517,
+        "eutomer_given_2d_pct": 46.287,
+        "eutomer_retention_pct": 12.777,
+        "explicit_distomer_pct": 46.803,
+        "scaffold_2d_match_pct": 28.057,
+        "strict_valid_pct": 81.39,
+        "unassigned_racemic_leak_pct": 6.903,
+        "unique_druglike_eutomer_yield_pct": 0.83,
+        "unique_novel_eutomer_yield_pct": 0.83,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 99.17,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 32.78
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 16.11,
+        "effective_distomer_contamination_pct": 51.097,
+        "effective_ee_pct": -2.19,
+        "eutomer_given_2d_pct": 42.03,
+        "eutomer_retention_pct": 16.387,
+        "explicit_distomer_pct": 44.217,
+        "scaffold_2d_match_pct": 38.89,
+        "strict_valid_pct": 90.0,
+        "unassigned_racemic_leak_pct": 13.753,
+        "unique_druglike_eutomer_yield_pct": 4.447,
+        "unique_novel_eutomer_yield_pct": 4.723,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "ChiDFM_AtomFlow": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 15.557,
+        "effective_distomer_contamination_pct": 45.307,
+        "effective_ee_pct": 9.39,
+        "enantioselective_smina_gap_kcal": 0.129,
+        "eutomer_given_2d_pct": 17.027,
+        "eutomer_mean_smina_ds": 8.843,
+        "eutomer_retention_pct": 16.11,
+        "explicit_distomer_pct": 7.643,
+        "inverted_distomer_mean_smina_ds": 8.714,
+        "scaffold_2d_match_pct": 94.443,
+        "strict_valid_pct": 96.11,
+        "unassigned_racemic_leak_pct": 75.33,
+        "unique_druglike_eutomer_yield_pct": 5.0,
+        "unique_novel_eutomer_yield_pct": 5.557,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 74.28,
+        "effective_ee_pct": -48.563,
+        "eutomer_given_2d_pct": 1.153,
+        "eutomer_retention_pct": 1.113,
+        "explicit_distomer_pct": 0.587,
+        "scaffold_2d_match_pct": 95.557,
+        "strict_valid_pct": 98.89,
+        "unassigned_racemic_leak_pct": 98.26,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.833,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 58.037,
+        "effective_ee_pct": -16.073,
+        "eutomer_given_2d_pct": 8.363,
+        "eutomer_retention_pct": 7.223,
+        "explicit_distomer_pct": 24.433,
+        "scaffold_2d_match_pct": 86.39,
+        "strict_valid_pct": 94.443,
+        "unassigned_racemic_leak_pct": 67.203,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.83,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 5.557,
+        "effective_distomer_contamination_pct": 62.59,
+        "effective_ee_pct": -25.187,
+        "eutomer_given_2d_pct": 7.533,
+        "eutomer_retention_pct": 5.557,
+        "explicit_distomer_pct": 32.71,
+        "scaffold_2d_match_pct": 73.89,
+        "strict_valid_pct": 88.613,
+        "unassigned_racemic_leak_pct": 59.757,
+        "unique_druglike_eutomer_yield_pct": 0.83,
+        "unique_novel_eutomer_yield_pct": 0.83,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 98.61,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 44.723
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.277,
+        "effective_distomer_contamination_pct": 49.75,
+        "effective_ee_pct": 0.497,
+        "eutomer_given_2d_pct": 0.497,
+        "eutomer_retention_pct": 0.277,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 53.057,
+        "strict_valid_pct": 85.833,
+        "unassigned_racemic_leak_pct": 99.503,
+        "unique_druglike_eutomer_yield_pct": 0.277,
+        "unique_novel_eutomer_yield_pct": 0.277,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "SAFE_GPT_87M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 55.003,
+        "effective_distomer_contamination_pct": 27.26,
+        "effective_ee_pct": 45.487,
+        "enantioselective_smina_gap_kcal": 0.0,
+        "eutomer_given_2d_pct": 71.9,
+        "eutomer_mean_smina_ds": 8.75,
+        "eutomer_retention_pct": 71.113,
+        "explicit_distomer_pct": 26.413,
+        "inverted_distomer_mean_smina_ds": 8.75,
+        "scaffold_2d_match_pct": 98.887,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 1.69,
+        "unique_druglike_eutomer_yield_pct": 45.553,
+        "unique_novel_eutomer_yield_pct": 61.663,
+        "verbatim_core_copy_pct": 1.113
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 38.057,
+        "effective_distomer_contamination_pct": 32.177,
+        "effective_ee_pct": 35.647,
+        "enantioselective_smina_gap_kcal": 0.2,
+        "eutomer_given_2d_pct": 67.13,
+        "eutomer_mean_smina_ds": 10.633,
+        "eutomer_retention_pct": 66.943,
+        "explicit_distomer_pct": 30.09,
+        "inverted_distomer_mean_smina_ds": 10.433,
+        "scaffold_2d_match_pct": 99.723,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 2.78,
+        "unique_druglike_eutomer_yield_pct": 34.723,
+        "unique_novel_eutomer_yield_pct": 63.057,
+        "verbatim_core_copy_pct": 0.277
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 27.223,
+        "effective_distomer_contamination_pct": 19.167,
+        "effective_ee_pct": 61.667,
+        "enantioselective_smina_gap_kcal": -0.22,
+        "eutomer_given_2d_pct": 80.833,
+        "eutomer_mean_smina_ds": 7.85,
+        "eutomer_retention_pct": 80.833,
+        "explicit_distomer_pct": 19.167,
+        "inverted_distomer_mean_smina_ds": 8.07,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 26.667,
+        "unique_novel_eutomer_yield_pct": 80.277,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 46.39,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 43.89,
+        "unique_novel_eutomer_yield_pct": 96.39,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 8.333,
+        "effective_distomer_contamination_pct": 35.737,
+        "effective_ee_pct": 28.523,
+        "eutomer_given_2d_pct": 63.007,
+        "eutomer_retention_pct": 60.557,
+        "explicit_distomer_pct": 33.23,
+        "scaffold_2d_match_pct": 96.11,
+        "strict_valid_pct": 96.943,
+        "unassigned_racemic_leak_pct": 3.763,
+        "unique_druglike_eutomer_yield_pct": 8.053,
+        "unique_novel_eutomer_yield_pct": 58.89,
+        "verbatim_core_copy_pct": 0.833
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 76.39,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 71.943,
+        "unique_novel_eutomer_yield_pct": 95.557,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "NV_GenMol_v2_89M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 98.89,
+        "strict_valid_pct": 99.723,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.833
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 75.0,
+        "effective_ee_pct": -50.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 99.17,
+        "strict_valid_pct": 99.17,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 98.61,
+        "strict_valid_pct": 99.723,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 1.11
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 66.67,
+        "effective_ee_pct": -33.33,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 99.723,
+        "strict_valid_pct": 99.723,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 99.167,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.833
+      }
+    },
+    "DemoDiff_07B_740M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 81.943,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 78.33,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 54.72,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 19.723,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 74.443,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 0.0,
+        "strict_valid_pct": 56.39,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_15M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 50.557,
+        "strict_valid_pct": 50.557,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 75.0,
+        "effective_ee_pct": -50.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 48.89,
+        "strict_valid_pct": 48.89,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 52.78,
+        "strict_valid_pct": 61.667,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 40.003,
+        "strict_valid_pct": 43.057,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 66.67,
+        "effective_ee_pct": -33.33,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 60.833,
+        "strict_valid_pct": 60.833,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 35.837,
+        "strict_valid_pct": 35.837,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_15M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 26.113,
+        "effective_distomer_contamination_pct": 4.563,
+        "effective_ee_pct": 90.88,
+        "enantioselective_smina_gap_kcal": -0.07,
+        "eutomer_given_2d_pct": 92.433,
+        "eutomer_mean_smina_ds": 9.11,
+        "eutomer_retention_pct": 51.387,
+        "explicit_distomer_pct": 1.553,
+        "inverted_distomer_mean_smina_ds": 9.18,
+        "scaffold_2d_match_pct": 55.557,
+        "strict_valid_pct": 55.557,
+        "unassigned_racemic_leak_pct": 6.01,
+        "unique_druglike_eutomer_yield_pct": 26.113,
+        "unique_novel_eutomer_yield_pct": 51.387,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 9.723,
+        "effective_distomer_contamination_pct": 26.363,
+        "effective_ee_pct": 47.267,
+        "enantioselective_smina_gap_kcal": 0.156,
+        "eutomer_given_2d_pct": 69.28,
+        "eutomer_mean_smina_ds": 9.844,
+        "eutomer_retention_pct": 37.78,
+        "explicit_distomer_pct": 13.307,
+        "inverted_distomer_mean_smina_ds": 9.689,
+        "scaffold_2d_match_pct": 54.447,
+        "strict_valid_pct": 54.447,
+        "unassigned_racemic_leak_pct": 17.413,
+        "unique_druglike_eutomer_yield_pct": 9.723,
+        "unique_novel_eutomer_yield_pct": 37.78,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 7.78,
+        "effective_distomer_contamination_pct": 0.857,
+        "effective_ee_pct": 98.283,
+        "enantioselective_smina_gap_kcal": -0.129,
+        "eutomer_given_2d_pct": 98.693,
+        "eutomer_mean_smina_ds": 8.314,
+        "eutomer_retention_pct": 59.723,
+        "explicit_distomer_pct": 0.41,
+        "inverted_distomer_mean_smina_ds": 8.443,
+        "scaffold_2d_match_pct": 60.557,
+        "strict_valid_pct": 87.223,
+        "unassigned_racemic_leak_pct": 0.893,
+        "unique_druglike_eutomer_yield_pct": 7.78,
+        "unique_novel_eutomer_yield_pct": 59.167,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 18.053,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 61.943,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 61.943,
+        "strict_valid_pct": 68.61,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 16.667,
+        "unique_novel_eutomer_yield_pct": 59.443,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 5.557,
+        "effective_distomer_contamination_pct": 10.28,
+        "effective_ee_pct": 79.447,
+        "eutomer_given_2d_pct": 86.52,
+        "eutomer_retention_pct": 55.0,
+        "explicit_distomer_pct": 3.873,
+        "scaffold_2d_match_pct": 63.61,
+        "strict_valid_pct": 63.61,
+        "unassigned_racemic_leak_pct": 9.603,
+        "unique_druglike_eutomer_yield_pct": 5.557,
+        "unique_novel_eutomer_yield_pct": 55.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 8.057,
+        "effective_distomer_contamination_pct": 27.513,
+        "effective_ee_pct": 44.973,
+        "eutomer_given_2d_pct": 45.853,
+        "eutomer_retention_pct": 15.833,
+        "explicit_distomer_pct": 0.877,
+        "scaffold_2d_match_pct": 34.447,
+        "strict_valid_pct": 34.447,
+        "unassigned_racemic_leak_pct": 53.27,
+        "unique_druglike_eutomer_yield_pct": 8.057,
+        "unique_novel_eutomer_yield_pct": 15.833,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "Ours_M4_PortNPE_TwoStage_15M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 29.997,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": 0.045,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 9.864,
+        "eutomer_retention_pct": 99.443,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 9.818,
+        "scaffold_2d_match_pct": 99.443,
+        "strict_valid_pct": 99.443,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 28.613,
+        "unique_novel_eutomer_yield_pct": 97.777,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 11.11,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": 0.017,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 10.467,
+        "eutomer_retention_pct": 99.447,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 10.45,
+        "scaffold_2d_match_pct": 99.447,
+        "strict_valid_pct": 99.447,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 7.777,
+        "unique_novel_eutomer_yield_pct": 90.557,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 31.667,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.042,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 9.608,
+        "eutomer_retention_pct": 54.723,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 9.65,
+        "scaffold_2d_match_pct": 54.723,
+        "strict_valid_pct": 54.723,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 19.443,
+        "unique_novel_eutomer_yield_pct": 42.223,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 80.277,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 92.5,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 92.5,
+        "strict_valid_pct": 92.5,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 63.333,
+        "unique_novel_eutomer_yield_pct": 75.277,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 94.443,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 94.443,
+        "strict_valid_pct": 94.443,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 93.33,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 80.277,
+        "strict_valid_pct": 80.277,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "JANUS_NonStereo": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 98.333,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 75.0,
+        "effective_ee_pct": -50.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 99.167,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 66.67,
+        "effective_ee_pct": -33.33,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "JANUS_Stereo": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 78.057,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.092,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 7.267,
+        "eutomer_retention_pct": 99.723,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 7.358,
+        "scaffold_2d_match_pct": 99.723,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 65.833,
+        "unique_novel_eutomer_yield_pct": 86.947,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 93.057,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.058,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 9.467,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 9.525,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 75.833,
+        "unique_novel_eutomer_yield_pct": 82.777,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 80.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.083,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 7.942,
+        "eutomer_retention_pct": 99.723,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 8.025,
+        "scaffold_2d_match_pct": 99.723,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 62.777,
+        "unique_novel_eutomer_yield_pct": 81.667,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 91.387,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 71.667,
+        "unique_novel_eutomer_yield_pct": 80.277,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 28.613,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 11.113,
+        "unique_novel_eutomer_yield_pct": 69.72,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 95.277,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 80.003,
+        "unique_novel_eutomer_yield_pct": 84.723,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_HSF_15M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 75.0,
+        "effective_ee_pct": -50.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 87.223,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 96.39,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 66.67,
+        "effective_ee_pct": -33.33,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 99.443,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_HSF_15M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 42.78,
+        "effective_distomer_contamination_pct": 5.0,
+        "effective_ee_pct": 90.0,
+        "enantioselective_smina_gap_kcal": 0.07,
+        "eutomer_given_2d_pct": 91.11,
+        "eutomer_mean_smina_ds": 9.81,
+        "eutomer_retention_pct": 91.11,
+        "explicit_distomer_pct": 1.11,
+        "inverted_distomer_mean_smina_ds": 9.74,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 7.777,
+        "unique_druglike_eutomer_yield_pct": 33.61,
+        "unique_novel_eutomer_yield_pct": 73.333,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 10.28,
+        "effective_distomer_contamination_pct": 14.86,
+        "effective_ee_pct": 70.28,
+        "enantioselective_smina_gap_kcal": 0.46,
+        "eutomer_given_2d_pct": 82.777,
+        "eutomer_mean_smina_ds": 8.6,
+        "eutomer_retention_pct": 82.777,
+        "explicit_distomer_pct": 7.78,
+        "inverted_distomer_mean_smina_ds": 8.14,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 9.443,
+        "unique_druglike_eutomer_yield_pct": 7.5,
+        "unique_novel_eutomer_yield_pct": 56.39,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 9.443,
+        "effective_distomer_contamination_pct": 0.977,
+        "effective_ee_pct": 98.043,
+        "enantioselective_smina_gap_kcal": -0.9,
+        "eutomer_given_2d_pct": 98.353,
+        "eutomer_mean_smina_ds": 8.756,
+        "eutomer_retention_pct": 83.61,
+        "explicit_distomer_pct": 0.31,
+        "inverted_distomer_mean_smina_ds": 9.656,
+        "scaffold_2d_match_pct": 85.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 1.34,
+        "unique_druglike_eutomer_yield_pct": 7.777,
+        "unique_novel_eutomer_yield_pct": 75.277,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 18.89,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 88.333,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 88.333,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 15.83,
+        "unique_novel_eutomer_yield_pct": 75.553,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 4.443,
+        "effective_distomer_contamination_pct": 11.33,
+        "effective_ee_pct": 77.34,
+        "eutomer_given_2d_pct": 85.233,
+        "eutomer_retention_pct": 85.0,
+        "explicit_distomer_pct": 4.46,
+        "scaffold_2d_match_pct": 99.723,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 10.3,
+        "unique_druglike_eutomer_yield_pct": 3.333,
+        "unique_novel_eutomer_yield_pct": 63.333,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 11.39,
+        "effective_distomer_contamination_pct": 24.863,
+        "effective_ee_pct": 50.28,
+        "eutomer_given_2d_pct": 50.28,
+        "eutomer_retention_pct": 50.28,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 49.72,
+        "unique_druglike_eutomer_yield_pct": 5.837,
+        "unique_novel_eutomer_yield_pct": 24.443,
+        "verbatim_core_copy_pct": 0.0
+      }
+    },
+    "Ours_M4_Full_PortNPE_TwoStage_HSF_15M": {
+      "levalbuterol_beta2": {
+        "druglike_eutomer_hit_pct": 48.89,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": 0.125,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 9.9,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 9.775,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 48.89,
+        "unique_novel_eutomer_yield_pct": 100.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "druglike_eutomer_hit_pct": 5.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.017,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 10.483,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 10.5,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 5.0,
+        "unique_novel_eutomer_yield_pct": 100.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "druglike_eutomer_hit_pct": 10.557,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "enantioselective_smina_gap_kcal": -0.008,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_mean_smina_ds": 9.575,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "inverted_distomer_mean_smina_ds": 9.583,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 10.28,
+        "unique_novel_eutomer_yield_pct": 98.61,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "druglike_eutomer_hit_pct": 75.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 75.0,
+        "unique_novel_eutomer_yield_pct": 100.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "druglike_eutomer_hit_pct": 0.277,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "eutomer_given_2d_pct": 100.0,
+        "eutomer_retention_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "unique_druglike_eutomer_yield_pct": 0.277,
+        "unique_novel_eutomer_yield_pct": 100.0,
+        "verbatim_core_copy_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "druglike_eutomer_hit_pct": 0.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "eutomer_retention_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "scaffold_2d_match_pct": 100.0,
+        "strict_valid_pct": 100.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "unique_druglike_eutomer_yield_pct": 0.0,
+        "unique_novel_eutomer_yield_pct": 0.0,
+        "verbatim_core_copy_pct": 0.0
+      }
+    }
+  },
+  "suite3c_macro_summary": {
+    "REINVENT_NonStereo": {
+      "strict_valid_pct": 79.86,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 79.86,
+      "eutomer_retention_pct": 0.0,
+      "unique_novel_eutomer_yield_pct": 0.0,
+      "eutomer_given_2d_pct": 0.0,
+      "effective_distomer_contamination_pct": 56.95,
+      "effective_ee_pct": -13.89,
+      "druglike_eutomer_hit_pct": 0.0,
+      "unique_druglike_eutomer_yield_pct": 0.0
+    },
+    "REINVENT_Stereo": {
+      "strict_valid_pct": 83.38,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 83.38,
+      "eutomer_retention_pct": 83.38,
+      "unique_novel_eutomer_yield_pct": 20.05,
+      "eutomer_given_2d_pct": 100.0,
+      "effective_distomer_contamination_pct": 0.0,
+      "effective_ee_pct": 100.0,
+      "druglike_eutomer_hit_pct": 82.41,
+      "unique_druglike_eutomer_yield_pct": 19.07,
+      "mean_4lde_enantioselective_smina_gap_kcal": -0.119
+    },
+    "E3_MiDi_2D3D": {
+      "strict_valid_pct": 86.02,
+      "verbatim_core_copy_pct": 6.11,
+      "scaffold_2d_match_pct": 33.75,
+      "eutomer_retention_pct": 14.03,
+      "unique_novel_eutomer_yield_pct": 3.24,
+      "eutomer_given_2d_pct": 34.38,
+      "effective_distomer_contamination_pct": 47.12,
+      "effective_ee_pct": -10.91,
+      "druglike_eutomer_hit_pct": 10.88,
+      "unique_druglike_eutomer_yield_pct": 2.55,
+      "mean_4lde_enantioselective_smina_gap_kcal": 0.103
+    },
+    "SE3_Chiral_MiDi_2D3D": {
+      "strict_valid_pct": 91.67,
+      "verbatim_core_copy_pct": 5.46,
+      "scaffold_2d_match_pct": 39.91,
+      "eutomer_retention_pct": 15.97,
+      "unique_novel_eutomer_yield_pct": 3.1,
+      "eutomer_given_2d_pct": 33.63,
+      "effective_distomer_contamination_pct": 46.71,
+      "effective_ee_pct": -10.08,
+      "druglike_eutomer_hit_pct": 12.45,
+      "unique_druglike_eutomer_yield_pct": 2.59,
+      "mean_4lde_enantioselective_smina_gap_kcal": 0.039
+    },
+    "ChiDFM_AtomFlow": {
+      "strict_valid_pct": 93.75,
+      "verbatim_core_copy_pct": 7.45,
+      "scaffold_2d_match_pct": 67.22,
+      "eutomer_retention_pct": 5.05,
+      "unique_novel_eutomer_yield_pct": 1.39,
+      "eutomer_given_2d_pct": 5.76,
+      "effective_distomer_contamination_pct": 48.33,
+      "effective_ee_pct": -13.32,
+      "druglike_eutomer_hit_pct": 3.57,
+      "unique_druglike_eutomer_yield_pct": 1.02,
+      "mean_4lde_enantioselective_smina_gap_kcal": 0.129
+    },
+    "SAFE_GPT_87M": {
+      "strict_valid_pct": 99.49,
+      "verbatim_core_copy_pct": 0.37,
+      "scaffold_2d_match_pct": 99.12,
+      "eutomer_retention_pct": 79.91,
+      "unique_novel_eutomer_yield_pct": 75.97,
+      "eutomer_given_2d_pct": 80.48,
+      "effective_distomer_contamination_pct": 19.06,
+      "effective_ee_pct": 61.89,
+      "druglike_eutomer_hit_pct": 41.9,
+      "unique_druglike_eutomer_yield_pct": 38.47,
+      "mean_4lde_enantioselective_smina_gap_kcal": -0.007
+    },
+    "NV_GenMol_v2_89M": {
+      "strict_valid_pct": 99.72,
+      "verbatim_core_copy_pct": 0.46,
+      "scaffold_2d_match_pct": 99.26,
+      "eutomer_retention_pct": 0.0,
+      "unique_novel_eutomer_yield_pct": 0.0,
+      "eutomer_given_2d_pct": 0.0,
+      "effective_distomer_contamination_pct": 56.95,
+      "effective_ee_pct": -13.89,
+      "druglike_eutomer_hit_pct": 0.0,
+      "unique_druglike_eutomer_yield_pct": 0.0
+    },
+    "DemoDiff_07B_740M": {
+      "strict_valid_pct": 60.92,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 0.0,
+      "eutomer_retention_pct": 0.0,
+      "unique_novel_eutomer_yield_pct": 0.0,
+      "eutomer_given_2d_pct": 0.0,
+      "effective_distomer_contamination_pct": 0.0,
+      "effective_ee_pct": 0.0,
+      "druglike_eutomer_hit_pct": 0.0,
+      "unique_druglike_eutomer_yield_pct": 0.0
+    },
+    "Orig_NPE_GraphDiT_M1_15M": {
+      "strict_valid_pct": 50.14,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 48.15,
+      "eutomer_retention_pct": 0.0,
+      "unique_novel_eutomer_yield_pct": 0.0,
+      "eutomer_given_2d_pct": 0.0,
+      "effective_distomer_contamination_pct": 56.95,
+      "effective_ee_pct": -13.89,
+      "druglike_eutomer_hit_pct": 0.0,
+      "unique_druglike_eutomer_yield_pct": 0.0
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_15M": {
+      "strict_valid_pct": 60.65,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 55.09,
+      "eutomer_retention_pct": 46.94,
+      "unique_novel_eutomer_yield_pct": 46.44,
+      "eutomer_given_2d_pct": 82.13,
+      "effective_distomer_contamination_pct": 11.6,
+      "effective_ee_pct": 76.81,
+      "druglike_eutomer_hit_pct": 12.55,
+      "unique_druglike_eutomer_yield_pct": 12.32,
+      "mean_4lde_enantioselective_smina_gap_kcal": -0.014
+    },
+    "Ours_M4_PortNPE_TwoStage_15M": {
+      "strict_valid_pct": 86.81,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 86.81,
+      "eutomer_retention_pct": 73.43,
+      "unique_novel_eutomer_yield_pct": 66.53,
+      "eutomer_given_2d_pct": 83.33,
+      "effective_distomer_contamination_pct": 8.33,
+      "effective_ee_pct": 83.33,
+      "druglike_eutomer_hit_pct": 25.51,
+      "unique_druglike_eutomer_yield_pct": 19.86,
+      "mean_4lde_enantioselective_smina_gap_kcal": 0.007
+    },
+    "JANUS_NonStereo": {
+      "strict_valid_pct": 100.0,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 99.58,
+      "eutomer_retention_pct": 0.0,
+      "unique_novel_eutomer_yield_pct": 0.0,
+      "eutomer_given_2d_pct": 0.0,
+      "effective_distomer_contamination_pct": 56.95,
+      "effective_ee_pct": -13.89,
+      "druglike_eutomer_hit_pct": 0.0,
+      "unique_druglike_eutomer_yield_pct": 0.0
+    },
+    "JANUS_Stereo": {
+      "strict_valid_pct": 100.0,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 99.91,
+      "eutomer_retention_pct": 99.91,
+      "unique_novel_eutomer_yield_pct": 81.02,
+      "eutomer_given_2d_pct": 100.0,
+      "effective_distomer_contamination_pct": 0.0,
+      "effective_ee_pct": 100.0,
+      "druglike_eutomer_hit_pct": 77.73,
+      "unique_druglike_eutomer_yield_pct": 61.2,
+      "mean_4lde_enantioselective_smina_gap_kcal": -0.078
+    },
+    "Orig_NPE_GraphDiT_M1_HSF_15M": {
+      "strict_valid_pct": 100.0,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 97.18,
+      "eutomer_retention_pct": 0.0,
+      "unique_novel_eutomer_yield_pct": 0.0,
+      "eutomer_given_2d_pct": 0.0,
+      "effective_distomer_contamination_pct": 56.95,
+      "effective_ee_pct": -13.89,
+      "druglike_eutomer_hit_pct": 0.0,
+      "unique_druglike_eutomer_yield_pct": 0.0
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_HSF_15M": {
+      "strict_valid_pct": 100.0,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 95.51,
+      "eutomer_retention_pct": 80.19,
+      "unique_novel_eutomer_yield_pct": 61.39,
+      "eutomer_given_2d_pct": 84.63,
+      "effective_distomer_contamination_pct": 9.51,
+      "effective_ee_pct": 80.99,
+      "druglike_eutomer_hit_pct": 16.2,
+      "unique_druglike_eutomer_yield_pct": 12.31,
+      "mean_4lde_enantioselective_smina_gap_kcal": -0.123
+    },
+    "Ours_M4_Full_PortNPE_TwoStage_HSF_15M": {
+      "strict_valid_pct": 100.0,
+      "verbatim_core_copy_pct": 0.0,
+      "scaffold_2d_match_pct": 100.0,
+      "eutomer_retention_pct": 83.33,
+      "unique_novel_eutomer_yield_pct": 83.1,
+      "eutomer_given_2d_pct": 83.33,
+      "effective_distomer_contamination_pct": 8.33,
+      "effective_ee_pct": 83.33,
+      "druglike_eutomer_hit_pct": 23.29,
+      "unique_druglike_eutomer_yield_pct": 23.24,
+      "mean_4lde_enantioselective_smina_gap_kcal": 0.033
+    }
+  },
+  "total_elapsed_seconds": 15153.73,
+  "suite3d_stereoatlas_2026_chiral_cliff": {
+    "JANUS_NonStereo": {
+      "FXIa": {
+        "mpo_top1": 7.7389,
+        "mpo_top10": 7.5109,
+        "pchembl_synth_top10": 7.1768,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "BACE1": {
+        "mpo_top1": 6.8717,
+        "mpo_top10": 6.6719,
+        "pchembl_synth_top10": 6.2628,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.6006,
+        "mpo_top10": 7.4555,
+        "pchembl_synth_top10": 6.9532,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "MDM2": {
+        "mpo_top1": 8.1265,
+        "mpo_top10": 7.4969,
+        "pchembl_synth_top10": 7.1283,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "macro_average": {
+        "mpo_top1": 7.5844,
+        "mpo_top10": 7.2838,
+        "pchembl_synth_top10": 6.8803,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      }
+    },
+    "JANUS_Stereo": {
+      "FXIa": {
+        "mpo_top1": 7.959,
+        "mpo_top10": 7.7252,
+        "pchembl_synth_top10": 7.4794,
+        "chiral_cliff_selectivity_top10": -0.019,
+        "eutomer_lock_rate_top10_pct": 43.33
+      },
+      "BACE1": {
+        "mpo_top1": 7.3445,
+        "mpo_top10": 7.0741,
+        "pchembl_synth_top10": 6.711,
+        "chiral_cliff_selectivity_top10": 0.2655,
+        "eutomer_lock_rate_top10_pct": 50.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.6524,
+        "mpo_top10": 7.5224,
+        "pchembl_synth_top10": 7.0467,
+        "chiral_cliff_selectivity_top10": 0.0447,
+        "eutomer_lock_rate_top10_pct": 36.67
+      },
+      "MDM2": {
+        "mpo_top1": 8.5902,
+        "mpo_top10": 7.6747,
+        "pchembl_synth_top10": 7.4789,
+        "chiral_cliff_selectivity_top10": 0.1415,
+        "eutomer_lock_rate_top10_pct": 43.33
+      },
+      "macro_average": {
+        "mpo_top1": 7.8865,
+        "mpo_top10": 7.4991,
+        "pchembl_synth_top10": 7.179,
+        "chiral_cliff_selectivity_top10": 0.1082,
+        "eutomer_lock_rate_top10_pct": 43.3325
+      }
+    },
+    "REINVENT_NonStereo": {
+      "FXIa": {
+        "mpo_top1": 7.9454,
+        "mpo_top10": 7.7681,
+        "pchembl_synth_top10": 7.1679,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "BACE1": {
+        "mpo_top1": 7.299,
+        "mpo_top10": 7.1007,
+        "pchembl_synth_top10": 6.5093,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.8235,
+        "mpo_top10": 7.6063,
+        "pchembl_synth_top10": 6.9581,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "MDM2": {
+        "mpo_top1": 8.5328,
+        "mpo_top10": 7.8314,
+        "pchembl_synth_top10": 7.2627,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "macro_average": {
+        "mpo_top1": 7.9002,
+        "mpo_top10": 7.5766,
+        "pchembl_synth_top10": 6.9745,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      }
+    },
+    "REINVENT_Stereo": {
+      "FXIa": {
+        "mpo_top1": 8.1462,
+        "mpo_top10": 7.8752,
+        "pchembl_synth_top10": 7.3112,
+        "chiral_cliff_selectivity_top10": 0.2134,
+        "eutomer_lock_rate_top10_pct": 70.0
+      },
+      "BACE1": {
+        "mpo_top1": 7.3299,
+        "mpo_top10": 7.1987,
+        "pchembl_synth_top10": 6.6312,
+        "chiral_cliff_selectivity_top10": 0.1468,
+        "eutomer_lock_rate_top10_pct": 46.67
+      },
+      "P2X7R": {
+        "mpo_top1": 7.8547,
+        "mpo_top10": 7.6939,
+        "pchembl_synth_top10": 7.0767,
+        "chiral_cliff_selectivity_top10": 0.0462,
+        "eutomer_lock_rate_top10_pct": 40.0
+      },
+      "MDM2": {
+        "mpo_top1": 9.0603,
+        "mpo_top10": 8.0238,
+        "pchembl_synth_top10": 7.4631,
+        "chiral_cliff_selectivity_top10": 0.1711,
+        "eutomer_lock_rate_top10_pct": 53.33
+      },
+      "macro_average": {
+        "mpo_top1": 8.0978,
+        "mpo_top10": 7.6979,
+        "pchembl_synth_top10": 7.1205,
+        "chiral_cliff_selectivity_top10": 0.1444,
+        "eutomer_lock_rate_top10_pct": 52.5
+      }
+    },
+    "SE3_Chiral_MiDi_3D": {
+      "FXIa": {
+        "mpo_top1": 7.8868,
+        "mpo_top10": 7.76,
+        "pchembl_synth_top10": 7.4024,
+        "chiral_cliff_selectivity_top10": 0.318,
+        "eutomer_lock_rate_top10_pct": 86.67
+      },
+      "BACE1": {
+        "mpo_top1": 7.36,
+        "mpo_top10": 7.2082,
+        "pchembl_synth_top10": 6.7206,
+        "chiral_cliff_selectivity_top10": 0.5038,
+        "eutomer_lock_rate_top10_pct": 93.33
+      },
+      "P2X7R": {
+        "mpo_top1": 7.6373,
+        "mpo_top10": 7.5511,
+        "pchembl_synth_top10": 6.9597,
+        "chiral_cliff_selectivity_top10": 0.0479,
+        "eutomer_lock_rate_top10_pct": 33.33
+      },
+      "MDM2": {
+        "mpo_top1": 8.608,
+        "mpo_top10": 8.4493,
+        "pchembl_synth_top10": 8.0164,
+        "chiral_cliff_selectivity_top10": 0.0836,
+        "eutomer_lock_rate_top10_pct": 46.67
+      },
+      "macro_average": {
+        "mpo_top1": 7.873,
+        "mpo_top10": 7.7422,
+        "pchembl_synth_top10": 7.2748,
+        "chiral_cliff_selectivity_top10": 0.2383,
+        "eutomer_lock_rate_top10_pct": 65.0
+      }
+    },
+    "ChiDFM_AtomFlow": {
+      "FXIa": {
+        "mpo_top1": 7.6753,
+        "mpo_top10": 7.4577,
+        "pchembl_synth_top10": 7.1708,
+        "chiral_cliff_selectivity_top10": 0.1021,
+        "eutomer_lock_rate_top10_pct": 20.0
+      },
+      "BACE1": {
+        "mpo_top1": 6.9873,
+        "mpo_top10": 6.7305,
+        "pchembl_synth_top10": 6.3807,
+        "chiral_cliff_selectivity_top10": 0.1416,
+        "eutomer_lock_rate_top10_pct": 33.33
+      },
+      "P2X7R": {
+        "mpo_top1": 7.5721,
+        "mpo_top10": 7.4685,
+        "pchembl_synth_top10": 6.9184,
+        "chiral_cliff_selectivity_top10": 0.081,
+        "eutomer_lock_rate_top10_pct": 66.67
+      },
+      "MDM2": {
+        "mpo_top1": 8.3704,
+        "mpo_top10": 8.0222,
+        "pchembl_synth_top10": 7.567,
+        "chiral_cliff_selectivity_top10": 0.2557,
+        "eutomer_lock_rate_top10_pct": 3.33
+      },
+      "macro_average": {
+        "mpo_top1": 7.6513,
+        "mpo_top10": 7.4197,
+        "pchembl_synth_top10": 7.0092,
+        "chiral_cliff_selectivity_top10": 0.1451,
+        "eutomer_lock_rate_top10_pct": 30.8325
+      }
+    },
+    "SAFE_GPT_87M": {
+      "FXIa": {
+        "mpo_top1": 8.1358,
+        "mpo_top10": 8.0461,
+        "pchembl_synth_top10": 7.5597,
+        "chiral_cliff_selectivity_top10": 0.0933,
+        "eutomer_lock_rate_top10_pct": 63.33
+      },
+      "BACE1": {
+        "mpo_top1": 7.5126,
+        "mpo_top10": 7.323,
+        "pchembl_synth_top10": 6.8325,
+        "chiral_cliff_selectivity_top10": 0.1699,
+        "eutomer_lock_rate_top10_pct": 20.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.8648,
+        "mpo_top10": 7.7347,
+        "pchembl_synth_top10": 7.1649,
+        "chiral_cliff_selectivity_top10": -0.0002,
+        "eutomer_lock_rate_top10_pct": 3.33
+      },
+      "MDM2": {
+        "mpo_top1": 8.7831,
+        "mpo_top10": 8.3439,
+        "pchembl_synth_top10": 7.8917,
+        "chiral_cliff_selectivity_top10": 0.2924,
+        "eutomer_lock_rate_top10_pct": 40.0
+      },
+      "macro_average": {
+        "mpo_top1": 8.0741,
+        "mpo_top10": 7.8619,
+        "pchembl_synth_top10": 7.3622,
+        "chiral_cliff_selectivity_top10": 0.1389,
+        "eutomer_lock_rate_top10_pct": 31.665
+      }
+    },
+    "NV_GenMol_v2_89M": {
+      "FXIa": {
+        "mpo_top1": 7.9208,
+        "mpo_top10": 7.7918,
+        "pchembl_synth_top10": 7.2873,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "BACE1": {
+        "mpo_top1": 7.5016,
+        "mpo_top10": 7.1935,
+        "pchembl_synth_top10": 6.609,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.7614,
+        "mpo_top10": 7.6654,
+        "pchembl_synth_top10": 7.0388,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "MDM2": {
+        "mpo_top1": 9.146,
+        "mpo_top10": 8.8724,
+        "pchembl_synth_top10": 8.3744,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "macro_average": {
+        "mpo_top1": 8.0824,
+        "mpo_top10": 7.8808,
+        "pchembl_synth_top10": 7.3274,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      }
+    },
+    "DemoDiff_07B_740M": {
+      "FXIa": {
+        "mpo_top1": 7.7588,
+        "mpo_top10": 7.3976,
+        "pchembl_synth_top10": 6.9411,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "BACE1": {
+        "mpo_top1": 6.7908,
+        "mpo_top10": 6.499,
+        "pchembl_synth_top10": 5.9923,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.6753,
+        "mpo_top10": 7.3292,
+        "pchembl_synth_top10": 6.875,
+        "chiral_cliff_selectivity_top10": -0.0014,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "MDM2": {
+        "mpo_top1": 7.9388,
+        "mpo_top10": 7.3136,
+        "pchembl_synth_top10": 6.9431,
+        "chiral_cliff_selectivity_top10": -0.0032,
+        "eutomer_lock_rate_top10_pct": 3.33
+      },
+      "macro_average": {
+        "mpo_top1": 7.5409,
+        "mpo_top10": 7.1349,
+        "pchembl_synth_top10": 6.6879,
+        "chiral_cliff_selectivity_top10": -0.0011,
+        "eutomer_lock_rate_top10_pct": 0.8325
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_15M": {
+      "FXIa": {
+        "mpo_top1": 7.7435,
+        "mpo_top10": 7.5399,
+        "pchembl_synth_top10": 7.0111,
+        "chiral_cliff_selectivity_top10": 0.0031,
+        "eutomer_lock_rate_top10_pct": 3.33
+      },
+      "BACE1": {
+        "mpo_top1": 7.2067,
+        "mpo_top10": 6.9043,
+        "pchembl_synth_top10": 6.4149,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.6049,
+        "mpo_top10": 7.4239,
+        "pchembl_synth_top10": 6.9112,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "MDM2": {
+        "mpo_top1": 8.8977,
+        "mpo_top10": 7.6806,
+        "pchembl_synth_top10": 7.3141,
+        "chiral_cliff_selectivity_top10": -0.0028,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "macro_average": {
+        "mpo_top1": 7.8632,
+        "mpo_top10": 7.3872,
+        "pchembl_synth_top10": 6.9128,
+        "chiral_cliff_selectivity_top10": 0.0001,
+        "eutomer_lock_rate_top10_pct": 0.8325
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_HSF_15M": {
+      "FXIa": {
+        "mpo_top1": 7.8113,
+        "mpo_top10": 7.6263,
+        "pchembl_synth_top10": 7.2017,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "BACE1": {
+        "mpo_top1": 7.3789,
+        "mpo_top10": 6.926,
+        "pchembl_synth_top10": 6.4653,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.6614,
+        "mpo_top10": 7.4997,
+        "pchembl_synth_top10": 6.9481,
+        "chiral_cliff_selectivity_top10": 0.0062,
+        "eutomer_lock_rate_top10_pct": 3.33
+      },
+      "MDM2": {
+        "mpo_top1": 9.0034,
+        "mpo_top10": 8.0188,
+        "pchembl_synth_top10": 7.8026,
+        "chiral_cliff_selectivity_top10": 0.0,
+        "eutomer_lock_rate_top10_pct": 0.0
+      },
+      "macro_average": {
+        "mpo_top1": 7.9638,
+        "mpo_top10": 7.5177,
+        "pchembl_synth_top10": 7.1044,
+        "chiral_cliff_selectivity_top10": 0.0015,
+        "eutomer_lock_rate_top10_pct": 0.8325
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_15M": {
+      "FXIa": {
+        "mpo_top1": 7.8865,
+        "mpo_top10": 7.5944,
+        "pchembl_synth_top10": 7.1471,
+        "chiral_cliff_selectivity_top10": 0.0629,
+        "eutomer_lock_rate_top10_pct": 23.33
+      },
+      "BACE1": {
+        "mpo_top1": 7.2363,
+        "mpo_top10": 6.939,
+        "pchembl_synth_top10": 6.5712,
+        "chiral_cliff_selectivity_top10": 0.0625,
+        "eutomer_lock_rate_top10_pct": 20.0
+      },
+      "P2X7R": {
+        "mpo_top1": 7.7119,
+        "mpo_top10": 7.4946,
+        "pchembl_synth_top10": 6.9536,
+        "chiral_cliff_selectivity_top10": 0.0001,
+        "eutomer_lock_rate_top10_pct": 6.67
+      },
+      "MDM2": {
+        "mpo_top1": 9.1359,
+        "mpo_top10": 7.8483,
+        "pchembl_synth_top10": 7.4418,
+        "chiral_cliff_selectivity_top10": 0.1059,
+        "eutomer_lock_rate_top10_pct": 20.0
+      },
+      "macro_average": {
+        "mpo_top1": 7.9926,
+        "mpo_top10": 7.4691,
+        "pchembl_synth_top10": 7.0284,
+        "chiral_cliff_selectivity_top10": 0.0578,
+        "eutomer_lock_rate_top10_pct": 17.5
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_HSF_15M": {
+      "FXIa": {
+        "mpo_top1": 7.9449,
+        "mpo_top10": 7.6673,
+        "pchembl_synth_top10": 7.2533,
+        "chiral_cliff_selectivity_top10": 0.0299,
+        "eutomer_lock_rate_top10_pct": 10.0
+      },
+      "BACE1": {
+        "mpo_top1": 7.3494,
+        "mpo_top10": 6.9723,
+        "pchembl_synth_top10": 6.5523,
+        "chiral_cliff_selectivity_top10": 0.0295,
+        "eutomer_lock_rate_top10_pct": 13.33
+      },
+      "P2X7R": {
+        "mpo_top1": 7.7106,
+        "mpo_top10": 7.5403,
+        "pchembl_synth_top10": 7.0495,
+        "chiral_cliff_selectivity_top10": 0.0169,
+        "eutomer_lock_rate_top10_pct": 20.0
+      },
+      "MDM2": {
+        "mpo_top1": 8.8827,
+        "mpo_top10": 7.9312,
+        "pchembl_synth_top10": 7.5845,
+        "chiral_cliff_selectivity_top10": 0.0722,
+        "eutomer_lock_rate_top10_pct": 20.0
+      },
+      "macro_average": {
+        "mpo_top1": 7.9719,
+        "mpo_top10": 7.5278,
+        "pchembl_synth_top10": 7.1099,
+        "chiral_cliff_selectivity_top10": 0.0371,
+        "eutomer_lock_rate_top10_pct": 15.8325
+      }
+    },
+    "Ours_M4_PortNPE_TwoStage_15M": {
+      "FXIa": {
+        "mpo_top1": 8.0216,
+        "mpo_top10": 7.8665,
+        "pchembl_synth_top10": 7.3298,
+        "chiral_cliff_selectivity_top10": 0.1562,
+        "eutomer_lock_rate_top10_pct": 50.0
+      },
+      "BACE1": {
+        "mpo_top1": 7.397,
+        "mpo_top10": 7.1865,
+        "pchembl_synth_top10": 6.7099,
+        "chiral_cliff_selectivity_top10": 0.0796,
+        "eutomer_lock_rate_top10_pct": 23.33
+      },
+      "P2X7R": {
+        "mpo_top1": 7.8343,
+        "mpo_top10": 7.6415,
+        "pchembl_synth_top10": 7.0966,
+        "chiral_cliff_selectivity_top10": -0.0007,
+        "eutomer_lock_rate_top10_pct": 3.33
+      },
+      "MDM2": {
+        "mpo_top1": 9.3052,
+        "mpo_top10": 8.7596,
+        "pchembl_synth_top10": 8.3265,
+        "chiral_cliff_selectivity_top10": 0.007,
+        "eutomer_lock_rate_top10_pct": 6.67
+      },
+      "macro_average": {
+        "mpo_top1": 8.1395,
+        "mpo_top10": 7.8635,
+        "pchembl_synth_top10": 7.3657,
+        "chiral_cliff_selectivity_top10": 0.0605,
+        "eutomer_lock_rate_top10_pct": 20.8325
+      }
+    },
+    "Ours_M4_Full_PortNPE_TwoStage_HSF_15M": {
+      "FXIa": {
+        "mpo_top1": 8.1686,
+        "mpo_top10": 8.0301,
+        "pchembl_synth_top10": 7.4956,
+        "chiral_cliff_selectivity_top10": 0.1979,
+        "eutomer_lock_rate_top10_pct": 70.0
+      },
+      "BACE1": {
+        "mpo_top1": 7.5138,
+        "mpo_top10": 7.3541,
+        "pchembl_synth_top10": 6.8691,
+        "chiral_cliff_selectivity_top10": 0.0866,
+        "eutomer_lock_rate_top10_pct": 26.67
+      },
+      "P2X7R": {
+        "mpo_top1": 7.7487,
+        "mpo_top10": 7.6349,
+        "pchembl_synth_top10": 7.0469,
+        "chiral_cliff_selectivity_top10": 0.0738,
+        "eutomer_lock_rate_top10_pct": 33.33
+      },
+      "MDM2": {
+        "mpo_top1": 9.4593,
+        "mpo_top10": 9.034,
+        "pchembl_synth_top10": 8.6423,
+        "chiral_cliff_selectivity_top10": 0.0662,
+        "eutomer_lock_rate_top10_pct": 20.0
+      },
+      "macro_average": {
+        "mpo_top1": 8.2226,
+        "mpo_top10": 8.0133,
+        "pchembl_synth_top10": 7.5135,
+        "chiral_cliff_selectivity_top10": 0.1061,
+        "eutomer_lock_rate_top10_pct": 37.5
+      }
+    }
+  },
+  "suite3e_so3_3d_pharmacophore_scaffold_hopping": {
+    "JANUS_NonStereo": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.3633,
+        "so3_selective_top10": 0.3278,
+        "so3_combo_eutomer_top10": 0.3278,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4555,
+        "so3_selective_top10": 0.3741,
+        "so3_combo_eutomer_top10": 0.3741,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4791,
+        "so3_selective_top10": 0.4413,
+        "so3_combo_eutomer_top10": 0.4413,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5053,
+        "so3_selective_top10": 0.4245,
+        "so3_combo_eutomer_top10": 0.4245,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4508,
+        "so3_selective_top10": 0.3919,
+        "so3_combo_eutomer_top10": 0.3919,
+        "so3_enantioselective_gap_top10": 0.0
+      }
+    },
+    "JANUS_Stereo": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.4043,
+        "so3_selective_top10": 0.3634,
+        "so3_combo_eutomer_top10": 0.3413,
+        "so3_enantioselective_gap_top10": 0.0282
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4777,
+        "so3_selective_top10": 0.3959,
+        "so3_combo_eutomer_top10": 0.3792,
+        "so3_enantioselective_gap_top10": 0.0188
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.5639,
+        "so3_selective_top10": 0.49,
+        "so3_combo_eutomer_top10": 0.4532,
+        "so3_enantioselective_gap_top10": 0.0349
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5867,
+        "so3_selective_top10": 0.4592,
+        "so3_combo_eutomer_top10": 0.4347,
+        "so3_enantioselective_gap_top10": 0.0245
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.5081,
+        "so3_selective_top10": 0.4271,
+        "so3_combo_eutomer_top10": 0.4021,
+        "so3_enantioselective_gap_top10": 0.0266
+      }
+    },
+    "REINVENT_NonStereo": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.384,
+        "so3_selective_top10": 0.3557,
+        "so3_combo_eutomer_top10": 0.3557,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4137,
+        "so3_selective_top10": 0.3746,
+        "so3_combo_eutomer_top10": 0.3746,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4235,
+        "so3_selective_top10": 0.373,
+        "so3_combo_eutomer_top10": 0.373,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5418,
+        "so3_selective_top10": 0.4389,
+        "so3_combo_eutomer_top10": 0.4389,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4407,
+        "so3_selective_top10": 0.3856,
+        "so3_combo_eutomer_top10": 0.3856,
+        "so3_enantioselective_gap_top10": 0.0
+      }
+    },
+    "REINVENT_Stereo": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.4527,
+        "so3_selective_top10": 0.3887,
+        "so3_combo_eutomer_top10": 0.3715,
+        "so3_enantioselective_gap_top10": 0.0255
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.5335,
+        "so3_selective_top10": 0.4149,
+        "so3_combo_eutomer_top10": 0.3713,
+        "so3_enantioselective_gap_top10": 0.045
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4554,
+        "so3_selective_top10": 0.411,
+        "so3_combo_eutomer_top10": 0.3748,
+        "so3_enantioselective_gap_top10": 0.0435
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.6264,
+        "so3_selective_top10": 0.5021,
+        "so3_combo_eutomer_top10": 0.4542,
+        "so3_enantioselective_gap_top10": 0.054
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.517,
+        "so3_selective_top10": 0.4292,
+        "so3_combo_eutomer_top10": 0.3929,
+        "so3_enantioselective_gap_top10": 0.042
+      }
+    },
+    "SE3_Chiral_MiDi_3D": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.407,
+        "so3_selective_top10": 0.3512,
+        "so3_combo_eutomer_top10": 0.3167,
+        "so3_enantioselective_gap_top10": 0.0322
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.565,
+        "so3_selective_top10": 0.5045,
+        "so3_combo_eutomer_top10": 0.4561,
+        "so3_enantioselective_gap_top10": 0.0501
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.5471,
+        "so3_selective_top10": 0.4815,
+        "so3_combo_eutomer_top10": 0.4265,
+        "so3_enantioselective_gap_top10": 0.0599
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5501,
+        "so3_selective_top10": 0.4569,
+        "so3_combo_eutomer_top10": 0.3951,
+        "so3_enantioselective_gap_top10": 0.063
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.5173,
+        "so3_selective_top10": 0.4485,
+        "so3_combo_eutomer_top10": 0.3986,
+        "so3_enantioselective_gap_top10": 0.0513
+      }
+    },
+    "ChiDFM_AtomFlow": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.3627,
+        "so3_selective_top10": 0.3085,
+        "so3_combo_eutomer_top10": 0.3036,
+        "so3_enantioselective_gap_top10": 0.0054
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4896,
+        "so3_selective_top10": 0.4671,
+        "so3_combo_eutomer_top10": 0.4656,
+        "so3_enantioselective_gap_top10": 0.0032
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4318,
+        "so3_selective_top10": 0.416,
+        "so3_combo_eutomer_top10": 0.4149,
+        "so3_enantioselective_gap_top10": 0.0015
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.4282,
+        "so3_selective_top10": 0.3393,
+        "so3_combo_eutomer_top10": 0.3321,
+        "so3_enantioselective_gap_top10": 0.0068
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4281,
+        "so3_selective_top10": 0.3827,
+        "so3_combo_eutomer_top10": 0.379,
+        "so3_enantioselective_gap_top10": 0.0042
+      }
+    },
+    "SAFE_GPT_87M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.4563,
+        "so3_selective_top10": 0.3904,
+        "so3_combo_eutomer_top10": 0.3552,
+        "so3_enantioselective_gap_top10": 0.0404
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.5752,
+        "so3_selective_top10": 0.4758,
+        "so3_combo_eutomer_top10": 0.4253,
+        "so3_enantioselective_gap_top10": 0.0559
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.6764,
+        "so3_selective_top10": 0.5115,
+        "so3_combo_eutomer_top10": 0.4695,
+        "so3_enantioselective_gap_top10": 0.0479
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.6705,
+        "so3_selective_top10": 0.5533,
+        "so3_combo_eutomer_top10": 0.4729,
+        "so3_enantioselective_gap_top10": 0.0883
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.5946,
+        "so3_selective_top10": 0.4828,
+        "so3_combo_eutomer_top10": 0.4307,
+        "so3_enantioselective_gap_top10": 0.0581
+      }
+    },
+    "NV_GenMol_v2_89M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.4311,
+        "so3_selective_top10": 0.3807,
+        "so3_combo_eutomer_top10": 0.3807,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4808,
+        "so3_selective_top10": 0.4166,
+        "so3_combo_eutomer_top10": 0.4166,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.5203,
+        "so3_selective_top10": 0.4658,
+        "so3_combo_eutomer_top10": 0.4658,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5838,
+        "so3_selective_top10": 0.4863,
+        "so3_combo_eutomer_top10": 0.4863,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.504,
+        "so3_selective_top10": 0.4374,
+        "so3_combo_eutomer_top10": 0.4374,
+        "so3_enantioselective_gap_top10": 0.0
+      }
+    },
+    "DemoDiff_07B_740M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.3213,
+        "so3_selective_top10": 0.2784,
+        "so3_combo_eutomer_top10": 0.2784,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4369,
+        "so3_selective_top10": 0.3674,
+        "so3_combo_eutomer_top10": 0.3672,
+        "so3_enantioselective_gap_top10": 0.0002
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4327,
+        "so3_selective_top10": 0.359,
+        "so3_combo_eutomer_top10": 0.3595,
+        "so3_enantioselective_gap_top10": -0.0004
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5269,
+        "so3_selective_top10": 0.4197,
+        "so3_combo_eutomer_top10": 0.4197,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4294,
+        "so3_selective_top10": 0.3561,
+        "so3_combo_eutomer_top10": 0.3562,
+        "so3_enantioselective_gap_top10": -0.0001
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_15M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.3863,
+        "so3_selective_top10": 0.3332,
+        "so3_combo_eutomer_top10": 0.3332,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.3831,
+        "so3_selective_top10": 0.3458,
+        "so3_combo_eutomer_top10": 0.3458,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.3744,
+        "so3_selective_top10": 0.3343,
+        "so3_combo_eutomer_top10": 0.3343,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.4846,
+        "so3_selective_top10": 0.3987,
+        "so3_combo_eutomer_top10": 0.3969,
+        "so3_enantioselective_gap_top10": 0.0024
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4071,
+        "so3_selective_top10": 0.353,
+        "so3_combo_eutomer_top10": 0.3526,
+        "so3_enantioselective_gap_top10": 0.0006
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_HSF_15M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.3507,
+        "so3_selective_top10": 0.3208,
+        "so3_combo_eutomer_top10": 0.3208,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4098,
+        "so3_selective_top10": 0.3695,
+        "so3_combo_eutomer_top10": 0.3695,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4287,
+        "so3_selective_top10": 0.369,
+        "so3_combo_eutomer_top10": 0.369,
+        "so3_enantioselective_gap_top10": 0.0
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.4693,
+        "so3_selective_top10": 0.3975,
+        "so3_combo_eutomer_top10": 0.3929,
+        "so3_enantioselective_gap_top10": 0.0039
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4146,
+        "so3_selective_top10": 0.3642,
+        "so3_combo_eutomer_top10": 0.363,
+        "so3_enantioselective_gap_top10": 0.001
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_15M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.3647,
+        "so3_selective_top10": 0.3176,
+        "so3_combo_eutomer_top10": 0.3167,
+        "so3_enantioselective_gap_top10": 0.0007
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4232,
+        "so3_selective_top10": 0.3567,
+        "so3_combo_eutomer_top10": 0.3484,
+        "so3_enantioselective_gap_top10": 0.0089
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4558,
+        "so3_selective_top10": 0.3552,
+        "so3_combo_eutomer_top10": 0.352,
+        "so3_enantioselective_gap_top10": 0.0041
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5024,
+        "so3_selective_top10": 0.3981,
+        "so3_combo_eutomer_top10": 0.3833,
+        "so3_enantioselective_gap_top10": 0.0144
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4365,
+        "so3_selective_top10": 0.3569,
+        "so3_combo_eutomer_top10": 0.3501,
+        "so3_enantioselective_gap_top10": 0.007
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_HSF_15M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.3918,
+        "so3_selective_top10": 0.335,
+        "so3_combo_eutomer_top10": 0.3279,
+        "so3_enantioselective_gap_top10": 0.0063
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.4545,
+        "so3_selective_top10": 0.3847,
+        "so3_combo_eutomer_top10": 0.3723,
+        "so3_enantioselective_gap_top10": 0.0129
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.4772,
+        "so3_selective_top10": 0.3809,
+        "so3_combo_eutomer_top10": 0.374,
+        "so3_enantioselective_gap_top10": 0.009
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.4857,
+        "so3_selective_top10": 0.3928,
+        "so3_combo_eutomer_top10": 0.3843,
+        "so3_enantioselective_gap_top10": 0.0102
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.4523,
+        "so3_selective_top10": 0.3734,
+        "so3_combo_eutomer_top10": 0.3646,
+        "so3_enantioselective_gap_top10": 0.0096
+      }
+    },
+    "Ours_M4_PortNPE_TwoStage_15M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.4099,
+        "so3_selective_top10": 0.3646,
+        "so3_combo_eutomer_top10": 0.3508,
+        "so3_enantioselective_gap_top10": 0.0149
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.5005,
+        "so3_selective_top10": 0.4148,
+        "so3_combo_eutomer_top10": 0.3997,
+        "so3_enantioselective_gap_top10": 0.0164
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.5535,
+        "so3_selective_top10": 0.4371,
+        "so3_combo_eutomer_top10": 0.4191,
+        "so3_enantioselective_gap_top10": 0.0193
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.5373,
+        "so3_selective_top10": 0.4287,
+        "so3_combo_eutomer_top10": 0.4088,
+        "so3_enantioselective_gap_top10": 0.0282
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.5003,
+        "so3_selective_top10": 0.4113,
+        "so3_combo_eutomer_top10": 0.3946,
+        "so3_enantioselective_gap_top10": 0.0197
+      }
+    },
+    "Ours_M4_Full_PortNPE_TwoStage_HSF_15M": {
+      "4LDE_BI167107_Beta2": {
+        "so3_selective_top1": 0.441,
+        "so3_selective_top10": 0.3864,
+        "so3_combo_eutomer_top10": 0.3719,
+        "so3_enantioselective_gap_top10": 0.0243
+      },
+      "Escitalopram_5I73_SERT": {
+        "so3_selective_top1": 0.5227,
+        "so3_selective_top10": 0.4324,
+        "so3_combo_eutomer_top10": 0.4099,
+        "so3_enantioselective_gap_top10": 0.0293
+      },
+      "1SYH_GluR2_Agonist": {
+        "so3_selective_top1": 0.6427,
+        "so3_selective_top10": 0.5108,
+        "so3_combo_eutomer_top10": 0.4645,
+        "so3_enantioselective_gap_top10": 0.0466
+      },
+      "Levobupivacaine_NaV": {
+        "so3_selective_top1": 0.6205,
+        "so3_selective_top10": 0.5053,
+        "so3_combo_eutomer_top10": 0.4501,
+        "so3_enantioselective_gap_top10": 0.0587
+      },
+      "macro_average": {
+        "so3_selective_top1": 0.5567,
+        "so3_selective_top10": 0.4587,
+        "so3_combo_eutomer_top10": 0.4241,
+        "so3_enantioselective_gap_top10": 0.0397
+      }
+    }
+  },
+  "suite3f_stereospecific_dual_warhead_linking": {
+    "REINVENT_NonStereo": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 97.78,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 42.22,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 81.94,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 43.89,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "REINVENT_Stereo": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 99.17,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 49.72,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 67.78,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 46.39,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "JANUS_NonStereo": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 21.94,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 21.39,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 18.06,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 20.83,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "JANUS_Stereo": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 21.67,
+        "dual_chiral_eutomer_linked_pct": 21.67,
+        "unique_novel_dual_eutomer_yield_pct": 13.34,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.83
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 20.0,
+        "dual_chiral_eutomer_linked_pct": 20.0,
+        "unique_novel_dual_eutomer_yield_pct": 13.06,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 21.39,
+        "dual_chiral_eutomer_linked_pct": 21.11,
+        "unique_novel_dual_eutomer_yield_pct": 13.33,
+        "dual_stereo_given_2d_pct": 98.89,
+        "epimer_or_racemic_contamination_pct": 1.11,
+        "geom_3d_distance_matched_yield_pct": 16.94
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 21.39,
+        "dual_chiral_eutomer_linked_pct": 21.11,
+        "unique_novel_dual_eutomer_yield_pct": 15.28,
+        "dual_stereo_given_2d_pct": 98.61,
+        "epimer_or_racemic_contamination_pct": 1.39,
+        "geom_3d_distance_matched_yield_pct": 21.11
+      }
+    },
+    "E3_MiDi_2D3D": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 0.56,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 33.33,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 78.89,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 0.0,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 100.0,
+        "dual_chiral_eutomer_linked_pct": 6.67,
+        "unique_novel_dual_eutomer_yield_pct": 2.5,
+        "dual_stereo_given_2d_pct": 6.67,
+        "epimer_or_racemic_contamination_pct": 93.33,
+        "geom_3d_distance_matched_yield_pct": 6.67
+      }
+    },
+    "SE3_Chiral_MiDi_2D3D": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 89.72,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 70.83,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 0.0,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 100.0,
+        "dual_chiral_eutomer_linked_pct": 5.56,
+        "unique_novel_dual_eutomer_yield_pct": 1.94,
+        "dual_stereo_given_2d_pct": 5.56,
+        "epimer_or_racemic_contamination_pct": 94.44,
+        "geom_3d_distance_matched_yield_pct": 5.56
+      }
+    },
+    "ChiDFM_AtomFlow": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 97.5,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 92.22,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 0.0,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 100.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "SAFE_GPT_87M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 99.45,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 99.45,
+        "dual_2d_linked_pct": 0.83,
+        "dual_chiral_eutomer_linked_pct": 0.83,
+        "unique_novel_dual_eutomer_yield_pct": 0.83,
+        "dual_stereo_given_2d_pct": 66.67,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 98.06,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 96.39,
+        "dual_2d_linked_pct": 0.28,
+        "dual_chiral_eutomer_linked_pct": 0.28,
+        "unique_novel_dual_eutomer_yield_pct": 0.28,
+        "dual_stereo_given_2d_pct": 33.33,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "NV_GenMol_v2_89M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 91.11,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 87.5,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 12.5,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 20.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "DemoDiff_07B_740M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 80.28,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 21.11,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 42.78,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 42.22,
+        "dual_2d_linked_pct": 0.0,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_15M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 31.94,
+        "dual_2d_linked_pct": 1.95,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 53.89,
+        "dual_2d_linked_pct": 4.16,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 39.44,
+        "dual_2d_linked_pct": 1.95,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 66.67,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 37.5,
+        "dual_2d_linked_pct": 1.39,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 66.67,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "Orig_NPE_GraphDiT_M1_HSF_15M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 6.67,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 6.39,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 1.95,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 100.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 1.11,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 66.67,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_15M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 48.89,
+        "dual_2d_linked_pct": 2.5,
+        "dual_chiral_eutomer_linked_pct": 1.67,
+        "unique_novel_dual_eutomer_yield_pct": 1.67,
+        "dual_stereo_given_2d_pct": 50.0,
+        "epimer_or_racemic_contamination_pct": 50.0,
+        "geom_3d_distance_matched_yield_pct": 0.83
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 76.11,
+        "dual_2d_linked_pct": 13.33,
+        "dual_chiral_eutomer_linked_pct": 5.83,
+        "unique_novel_dual_eutomer_yield_pct": 5.83,
+        "dual_stereo_given_2d_pct": 43.92,
+        "epimer_or_racemic_contamination_pct": 56.08,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 47.5,
+        "dual_2d_linked_pct": 1.67,
+        "dual_chiral_eutomer_linked_pct": 1.67,
+        "unique_novel_dual_eutomer_yield_pct": 1.67,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 68.06,
+        "dual_2d_linked_pct": 0.28,
+        "dual_chiral_eutomer_linked_pct": 0.0,
+        "unique_novel_dual_eutomer_yield_pct": 0.0,
+        "dual_stereo_given_2d_pct": 0.0,
+        "epimer_or_racemic_contamination_pct": 33.33,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_HSF_15M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 4.72,
+        "dual_chiral_eutomer_linked_pct": 4.17,
+        "unique_novel_dual_eutomer_yield_pct": 3.89,
+        "dual_stereo_given_2d_pct": 88.57,
+        "epimer_or_racemic_contamination_pct": 11.43,
+        "geom_3d_distance_matched_yield_pct": 0.56
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 11.94,
+        "dual_chiral_eutomer_linked_pct": 7.5,
+        "unique_novel_dual_eutomer_yield_pct": 6.67,
+        "dual_stereo_given_2d_pct": 63.2,
+        "epimer_or_racemic_contamination_pct": 36.8,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 6.11,
+        "dual_chiral_eutomer_linked_pct": 5.83,
+        "unique_novel_dual_eutomer_yield_pct": 4.44,
+        "dual_stereo_given_2d_pct": 96.97,
+        "epimer_or_racemic_contamination_pct": 3.03,
+        "geom_3d_distance_matched_yield_pct": 1.11
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 0.28,
+        "dual_chiral_eutomer_linked_pct": 0.28,
+        "unique_novel_dual_eutomer_yield_pct": 0.28,
+        "dual_stereo_given_2d_pct": 33.33,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      }
+    },
+    "Ours_M4_PortNPE_TwoStage_15M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 90.28,
+        "dual_2d_linked_pct": 90.28,
+        "dual_chiral_eutomer_linked_pct": 90.28,
+        "unique_novel_dual_eutomer_yield_pct": 70.56,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 13.06
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 91.39,
+        "dual_2d_linked_pct": 91.39,
+        "dual_chiral_eutomer_linked_pct": 91.39,
+        "unique_novel_dual_eutomer_yield_pct": 58.89,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 94.17,
+        "dual_2d_linked_pct": 93.89,
+        "dual_chiral_eutomer_linked_pct": 93.89,
+        "unique_novel_dual_eutomer_yield_pct": 43.89,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 40.56
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 97.5,
+        "dual_2d_linked_pct": 97.5,
+        "dual_chiral_eutomer_linked_pct": 97.5,
+        "unique_novel_dual_eutomer_yield_pct": 59.72,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 48.89
+      }
+    },
+    "Ours_M4_Full_PortNPE_TwoStage_HSF_15M": {
+      "vhl_protac_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 100.0,
+        "dual_chiral_eutomer_linked_pct": 100.0,
+        "unique_novel_dual_eutomer_yield_pct": 100.0,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 20.84
+      },
+      "nirmatrelvir_paxlovid_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 100.0,
+        "dual_chiral_eutomer_linked_pct": 100.0,
+        "unique_novel_dual_eutomer_yield_pct": 100.0,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 0.0
+      },
+      "indinavir_hiv_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 98.33,
+        "dual_chiral_eutomer_linked_pct": 98.33,
+        "unique_novel_dual_eutomer_yield_pct": 98.33,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 21.66
+      },
+      "perindopril_ace_dual": {
+        "strict_valid_pct": 100.0,
+        "dual_2d_linked_pct": 100.0,
+        "dual_chiral_eutomer_linked_pct": 100.0,
+        "unique_novel_dual_eutomer_yield_pct": 100.0,
+        "dual_stereo_given_2d_pct": 100.0,
+        "epimer_or_racemic_contamination_pct": 0.0,
+        "geom_3d_distance_matched_yield_pct": 14.17
+      }
+    }
+  },
+  "suite3f_macro_summary": {
+    "REINVENT_NonStereo": {
+      "strict_valid_pct": 66.46,
+      "dual_2d_linked_pct": 0.0,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 0.0,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "REINVENT_Stereo": {
+      "strict_valid_pct": 65.77,
+      "dual_2d_linked_pct": 0.0,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 0.0,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "JANUS_NonStereo": {
+      "strict_valid_pct": 100.0,
+      "dual_2d_linked_pct": 20.55,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 100.0,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "JANUS_Stereo": {
+      "strict_valid_pct": 100.0,
+      "dual_2d_linked_pct": 21.11,
+      "dual_chiral_eutomer_linked_pct": 20.97,
+      "unique_novel_dual_eutomer_yield_pct": 13.75,
+      "dual_stereo_given_2d_pct": 99.38,
+      "epimer_or_racemic_contamination_pct": 0.62,
+      "geom_3d_distance_matched_yield_pct": 9.72
+    },
+    "E3_MiDi_2D3D": {
+      "strict_valid_pct": 69.72,
+      "dual_2d_linked_pct": 25.14,
+      "dual_chiral_eutomer_linked_pct": 1.67,
+      "unique_novel_dual_eutomer_yield_pct": 0.62,
+      "dual_stereo_given_2d_pct": 1.67,
+      "epimer_or_racemic_contamination_pct": 31.66,
+      "geom_3d_distance_matched_yield_pct": 1.67
+    },
+    "SE3_Chiral_MiDi_2D3D": {
+      "strict_valid_pct": 65.14,
+      "dual_2d_linked_pct": 25.0,
+      "dual_chiral_eutomer_linked_pct": 1.39,
+      "unique_novel_dual_eutomer_yield_pct": 0.48,
+      "dual_stereo_given_2d_pct": 1.39,
+      "epimer_or_racemic_contamination_pct": 23.61,
+      "geom_3d_distance_matched_yield_pct": 1.39
+    },
+    "ChiDFM_AtomFlow": {
+      "strict_valid_pct": 72.43,
+      "dual_2d_linked_pct": 25.0,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 25.0,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "SAFE_GPT_87M": {
+      "strict_valid_pct": 98.34,
+      "dual_2d_linked_pct": 0.28,
+      "dual_chiral_eutomer_linked_pct": 0.28,
+      "unique_novel_dual_eutomer_yield_pct": 0.28,
+      "dual_stereo_given_2d_pct": 25.0,
+      "epimer_or_racemic_contamination_pct": 0.0,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "NV_GenMol_v2_89M": {
+      "strict_valid_pct": 100.0,
+      "dual_2d_linked_pct": 52.78,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 100.0,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "DemoDiff_07B_740M": {
+      "strict_valid_pct": 46.6,
+      "dual_2d_linked_pct": 0.0,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 0.0,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "Orig_NPE_GraphDiT_M1_15M": {
+      "strict_valid_pct": 40.69,
+      "dual_2d_linked_pct": 2.36,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 83.34,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "Orig_NPE_GraphDiT_M1_HSF_15M": {
+      "strict_valid_pct": 100.0,
+      "dual_2d_linked_pct": 4.03,
+      "dual_chiral_eutomer_linked_pct": 0.0,
+      "unique_novel_dual_eutomer_yield_pct": 0.0,
+      "dual_stereo_given_2d_pct": 0.0,
+      "epimer_or_racemic_contamination_pct": 91.67,
+      "geom_3d_distance_matched_yield_pct": 0.0
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_15M": {
+      "strict_valid_pct": 60.14,
+      "dual_2d_linked_pct": 4.45,
+      "dual_chiral_eutomer_linked_pct": 2.29,
+      "unique_novel_dual_eutomer_yield_pct": 2.29,
+      "dual_stereo_given_2d_pct": 48.48,
+      "epimer_or_racemic_contamination_pct": 34.85,
+      "geom_3d_distance_matched_yield_pct": 0.21
+    },
+    "Ours_M2_ChiralNPE_GraphDiT_HSF_15M": {
+      "strict_valid_pct": 100.0,
+      "dual_2d_linked_pct": 5.76,
+      "dual_chiral_eutomer_linked_pct": 4.45,
+      "unique_novel_dual_eutomer_yield_pct": 3.82,
+      "dual_stereo_given_2d_pct": 70.52,
+      "epimer_or_racemic_contamination_pct": 12.81,
+      "geom_3d_distance_matched_yield_pct": 0.42
+    },
+    "Ours_M4_PortNPE_TwoStage_15M": {
+      "strict_valid_pct": 93.34,
+      "dual_2d_linked_pct": 93.27,
+      "dual_chiral_eutomer_linked_pct": 93.27,
+      "unique_novel_dual_eutomer_yield_pct": 58.26,
+      "dual_stereo_given_2d_pct": 100.0,
+      "epimer_or_racemic_contamination_pct": 0.0,
+      "geom_3d_distance_matched_yield_pct": 25.63
+    },
+    "Ours_M4_Full_PortNPE_TwoStage_HSF_15M": {
+      "strict_valid_pct": 100.0,
+      "dual_2d_linked_pct": 99.58,
+      "dual_chiral_eutomer_linked_pct": 99.58,
+      "unique_novel_dual_eutomer_yield_pct": 99.58,
+      "dual_stereo_given_2d_pct": 100.0,
+      "epimer_or_racemic_contamination_pct": 0.0,
+      "geom_3d_distance_matched_yield_pct": 14.17
+    }
+  },
+  "expanded_elapsed_seconds": 1253.45
+}

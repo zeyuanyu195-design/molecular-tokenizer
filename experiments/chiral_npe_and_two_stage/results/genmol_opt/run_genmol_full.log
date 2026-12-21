@@ -1,0 +1,83 @@
+============================================================================
+PHASE 4A: Full 715k Privileged Motif Mining + 4-Condition GenMol Evolution
+============================================================================
+[Mining] Scoring 714,866 training molecules across 16 workers...
+[Mining] Scored & cached 714,866 molecules in 134.1s -> outputs/run_full/genmol_opt/train_oracle_scores_714866.npz
+[Step 4A] Loaded Model 1 (base) & Model 2 (base) on cuda (AMP=True)
+
+=== Task: qed | Train mean=0.5487 | Top-1% mean=0.9326 | Top enriched motif: O=C1CC([*:1])CN1[*:2] (enr=8.671x) ===
+  [qed | unconstrained    | seed=101] Top1=0.9481 | Top10=0.9466 | AUC10=0.9388 | Div=0.753 | SA=2.52 | Valid=98.7% | Ret=100.0% (22.9s)
+  [qed | unconstrained    | seed=202] Top1=0.9474 | Top10=0.9457 | AUC10=0.9338 | Div=0.817 | SA=2.23 | Valid=99.0% | Ret=100.0% (20.1s)
+  [qed | unconstrained    | seed=303] Top1=0.9473 | Top10=0.9465 | AUC10=0.9373 | Div=0.836 | SA=2.95 | Valid=98.8% | Ret=100.0% (20.6s)
+  [qed | random_k1        | seed=101] Top1=0.9480 | Top10=0.9464 | AUC10=0.9390 | Div=0.803 | SA=2.96 | Valid=99.2% | Ret=100.0% (21.2s)
+  [qed | random_k1        | seed=202] Top1=0.9474 | Top10=0.9464 | AUC10=0.9352 | Div=0.786 | SA=2.36 | Valid=99.1% | Ret=100.0% (20.8s)
+  [qed | random_k1        | seed=303] Top1=0.9481 | Top10=0.9473 | AUC10=0.9358 | Div=0.777 | SA=2.79 | Valid=99.1% | Ret=100.0% (20.8s)
+  [qed | enriched_k1      | seed=101] Top1=0.9482 | Top10=0.9480 | AUC10=0.9397 | Div=0.802 | SA=2.65 | Valid=98.9% | Ret=94.5% (21.0s)
+  [qed | enriched_k1      | seed=202] Top1=0.9482 | Top10=0.9477 | AUC10=0.9393 | Div=0.751 | SA=2.23 | Valid=99.3% | Ret=93.9% (20.3s)
+  [qed | enriched_k1      | seed=303] Top1=0.9483 | Top10=0.9479 | AUC10=0.9410 | Div=0.822 | SA=2.40 | Valid=99.2% | Ret=94.5% (19.5s)
+  [qed | enriched_pair_k2 | seed=101] Top1=0.9470 | Top10=0.9469 | AUC10=0.9402 | Div=0.640 | SA=3.62 | Valid=99.7% | Ret=88.3% (17.4s)
+  [qed | enriched_pair_k2 | seed=202] Top1=0.9481 | Top10=0.9473 | AUC10=0.9360 | Div=0.697 | SA=3.39 | Valid=99.7% | Ret=89.5% (17.2s)
+  [qed | enriched_pair_k2 | seed=303] Top1=0.9481 | Top10=0.9463 | AUC10=0.9369 | Div=0.757 | SA=3.47 | Valid=99.3% | Ret=88.9% (16.6s)
+
+=== Task: plogp_drug | Train mean=-0.4159 | Top-1% mean=2.8408 | Top enriched motif: O=C(NC1=C([*:3])C=CC=C1[*:2])N[*:1] (enr=26.864x) ===
+  [plogp_drug | unconstrained    | seed=101] Top1=4.7453 | Top10=4.2913 | AUC10=3.4126 | Div=0.775 | SA=2.30 | Valid=98.1% | Ret=100.0% (25.6s)
+  [plogp_drug | unconstrained    | seed=202] Top1=4.0066 | Top10=3.7742 | AUC10=3.2915 | Div=0.799 | SA=2.20 | Valid=99.0% | Ret=100.0% (21.8s)
+  [plogp_drug | unconstrained    | seed=303] Top1=5.0932 | Top10=4.5498 | AUC10=3.4344 | Div=0.769 | SA=2.12 | Valid=99.1% | Ret=100.0% (21.1s)
+  [plogp_drug | random_k1        | seed=101] Top1=4.8071 | Top10=4.4810 | AUC10=3.4521 | Div=0.656 | SA=2.22 | Valid=98.8% | Ret=100.0% (27.6s)
+  [plogp_drug | random_k1        | seed=202] Top1=3.5613 | Top10=3.4461 | AUC10=3.0211 | Div=0.808 | SA=2.23 | Valid=99.5% | Ret=100.0% (20.5s)
+  [plogp_drug | random_k1        | seed=303] Top1=4.6884 | Top10=4.0322 | AUC10=3.1791 | Div=0.757 | SA=2.19 | Valid=99.2% | Ret=100.0% (20.2s)
+  [plogp_drug | enriched_k1      | seed=101] Top1=4.7045 | Top10=4.3827 | AUC10=3.8935 | Div=0.687 | SA=2.34 | Valid=99.3% | Ret=100.0% (21.2s)
+  [plogp_drug | enriched_k1      | seed=202] Top1=4.9687 | Top10=4.6262 | AUC10=4.1218 | Div=0.477 | SA=2.33 | Valid=98.8% | Ret=100.0% (22.2s)
+  [plogp_drug | enriched_k1      | seed=303] Top1=4.7864 | Top10=4.5830 | AUC10=4.1790 | Div=0.497 | SA=2.31 | Valid=99.2% | Ret=100.0% (19.9s)
+  [plogp_drug | enriched_pair_k2 | seed=101] Top1=4.1798 | Top10=3.9419 | AUC10=3.7206 | Div=0.676 | SA=2.16 | Valid=99.1% | Ret=99.9% (26.9s)
+  [plogp_drug | enriched_pair_k2 | seed=202] Top1=4.0403 | Top10=3.8460 | AUC10=3.6489 | Div=0.700 | SA=2.16 | Valid=99.0% | Ret=99.9% (22.1s)
+  [plogp_drug | enriched_pair_k2 | seed=303] Top1=4.2033 | Top10=3.9277 | AUC10=3.7635 | Div=0.642 | SA=2.31 | Valid=98.2% | Ret=99.8% (28.6s)
+
+=== Task: osimertinib_mpo | Train mean=0.1772 | Top-1% mean=0.7741 | Top enriched motif: N[C@@H]1C[C@H]([*:1])CN([*:2])C1 (enr=69.088x) ===
+  [osimertinib_mpo | unconstrained    | seed=101] Top1=0.8387 | Top10=0.8311 | AUC10=0.7689 | Div=0.768 | SA=2.38 | Valid=98.3% | Ret=100.0% (24.5s)
+  [osimertinib_mpo | unconstrained    | seed=202] Top1=0.8215 | Top10=0.8107 | AUC10=0.7819 | Div=0.821 | SA=3.06 | Valid=98.2% | Ret=100.0% (23.2s)
+  [osimertinib_mpo | unconstrained    | seed=303] Top1=0.8222 | Top10=0.8169 | AUC10=0.7815 | Div=0.778 | SA=2.83 | Valid=97.5% | Ret=100.0% (28.7s)
+  [osimertinib_mpo | random_k1        | seed=101] Top1=0.8246 | Top10=0.8064 | AUC10=0.7736 | Div=0.620 | SA=3.79 | Valid=98.6% | Ret=100.0% (27.2s)
+  [osimertinib_mpo | random_k1        | seed=202] Top1=0.8163 | Top10=0.8092 | AUC10=0.7766 | Div=0.783 | SA=3.14 | Valid=96.8% | Ret=99.7% (34.5s)
+  [osimertinib_mpo | random_k1        | seed=303] Top1=0.8223 | Top10=0.8121 | AUC10=0.7832 | Div=0.748 | SA=3.66 | Valid=98.4% | Ret=100.0% (26.4s)
+  [osimertinib_mpo | enriched_k1      | seed=101] Top1=0.8379 | Top10=0.8317 | AUC10=0.8088 | Div=0.685 | SA=2.98 | Valid=97.3% | Ret=87.0% (28.2s)
+  [osimertinib_mpo | enriched_k1      | seed=202] Top1=0.8399 | Top10=0.8288 | AUC10=0.8110 | Div=0.680 | SA=3.24 | Valid=97.3% | Ret=88.6% (35.5s)
+  [osimertinib_mpo | enriched_k1      | seed=303] Top1=0.8642 | Top10=0.8469 | AUC10=0.8182 | Div=0.747 | SA=2.71 | Valid=97.7% | Ret=86.6% (24.6s)
+  [osimertinib_mpo | enriched_pair_k2 | seed=101] Top1=0.8716 | Top10=0.8597 | AUC10=0.8361 | Div=0.581 | SA=3.08 | Valid=97.1% | Ret=80.7% (22.4s)
+  [osimertinib_mpo | enriched_pair_k2 | seed=202] Top1=0.8613 | Top10=0.8485 | AUC10=0.8252 | Div=0.485 | SA=3.00 | Valid=97.9% | Ret=81.8% (24.2s)
+  [osimertinib_mpo | enriched_pair_k2 | seed=303] Top1=0.8972 | Top10=0.8783 | AUC10=0.8337 | Div=0.711 | SA=2.98 | Valid=97.4% | Ret=80.8% (26.6s)
+
+[Step 4A] Saved complete report to outputs/run_full/genmol_opt/genmol_step4a_report.json (856.97s)
+============================================================================
+PHASE 4B: Property-Conditioned CFG Fine-Tuning (8 epochs) + Guided Evolution
+============================================================================
+[Mining] Scoring 8,000 training molecules across 16 workers...
+[Mining] Scored & cached 8,000 molecules in 15.0s -> outputs/run_full/genmol_opt/valid_oracle_scores_8000.npz
+[Step 4B] Warm-started CondMaskedSetDiffusion (11,365,560 params) | Initial val_NLL=3.7186
+  [CFG Epoch 01/8] (94.5s) | train_NLL=3.7003 | cond_val_NLL=3.5662 [saved best]
+  [CFG Epoch 02/8] (189.0s) | train_NLL=3.6354 | cond_val_NLL=3.4971 [saved best]
+  [CFG Epoch 03/8] (283.7s) | train_NLL=3.6053 | cond_val_NLL=3.4829 [saved best]
+  [CFG Epoch 04/8] (378.3s) | train_NLL=3.5834 | cond_val_NLL=3.4568 [saved best]
+  [CFG Epoch 05/8] (473.6s) | train_NLL=3.5649 | cond_val_NLL=3.4232 [saved best]
+  [CFG Epoch 06/8] (568.2s) | train_NLL=3.5474 | cond_val_NLL=3.4288
+  [CFG Epoch 07/8] (663.2s) | train_NLL=3.5334 | cond_val_NLL=3.4039 [saved best]
+  [CFG Epoch 08/8] (758.9s) | train_NLL=3.5242 | cond_val_NLL=3.3992 [saved best]
+  [qed | cfg_enriched_k1      | seed=101] Top1=0.9474 | Top10=0.9469 | AUC10=0.9424 | SA=2.27 | Ret=93.9%
+  [qed | cfg_enriched_k1      | seed=202] Top1=0.9479 | Top10=0.9470 | AUC10=0.9414 | SA=2.32 | Ret=94.7%
+  [qed | cfg_enriched_k1      | seed=303] Top1=0.9480 | Top10=0.9477 | AUC10=0.9433 | SA=2.22 | Ret=94.4%
+  [qed | cfg_enriched_pair_k2 | seed=101] Top1=0.9469 | Top10=0.9463 | AUC10=0.9417 | SA=2.48 | Ret=89.6%
+  [qed | cfg_enriched_pair_k2 | seed=202] Top1=0.9474 | Top10=0.9470 | AUC10=0.9385 | SA=2.55 | Ret=90.1%
+  [qed | cfg_enriched_pair_k2 | seed=303] Top1=0.9481 | Top10=0.9470 | AUC10=0.9400 | SA=2.82 | Ret=88.5%
+  [plogp_drug | cfg_enriched_k1      | seed=101] Top1=4.9186 | Top10=4.7515 | AUC10=4.3637 | SA=1.98 | Ret=99.2%
+  [plogp_drug | cfg_enriched_k1      | seed=202] Top1=5.0757 | Top10=4.8038 | AUC10=4.3874 | SA=1.97 | Ret=99.6%
+  [plogp_drug | cfg_enriched_k1      | seed=303] Top1=5.1799 | Top10=4.9863 | AUC10=4.5985 | SA=1.84 | Ret=97.8%
+  [plogp_drug | cfg_enriched_pair_k2 | seed=101] Top1=4.4496 | Top10=4.1934 | AUC10=3.5755 | SA=2.21 | Ret=99.2%
+  [plogp_drug | cfg_enriched_pair_k2 | seed=202] Top1=4.1777 | Top10=4.0991 | AUC10=3.6411 | SA=2.19 | Ret=98.3%
+  [plogp_drug | cfg_enriched_pair_k2 | seed=303] Top1=4.4496 | Top10=4.2939 | AUC10=3.8402 | SA=2.19 | Ret=99.1%
+  [osimertinib_mpo | cfg_enriched_k1      | seed=101] Top1=0.8665 | Top10=0.8591 | AUC10=0.8417 | SA=2.90 | Ret=87.4%
+  [osimertinib_mpo | cfg_enriched_k1      | seed=202] Top1=0.8768 | Top10=0.8638 | AUC10=0.8370 | SA=2.76 | Ret=87.7%
+  [osimertinib_mpo | cfg_enriched_k1      | seed=303] Top1=0.8579 | Top10=0.8502 | AUC10=0.8308 | SA=2.68 | Ret=87.2%
+  [osimertinib_mpo | cfg_enriched_pair_k2 | seed=101] Top1=0.8565 | Top10=0.8488 | AUC10=0.8353 | SA=3.08 | Ret=80.1%
+  [osimertinib_mpo | cfg_enriched_pair_k2 | seed=202] Top1=0.8637 | Top10=0.8571 | AUC10=0.8381 | SA=3.27 | Ret=80.5%
+  [osimertinib_mpo | cfg_enriched_pair_k2 | seed=303] Top1=0.8526 | Top10=0.8474 | AUC10=0.8337 | SA=2.68 | Ret=81.1%
+[Step 4B] Merged Step 4A + Step 4B into outputs/run_full/genmol_opt/genmol_master_summary.json

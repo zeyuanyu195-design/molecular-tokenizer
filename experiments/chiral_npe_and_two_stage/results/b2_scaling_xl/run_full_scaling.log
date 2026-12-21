@@ -1,0 +1,66 @@
+[B2-Scaling] Mode=full | Device=cuda (NVIDIA GeForce RTX 4090, AMP=torch.bfloat16)
+[B2-Scaling] Loaded splits (714,866 / 89,566 / 89,792) in 13.7s
+[B2-Scaling] Parameter Counts: {"B2_Base_15M": {"total": 15433751, "stage1": 11215416, "stage2": 4218335}, "B2_XL_87M": {"total": 86886975, "stage1": 63752632, "stage2": 23134343}}
+[B2-Base (15.4M) | Assembly] Gen Top1/Top8=53.0%/63.1% | Complex(L>=14) Top1/Top8=16.8%/29.0% | Chiral Top8=79.4%
+[B2-Base (15.4M) | Scenario 1] DeNovo Single=97.23% SA=3.08 W1_MW=50.6 | Inpaint k=3=78.0% | SwapGap=2.78%
+[B2-Base (15.4M) | Scenario 2 r_albuterol_chiral_mpo] Top10=0.7302+/-0.0121 | ActiveEnantiomerPref=93.3%
+[B2-Base (15.4M) | Scenario 2 s_escitalopram_chiral_mpo] Top10=0.6931+/-0.0132 | ActiveEnantiomerPref=50.0%
+[B2-Base (15.4M) | Scenario 3&4 osimertinib_mpo] OneShot Top10=0.7735 | ClosedLoop Top10=0.8422+/-0.0009 (Single=93.4%, SA=3.63)
+[B2-Base (15.4M) | Scenario 3&4 perindopril_mpo] OneShot Top10=0.4799 | ClosedLoop Top10=0.5885+/-0.0235 (Single=96.6%, SA=3.68)
+[B2-Base (15.4M) | Scenario 3&4 gsk3b_jnk3_mpo] OneShot Top10=0.6662 | ClosedLoop Top10=0.7622+/-0.0229 (Single=96.6%, SA=2.55)
+  [B2-XL S1 SetDiff 63.7M] Ep 01/25 (160.7s) | train=4.3718 | val=4.1548 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 02/25 (319.6s) | train=4.1143 | val=4.0336 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 03/25 (478.5s) | train=4.0356 | val=3.9597 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 04/25 (637.1s) | train=3.9875 | val=3.9272 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 05/25 (795.8s) | train=3.9528 | val=3.8929 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 06/25 (954.5s) | train=3.9218 | val=3.8728 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 07/25 (1113.4s) | train=3.8983 | val=3.8498 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 08/25 (1272.1s) | train=3.8763 | val=3.8292 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 09/25 (1430.7s) | train=3.8555 | val=3.8201 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 10/25 (1589.4s) | train=3.8352 | val=3.7842 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 11/25 (1747.2s) | train=3.8169 | val=3.8043
+  [B2-XL S1 SetDiff 63.7M] Ep 12/25 (1905.9s) | train=3.8010 | val=3.7671 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 13/25 (2064.5s) | train=3.7817 | val=3.7532 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 14/25 (2223.2s) | train=3.7696 | val=3.7379 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 15/25 (2381.8s) | train=3.7550 | val=3.7289 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 16/25 (2540.2s) | train=3.7407 | val=3.7180 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 17/25 (2699.0s) | train=3.7265 | val=3.7009 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 18/25 (2857.7s) | train=3.7142 | val=3.6994 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 19/25 (3015.9s) | train=3.7042 | val=3.6832 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 20/25 (3173.6s) | train=3.6946 | val=3.6894
+  [B2-XL S1 SetDiff 63.7M] Ep 21/25 (3332.1s) | train=3.6883 | val=3.6787 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 22/25 (3490.7s) | train=3.6803 | val=3.6652 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 23/25 (3648.3s) | train=3.6721 | val=3.6757
+  [B2-XL S1 SetDiff 63.7M] Ep 24/25 (3806.8s) | train=3.6689 | val=3.6575 [saved best]
+  [B2-XL S1 SetDiff 63.7M] Ep 25/25 (3965.1s) | train=3.6657 | val=3.6564 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 01/22 (176.2s) | train=1.6822 | val=1.4978 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 02/22 (360.5s) | train=1.3840 | val=1.3098 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 03/22 (534.1s) | train=1.2602 | val=1.2258 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 04/22 (707.2s) | train=1.1909 | val=1.1462 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 05/22 (880.5s) | train=1.1443 | val=1.1387 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 06/22 (1066.7s) | train=1.1048 | val=1.1071 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 07/22 (1240.4s) | train=1.0725 | val=1.0697 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 08/22 (1415.3s) | train=1.0446 | val=1.0561 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 09/22 (1598.0s) | train=1.0190 | val=1.0274 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 10/22 (1774.7s) | train=0.9940 | val=1.0051 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 11/22 (1948.0s) | train=0.9715 | val=0.9836 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 12/22 (2121.3s) | train=0.9499 | val=0.9705 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 13/22 (2302.3s) | train=0.9289 | val=0.9666 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 14/22 (2476.2s) | train=0.9138 | val=0.9419 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 15/22 (2649.8s) | train=0.8962 | val=0.9513
+  [B2-XL S2 Pointer 23.1M] Ep 16/22 (2828.7s) | train=0.8825 | val=0.9254 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 17/22 (3007.0s) | train=0.8665 | val=0.9239 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 18/22 (3180.3s) | train=0.8576 | val=0.9260
+  [B2-XL S2 Pointer 23.1M] Ep 19/22 (3354.5s) | train=0.8460 | val=0.9204 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 20/22 (3540.9s) | train=0.8391 | val=0.9200 [saved best]
+  [B2-XL S2 Pointer 23.1M] Ep 21/22 (3713.7s) | train=0.8359 | val=0.9202
+  [B2-XL S2 Pointer 23.1M] Ep 22/22 (3887.1s) | train=0.8334 | val=0.9091 [saved best]
+[B2-XL (86.8M) | Assembly] Gen Top1/Top8=61.9%/71.3% | Complex(L>=14) Top1/Top8=33.4%/50.0% | Chiral Top8=84.0%
+[B2-XL (86.8M) | Scenario 1] DeNovo Single=98.03% SA=3.03 W1_MW=48.2 | Inpaint k=3=78.8% | SwapGap=1.33%
+[B2-XL (86.8M) | Scenario 2 r_albuterol_chiral_mpo] Top10=0.7628+/-0.0063 | ActiveEnantiomerPref=95.0%
+[B2-XL (86.8M) | Scenario 2 s_escitalopram_chiral_mpo] Top10=0.7224+/-0.0147 | ActiveEnantiomerPref=48.3%
+[B2-XL (86.8M) | Scenario 3&4 osimertinib_mpo] OneShot Top10=0.7836 | ClosedLoop Top10=0.8398+/-0.0100 (Single=95.7%, SA=3.66)
+[B2-XL (86.8M) | Scenario 3&4 perindopril_mpo] OneShot Top10=0.4756 | ClosedLoop Top10=0.6901+/-0.0119 (Single=96.3%, SA=3.72)
+[B2-XL (86.8M) | Scenario 3&4 gsk3b_jnk3_mpo] OneShot Top10=0.6886 | ClosedLoop Top10=0.8019+/-0.0043 (Single=97.8%, SA=2.57)
+
+[B2-Scaling] ALL COMPLETE! Report saved to /root/rivermind-data/mol_exp/b2_scaling_xl/b2_scaling_report.json

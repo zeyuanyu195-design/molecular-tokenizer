@@ -1,0 +1,551 @@
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T08:01:17Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+[Module3-4090] Extracting mol_bundle.tar.gz...
+[Module3-4090] Preparing Python 3.12 virtualenv...
+================ STEP 0: REFRESH MODULE 2 REPORT WITH FIXED EVAL 2D (FROM CACHED CKPTS) ================
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module2_backbone_ablation_h100.py", line 76, in <module>
+    from docking_oracles_3d import TartarusStructuralFilter  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/docking_oracles_3d.py", line 40, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T08:06:57Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: REFRESH MODULE 2 REPORT WITH FIXED EVAL 2D (FROM CACHED CKPTS) ================
+[Module2-Cache] Loading cached Chiral-NPE splits from /root/rivermind-data/mol_fp/out/module2_full/cache/chiral_npe_aligned_splits_v1.pkl.gz...
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module2_backbone_ablation_h100.py:148: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  data = pickle.load(gz)
+[Module2-Cache] Loaded train=673,006, valid=84,328, test=84,539 in 20.7s
+[Module2] mode=full | device=cuda (NVIDIA GeForce RTX 4090) | epochs=25
+[M1-OrigNPE-GraphDiT] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m1_orig_graphdit_best.pt (val_loss=2.53272, params=15,025,440)
+[M2-ChiralNPE-GraphDiT] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m2_chiral_graphdit_best.pt (val_loss=2.70817, params=15,240,480)
+[M3-Stage1] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m3_chiral_stage1_best.pt (val_nll=3.41577, params=11,215,416)
+[M3-ChiralNPE-Stage2-EdgeDiT] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m3_chiral_stage2_best.pt (val_loss=0.3735, params=4,606,844)
+
+[Module2-Eval2A] Preparing unseen ChEMBL-35 reference distribution cache...
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module2_backbone_ablation_h100.py", line 1432, in <module>
+    main()
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module2_backbone_ablation_h100.py", line 871, in main
+    dm = evaluate_distribution_metrics(cands, ref_cache, base_train_s2d, tart_filter, device)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_h100_overnight_master.py", line 909, in evaluate_distribution_metrics
+    fcd_val = _frechet_gaussian_distance(embs, ref_cache["embs"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_h100_overnight_master.py", line 841, in _frechet_gaussian_distance
+    covmean, _ = scipy.linalg.sqrtm(s1 @ s2, disp=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: sqrtm() got an unexpected keyword argument 'disp'
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T08:11:48Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: REFRESH MODULE 2 REPORT WITH FIXED EVAL 2D (FROM CACHED CKPTS) ================
+[Module2-Cache] Loading cached Chiral-NPE splits from /root/rivermind-data/mol_fp/out/module2_full/cache/chiral_npe_aligned_splits_v1.pkl.gz...
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module2_backbone_ablation_h100.py:148: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  data = pickle.load(gz)
+[Module2-Cache] Loaded train=673,006, valid=84,328, test=84,539 in 20.9s
+[Module2] mode=full | device=cuda (NVIDIA GeForce RTX 4090) | epochs=25
+[M1-OrigNPE-GraphDiT] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m1_orig_graphdit_best.pt (val_loss=2.53272, params=15,025,440)
+[M2-ChiralNPE-GraphDiT] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m2_chiral_graphdit_best.pt (val_loss=2.70817, params=15,240,480)
+[M3-Stage1] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m3_chiral_stage1_best.pt (val_nll=3.41577, params=11,215,416)
+[M3-ChiralNPE-Stage2-EdgeDiT] Loaded cached checkpoint /root/rivermind-data/mol_fp/out/module2_full/checkpoints/m3_chiral_stage2_best.pt (val_loss=0.3735, params=4,606,844)
+
+[Module2-Eval2A] Preparing unseen ChEMBL-35 reference distribution cache...
+  [Eval2A | M1_orig_single_raw] strict=22.6% | FCD=8.322 | chiral%=5.851%
+  [Eval2A | M1_orig_single_valproj] strict=30.633% | FCD=5.006 | chiral%=6.467%
+  [Eval2A | M2_chiral_single_raw] strict=33.867% | FCD=7.156 | chiral%=45.064%
+  [Eval2A | M2_chiral_single_valproj] strict=35.633% | FCD=5.079 | chiral%=47.015%
+  [Eval2A | M3_chiral_twostage_raw] strict=24.733% | FCD=13.143 | chiral%=17.734%
+  [Eval2A | M3_chiral_twostage_valproj] strict=78.267% | FCD=11.385 | chiral%=26.85%
+  [Eval2A | M4_port_twostage] strict=96.267% | FCD=3.435 | chiral%=19.698%
+  [Eval2B | general_unseen] {'M1_orig_single_valproj': {'strict_single_pct': 24.25, 'exact_2d_pct': 1.0, 'exact_isomeric_chiral_pct': 1.0}, 'M2_chiral_single_valproj': {'strict_single_pct': 27.75, 'exact_2d_pct': 0.5, 'exact_isomeric_chiral_pct': 0.5}, 'M3_chiral_stage2_valproj': {'strict_single_pct': 70.5, 'exact_2d_pct': 3.75, 'exact_isomeric_chiral_pct': 3.25}, 'M4_port_stage2': {'strict_single_pct': 97.25, 'exact_2d_pct': 53.0, 'exact_isomeric_chiral_pct': 52.75}}
+  [Eval2B | chiral_unseen] {'M1_orig_single_valproj': {'strict_single_pct': 24.5, 'exact_2d_pct': 0.25, 'exact_isomeric_chiral_pct': 0.0}, 'M2_chiral_single_valproj': {'strict_single_pct': 21.0, 'exact_2d_pct': 0.0, 'exact_isomeric_chiral_pct': 0.0}, 'M3_chiral_stage2_valproj': {'strict_single_pct': 66.75, 'exact_2d_pct': 2.5, 'exact_isomeric_chiral_pct': 1.25}, 'M4_port_stage2': {'strict_single_pct': 96.75, 'exact_2d_pct': 45.75, 'exact_isomeric_chiral_pct': 44.0}}
+  [Eval2C | chembl_unseen_chiral_cores] {'n_cores': 120, 'models': {'M1_orig_single_valproj': {'strict_single_pct': 30.66, 'core_2d_match_pct': 30.56, 'core_chiral_match_pct': 10.17, 'chiral_retention_given_2d_pct': 33.27}, 'M2_chiral_single_valproj': {'strict_single_pct': 40.97, 'core_2d_match_pct': 40.83, 'core_chiral_match_pct': 37.43, 'chiral_retention_given_2d_pct': 91.68}, 'M3_chiral_twostage_valproj': {'strict_single_pct': 87.22, 'core_2d_match_pct': 86.67, 'core_chiral_match_pct': 75.07, 'chiral_retention_given_2d_pct': 86.62}, 'M4_port_twostage': {'strict_single_pct': 92.57, 'core_2d_match_pct': 92.5, 'core_chiral_match_pct': 92.5, 'chiral_retention_given_2d_pct': 100.0}}}
+  [Eval2C | wikipedia_enantiopure_drug_cores] {'n_cores': 11, 'models': {'M1_orig_single_valproj': {'strict_single_pct': 57.58, 'core_2d_match_pct': 57.58, 'core_chiral_match_pct': 13.26, 'chiral_retention_given_2d_pct': 23.09}, 'M2_chiral_single_valproj': {'strict_single_pct': 67.42, 'core_2d_match_pct': 67.42, 'core_chiral_match_pct': 62.5, 'chiral_retention_given_2d_pct': 92.67}, 'M3_chiral_twostage_valproj': {'strict_single_pct': 88.64, 'core_2d_match_pct': 88.64, 'core_chiral_match_pct': 79.17, 'chiral_retention_given_2d_pct': 89.41}, 'M4_port_twostage': {'strict_single_pct': 95.83, 'core_2d_match_pct': 93.56, 'core_chiral_match_pct': 93.56, 'chiral_retention_given_2d_pct': 100.0}}}
+  [Eval2D | k=1] {'n_tasks': 60, 'models': {'M1_orig_single_valproj': {'co_retention_2d_pct': 27.5, 'co_retention_chiral_pct': 27.5}, 'M2_chiral_single_valproj': {'co_retention_2d_pct': 34.91, 'co_retention_chiral_pct': 34.91}, 'M3_chiral_twostage_valproj': {'co_retention_2d_pct': 77.41, 'co_retention_chiral_pct': 77.41}, 'M4_port_twostage': {'co_retention_2d_pct': 52.5, 'co_retention_chiral_pct': 52.5}}}
+  [Eval2D | k=2] {'n_tasks': 60, 'models': {'M1_orig_single_valproj': {'co_retention_2d_pct': 18.8, 'co_retention_chiral_pct': 18.8}, 'M2_chiral_single_valproj': {'co_retention_2d_pct': 30.28, 'co_retention_chiral_pct': 30.28}, 'M3_chiral_twostage_valproj': {'co_retention_2d_pct': 79.44, 'co_retention_chiral_pct': 79.44}, 'M4_port_twostage': {'co_retention_2d_pct': 34.17, 'co_retention_chiral_pct': 34.07}}}
+  [Eval2D | k=3] {'n_tasks': 60, 'models': {'M1_orig_single_valproj': {'co_retention_2d_pct': 14.72, 'co_retention_chiral_pct': 14.72}, 'M2_chiral_single_valproj': {'co_retention_2d_pct': 23.7, 'co_retention_chiral_pct': 23.7}, 'M3_chiral_twostage_valproj': {'co_retention_2d_pct': 82.13, 'co_retention_chiral_pct': 82.13}, 'M4_port_twostage': {'co_retention_2d_pct': 36.48, 'co_retention_chiral_pct': 36.48}}}
+
+[Module2 DONE] Saved full report to /root/rivermind-data/mol_fp/out/module2_full/module2_backbone_ablation_report.json in 546.3s
+================ STEP 1: MODULE 3 SMOKE GATE (M1 + M2 + M4 + 3D + EXTERNAL BASELINES) ================
+[Suite3A-Prep] Built 3D chiral datasets in 15.3s | 70:30 train=170 (val=30) | 100:0 train=153 (val=27)
+[Module3] Selected SINGLE Primary Model: M4 | Selected SINGLE primary model M4 from Module 2 ablation (M2=43.755, M3=61.069, M4=77.733; zero variant soup in Module 3).
+
+[Suite3A | cmcds_imb_70_30] Training 3D & Chiral baselines on 170 mols (target R=70.0%, ee=+40.0%)...
+  [3A-M1-OrigNPE] Ep 01/03 (1.1s) | train=13.1908 | val=9.3994 [best]
+  [3A-M1-OrigNPE] Ep 03/03 (3.2s) | train=7.7144 | val=7.8266 [best]
+  [3A-M2-ChiralNPE] Ep 01/03 (0.9s) | train=16.1088 | val=11.7578 [best]
+  [3A-M2-ChiralNPE] Ep 03/03 (3.3s) | train=9.6380 | val=9.6628 [best]
+  [M3-Stage1] Ep 01/04 (0.8s) | train=7.7637 | val=5.9751 [best]
+  [M3-Stage1] Ep 04/04 (3.7s) | train=5.0346 | val=5.2187 [best]
+  [Suite3A | cmcds_imb_70_30 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 100.13 mol/s
+  [Suite3A | cmcds_imb_70_30 | E3_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 280.02 mol/s
+  [Suite3A | cmcds_imb_70_30 | SE3_Chiral_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 241.14 mol/s
+  [Suite3A | cmcds_imb_70_30 | ChiDFM_AtomFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 423.36 mol/s
+  [Suite3A | cmcds_imb_70_30 | DeFoG_AchiralFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 424.93 mol/s
+  [Suite3A | cmcds_imb_70_30 | Orig_NPE_GraphDiT_M1] valid=31.25% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 407.33 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M2_ChiralNPE_GraphDiT] valid=20.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 386.34 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M4_PortNPE_TwoStage] valid=81.25% | R%=46.67% | ee=-6.67% (|d_ee|=46.67%) | 83.81 mol/s
+
+[Suite3A | enantiopure_100_0] Training 3D & Chiral baselines on 153 mols (target R=100.0%, ee=+100.0%)...
+  [3A-M1-OrigNPE] Ep 01/03 (1.0s) | train=13.4672 | val=8.9820 [best]
+  [3A-M1-OrigNPE] Ep 03/03 (3.3s) | train=7.4403 | val=7.4410 [best]
+  [3A-M2-ChiralNPE] Ep 01/03 (1.1s) | train=16.6608 | val=11.4577 [best]
+  [3A-M2-ChiralNPE] Ep 03/03 (3.9s) | train=9.3256 | val=9.1207 [best]
+  [M3-Stage1] Ep 01/04 (0.9s) | train=7.6269 | val=6.3050 [best]
+  [M3-Stage1] Ep 04/04 (3.9s) | train=5.0098 | val=4.7526 [best]
+  [Suite3A | enantiopure_100_0 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 100.09 mol/s
+  [Suite3A | enantiopure_100_0 | E3_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 290.07 mol/s
+  [Suite3A | enantiopure_100_0 | SE3_Chiral_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 231.54 mol/s
+  [Suite3A | enantiopure_100_0 | ChiDFM_AtomFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 408.96 mol/s
+  [Suite3A | enantiopure_100_0 | DeFoG_AchiralFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 412.01 mol/s
+  [Suite3A | enantiopure_100_0 | Orig_NPE_GraphDiT_M1] valid=20.0% | R%=100.0% | ee=100.0% (|d_ee|=0.0%) | 399.83 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M2_ChiralNPE_GraphDiT] valid=1.25% | R%=0.0% | ee=-100.0% (|d_ee|=200.0%) | 374.24 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M4_PortNPE_TwoStage] valid=73.75% | R%=63.16% | ee=26.32% (|d_ee|=73.68%) | 82.31 mol/s
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:977: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  m2_splits = pickle.load(gz)
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1276, in <module>
+    main()
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1011, in main
+    gm_bundle = GenMolV2Bundle(ext_dir, device=device)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_genmol_tartarus_3d_benchmarks.py", line 319, in __init__
+    self.gm = Sampler(str(ext_dir / "genmol_ckpt" / "model_v2.ckpt"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/ext_models/GenMol/src/genmol/sampler.py", line 48, in __init__
+    self.model = load_model_from_path(path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/ext_models/GenMol/src/genmol/sampler.py", line 38, in load_model_from_path
+    model = GenMol.load_from_checkpoint(path)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/venv/lib/python3.12/site-packages/lightning/pytorch/utilities/model_helpers.py", line 130, in wrapper
+    return self.method(cls_type, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/venv/lib/python3.12/site-packages/lightning/pytorch/core/module.py", line 1796, in load_from_checkpoint
+    loaded = _load_from_checkpoint(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/venv/lib/python3.12/site-packages/lightning/pytorch/core/saving.py", line 100, in _load_from_checkpoint
+    model = _load_state(cls, checkpoint, strict=strict, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/venv/lib/python3.12/site-packages/lightning/pytorch/core/saving.py", line 186, in _load_state
+    obj = instantiator(cls, _cls_kwargs) if instantiator else cls(**_cls_kwargs)
+                                                              ^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/ext_models/GenMol/src/genmol/model.py", line 39, in __init__
+    self.tokenizer = get_tokenizer()
+                     ^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/ext_models/GenMol/src/genmol/utils/utils_data.py", line 43, in get_tokenizer
+    tk = SAFETokenizer.load('/root/rivermind-data/mol_exp/ext_models/safe-gpt/tokenizer.json').get_pretrained()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/venv/lib/python3.12/site-packages/safe/tokenizer.py", line 282, in load
+    with fsspec.open(file_name, "r") as OUT:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/fsspec/core.py", line 105, in __enter__
+    f = self.fs.open(self.path, mode=mode)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/fsspec/spec.py", line 1352, in open
+    f = self._open(
+        ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/fsspec/implementations/local.py", line 215, in _open
+    return LocalFileOpener(path, mode, fs=self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/fsspec/implementations/local.py", line 390, in __init__
+    self._open()
+  File "/opt/conda/lib/python3.12/site-packages/fsspec/implementations/local.py", line 395, in _open
+    self.f = open(self.path, mode=self.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/rivermind-data/mol_exp/ext_models/safe-gpt/tokenizer.json'
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T08:27:23Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: SKIPPED (COMPLETE MODULE 2 REPORT ALREADY PRESENT) ================
+================ STEP 1: MODULE 3 SMOKE GATE (M1 + M2 + M4 + 3D + EXTERNAL BASELINES) ================
+[Suite3A-Prep] Built 3D chiral datasets in 16.4s | 70:30 train=170 (val=30) | 100:0 train=153 (val=27)
+[Module3] Selected SINGLE Primary Model: M4 | Selected SINGLE primary model M4 from Module 2 ablation (M2=43.755, M3=61.069, M4=77.733; zero variant soup in Module 3).
+
+[Suite3A | cmcds_imb_70_30] Training 3D & Chiral baselines on 170 mols (target R=70.0%, ee=+40.0%)...
+  [3A-M1-OrigNPE] Ep 01/03 (1.4s) | train=13.1930 | val=9.4173 [best]
+  [3A-M1-OrigNPE] Ep 03/03 (4.2s) | train=7.7222 | val=7.8382 [best]
+  [3A-M2-ChiralNPE] Ep 01/03 (1.3s) | train=16.1394 | val=11.7424 [best]
+  [3A-M2-ChiralNPE] Ep 03/03 (4.2s) | train=9.6336 | val=9.6818 [best]
+  [M3-Stage1] Ep 01/04 (1.2s) | train=7.6550 | val=5.9253 [best]
+  [M3-Stage1] Ep 04/04 (5.2s) | train=5.0076 | val=4.9458 [best]
+  [Suite3A | cmcds_imb_70_30 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 100.33 mol/s
+  [Suite3A | cmcds_imb_70_30 | E3_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 292.56 mol/s
+  [Suite3A | cmcds_imb_70_30 | SE3_Chiral_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 242.54 mol/s
+  [Suite3A | cmcds_imb_70_30 | ChiDFM_AtomFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 417.29 mol/s
+  [Suite3A | cmcds_imb_70_30 | DeFoG_AchiralFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 427.63 mol/s
+  [Suite3A | cmcds_imb_70_30 | Orig_NPE_GraphDiT_M1] valid=35.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 410.16 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M2_ChiralNPE_GraphDiT] valid=13.75% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 390.14 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M4_PortNPE_TwoStage] valid=81.25% | R%=34.78% | ee=-30.43% (|d_ee|=70.43%) | 85.41 mol/s
+
+[Suite3A | enantiopure_100_0] Training 3D & Chiral baselines on 153 mols (target R=100.0%, ee=+100.0%)...
+  [3A-M1-OrigNPE] Ep 01/03 (1.2s) | train=13.4736 | val=9.0264 [best]
+  [3A-M1-OrigNPE] Ep 03/03 (4.1s) | train=7.4269 | val=7.4144 [best]
+  [3A-M2-ChiralNPE] Ep 01/03 (1.3s) | train=16.6463 | val=11.3778 [best]
+  [3A-M2-ChiralNPE] Ep 03/03 (4.4s) | train=9.3325 | val=9.0829 [best]
+  [M3-Stage1] Ep 01/04 (1.1s) | train=7.6499 | val=6.2648 [best]
+  [M3-Stage1] Ep 04/04 (4.9s) | train=4.8784 | val=4.7407 [best]
+  [Suite3A | enantiopure_100_0 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 100.29 mol/s
+  [Suite3A | enantiopure_100_0 | E3_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 293.17 mol/s
+  [Suite3A | enantiopure_100_0 | SE3_Chiral_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 238.3 mol/s
+  [Suite3A | enantiopure_100_0 | ChiDFM_AtomFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 421.32 mol/s
+  [Suite3A | enantiopure_100_0 | DeFoG_AchiralFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 422.58 mol/s
+  [Suite3A | enantiopure_100_0 | Orig_NPE_GraphDiT_M1] valid=20.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 406.94 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M2_ChiralNPE_GraphDiT] valid=5.0% | R%=100.0% | ee=100.0% (|d_ee|=0.0%) | 382.98 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M4_PortNPE_TwoStage] valid=77.5% | R%=43.75% | ee=-12.5% (|d_ee|=112.5%) | 83.38 mol/s
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:977: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  m2_splits = pickle.load(gz)
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1276, in <module>
+    main()
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1017, in main
+    dd_engine, _dd_meta, dd_submols = init_demodiff_engine(dd_root, device=device, sample_steps=(20 if smoke else 40))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_h100_lit2026_external_comparisons.py", line 181, in init_demodiff_engine
+    eng = FastDemoDiffEngine(
+          ^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_demodiff_genmol_benchmark.py", line 284, in __init__
+    from diffusion_model import GraphDiffusionTransformer
+  File "/root/rivermind-data/mol_fp/ext_lit2026/DemoDiff/downstream/diffusion_model.py", line 9, in <module>
+    from models.transformer import Transformer
+  File "/root/rivermind-data/mol_fp/ext_lit2026/DemoDiff/downstream/models/transformer.py", line 5, in <module>
+    from utils.data_io import PlaceHolder
+ModuleNotFoundError: No module named 'utils.data_io'
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T08:33:51Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: SKIPPED (COMPLETE MODULE 2 REPORT ALREADY PRESENT) ================
+================ STEP 1: MODULE 3 SMOKE GATE (M1 + M2 + M4 + 3D + EXTERNAL BASELINES) ================
+[Suite3A-Prep] Built 3D chiral datasets in 15.9s | 70:30 train=170 (val=30) | 100:0 train=153 (val=27)
+[Module3] Selected SINGLE Primary Model: M4 | Selected SINGLE primary model M4 from Module 2 ablation (M2=43.755, M3=61.069, M4=77.733; zero variant soup in Module 3).
+
+[Suite3A | cmcds_imb_70_30] Training 3D & Chiral baselines on 170 mols (target R=70.0%, ee=+40.0%)...
+  [3A-M1-OrigNPE] Ep 01/03 (1.3s) | train=13.1833 | val=9.3636 [best]
+  [3A-M1-OrigNPE] Ep 03/03 (4.1s) | train=7.6960 | val=7.8176 [best]
+  [3A-M2-ChiralNPE] Ep 01/03 (1.4s) | train=16.0986 | val=11.7337 [best]
+  [3A-M2-ChiralNPE] Ep 03/03 (4.3s) | train=9.6501 | val=9.7163 [best]
+  [M3-Stage1] Ep 01/04 (1.2s) | train=7.7393 | val=6.0073 [best]
+  [M3-Stage1] Ep 04/04 (4.9s) | train=5.0095 | val=5.1910 [best]
+  [Suite3A | cmcds_imb_70_30 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 100.27 mol/s
+  [Suite3A | cmcds_imb_70_30 | E3_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 292.29 mol/s
+  [Suite3A | cmcds_imb_70_30 | SE3_Chiral_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 242.72 mol/s
+  [Suite3A | cmcds_imb_70_30 | ChiDFM_AtomFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 424.73 mol/s
+  [Suite3A | cmcds_imb_70_30 | DeFoG_AchiralFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 424.66 mol/s
+  [Suite3A | cmcds_imb_70_30 | Orig_NPE_GraphDiT_M1] valid=31.25% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 412.57 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M2_ChiralNPE_GraphDiT] valid=20.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 391.58 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M4_PortNPE_TwoStage] valid=73.75% | R%=30.0% | ee=-40.0% (|d_ee|=80.0%) | 91.0 mol/s
+
+[Suite3A | enantiopure_100_0] Training 3D & Chiral baselines on 153 mols (target R=100.0%, ee=+100.0%)...
+  [3A-M1-OrigNPE] Ep 01/03 (1.2s) | train=13.4711 | val=9.0089 [best]
+  [3A-M1-OrigNPE] Ep 03/03 (4.2s) | train=7.4526 | val=7.4424 [best]
+  [3A-M2-ChiralNPE] Ep 01/03 (1.2s) | train=16.6452 | val=11.4263 [best]
+  [3A-M2-ChiralNPE] Ep 03/03 (4.1s) | train=9.3363 | val=9.1113 [best]
+  [M3-Stage1] Ep 01/04 (1.1s) | train=7.6267 | val=5.6604 [best]
+  [M3-Stage1] Ep 04/04 (4.6s) | train=4.7644 | val=5.0718
+  [Suite3A | enantiopure_100_0 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 100.16 mol/s
+  [Suite3A | enantiopure_100_0 | E3_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 292.24 mol/s
+  [Suite3A | enantiopure_100_0 | SE3_Chiral_MiDi_2D3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 239.4 mol/s
+  [Suite3A | enantiopure_100_0 | ChiDFM_AtomFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 421.26 mol/s
+  [Suite3A | enantiopure_100_0 | DeFoG_AchiralFlow] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 423.33 mol/s
+  [Suite3A | enantiopure_100_0 | Orig_NPE_GraphDiT_M1] valid=18.75% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 409.29 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M2_ChiralNPE_GraphDiT] valid=5.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 386.82 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M4_PortNPE_TwoStage] valid=73.75% | R%=52.0% | ee=4.0% (|d_ee|=96.0%) | 85.21 mol/s
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:977: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  m2_splits = pickle.load(gz)
+GraphDiT Loaded to device: cuda
+  [Suite3B | JANUS_NonStereo] done: albuterol=0.1556 | mestranol=0.188 | CD_Rvel_top10=0.0 | 4LDE_top10=8.87
+  [Suite3B | JANUS_Stereo] done: albuterol=0.1382 | mestranol=0.188 | CD_Rvel_top10=185.502 | 4LDE_top10=8.86
+
+================ SUITE 3B: PNAS NEXUS (2025) STEREOGENERATION 7-TASK BENCHMARK ================
+  [Suite3B | REINVENT_NonStereo] done: albuterol=0.1782 | mestranol=0.1746 | CD_Rvel_top10=0.0 | 4LDE_top10=10.15
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T09:01:16Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: SKIPPED (COMPLETE MODULE 2 REPORT ALREADY PRESENT) ================
+================ STEP 1: SKIPPED (SMOKE GATE ALREADY VERIFIED) ================
+================ STEP 2: MODULE 3 FULL 3D & PUBLIC CHIRALITY BENCHMARKS (M1 + M2 + M4 + BASELINES) ================
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:163: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  data = pickle.load(gz)
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.3s
+[Module3] Selected SINGLE Primary Model: M4 | Selected SINGLE primary model M4 from Module 2 ablation (M2=43.755, M3=61.069, M4=77.733; zero variant soup in Module 3).
+
+[Suite3A | cmcds_imb_70_30] Training 3D & Chiral baselines on 3400 mols (target R=70.0%, ee=+40.0%)...
+  [3A-M1-OrigNPE] Ep 01/75 (4.3s) | train=7.8700 | val=5.0332 [best]
+  [3A-M1-OrigNPE] Ep 05/75 (22.4s) | train=3.1150 | val=3.1242 [best]
+  [3A-M1-OrigNPE] Ep 10/75 (44.4s) | train=2.8072 | val=3.1853
+  [3A-M1-OrigNPE] Ep 15/75 (67.1s) | train=2.7362 | val=3.0287
+  [3A-M1-OrigNPE] Ep 20/75 (88.8s) | train=2.6085 | val=3.0563
+  [3A-M1-OrigNPE] Ep 25/75 (110.8s) | train=2.6247 | val=3.0757
+  [3A-M1-OrigNPE] Ep 30/75 (133.0s) | train=2.5259 | val=3.0065
+  [3A-M1-OrigNPE] Ep 35/75 (154.6s) | train=2.5552 | val=2.9657
+  [3A-M1-OrigNPE] Ep 40/75 (175.6s) | train=2.4912 | val=3.0407
+  [3A-M1-OrigNPE] Ep 45/75 (197.0s) | train=2.4459 | val=2.9652
+  [3A-M1-OrigNPE] Ep 50/75 (217.9s) | train=2.4263 | val=3.1091
+  [3A-M1-OrigNPE] Ep 55/75 (239.7s) | train=2.3717 | val=3.0549
+  [3A-M1-OrigNPE] Ep 60/75 (261.9s) | train=2.4266 | val=2.9095
+  [3A-M1-OrigNPE] Ep 65/75 (283.0s) | train=2.3562 | val=3.0970
+  [3A-M1-OrigNPE] Ep 70/75 (304.8s) | train=2.3847 | val=3.0465
+  [3A-M1-OrigNPE] Ep 75/75 (327.0s) | train=2.3539 | val=3.1236
+  [3A-M2-ChiralNPE] Ep 01/75 (4.6s) | train=9.5765 | val=5.5215 [best]
+  [3A-M2-ChiralNPE] Ep 05/75 (23.8s) | train=3.4553 | val=3.5636 [best]
+  [3A-M2-ChiralNPE] Ep 10/75 (46.6s) | train=3.1159 | val=3.4252
+  [3A-M2-ChiralNPE] Ep 15/75 (69.2s) | train=2.9522 | val=3.3332
+  [3A-M2-ChiralNPE] Ep 20/75 (90.5s) | train=2.9529 | val=3.2781
+  [3A-M2-ChiralNPE] Ep 25/75 (111.6s) | train=2.8604 | val=3.2809
+  [3A-M2-ChiralNPE] Ep 30/75 (133.5s) | train=2.8157 | val=3.2558
+  [3A-M2-ChiralNPE] Ep 35/75 (156.0s) | train=2.8165 | val=3.2523
+  [3A-M2-ChiralNPE] Ep 40/75 (177.7s) | train=2.7171 | val=3.2901
+  [3A-M2-ChiralNPE] Ep 45/75 (199.6s) | train=2.7423 | val=3.2937
+  [3A-M2-ChiralNPE] Ep 50/75 (221.3s) | train=2.6976 | val=3.4574
+  [3A-M2-ChiralNPE] Ep 55/75 (243.4s) | train=2.5691 | val=3.3611
+  [3A-M2-ChiralNPE] Ep 60/75 (265.4s) | train=2.5683 | val=3.3653
+  [3A-M2-ChiralNPE] Ep 65/75 (287.8s) | train=2.6762 | val=3.3194
+  [3A-M2-ChiralNPE] Ep 70/75 (309.2s) | train=2.5716 | val=3.4298
+  [3A-M2-ChiralNPE] Ep 75/75 (331.9s) | train=2.5611 | val=3.3913
+  [M3-Stage1] Ep 01/65 (3.4s) | train=5.3835 | val=4.2723 [best]
+  [M3-Stage1] Ep 05/65 (17.4s) | train=3.9929 | val=4.1810
+  [M3-Stage1] Ep 10/65 (34.7s) | train=3.8530 | val=4.1102
+  [M3-Stage1] Ep 15/65 (51.2s) | train=3.7399 | val=4.1283
+  [M3-Stage1] Ep 20/65 (68.1s) | train=3.6540 | val=4.1291
+  [M3-Stage1] Ep 25/65 (85.0s) | train=3.5666 | val=4.0460
+  [M3-Stage1] Ep 30/65 (101.5s) | train=3.4831 | val=4.0727
+  [M3-Stage1] Ep 35/65 (118.1s) | train=3.4007 | val=3.9863
+  [M3-Stage1] Ep 40/65 (135.3s) | train=3.3179 | val=3.9414
+  [M3-Stage1] Ep 45/65 (152.2s) | train=3.2496 | val=4.0566
+  [M3-Stage1] Ep 50/65 (168.5s) | train=3.2138 | val=3.9808
+  [M3-Stage1] Ep 55/65 (185.4s) | train=3.1781 | val=4.0727
+  [M3-Stage1] Ep 60/65 (202.7s) | train=3.1530 | val=3.9213
+  [M3-Stage1] Ep 65/65 (219.7s) | train=3.1799 | val=4.0246
+  [Suite3A | cmcds_imb_70_30 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 28.36 mol/s
+  [Suite3A | cmcds_imb_70_30 | E3_MiDi_2D3D] valid=0.27% | R%=50.0% | ee=0.0% (|d_ee|=80.0%) | 96.72 mol/s
+  [Suite3A | cmcds_imb_70_30 | SE3_Chiral_MiDi_2D3D] valid=0.33% | R%=0.0% | ee=-100.0% (|d_ee|=140.0%) | 89.44 mol/s
+  [Suite3A | cmcds_imb_70_30 | ChiDFM_AtomFlow] valid=12.33% | R%=76.41% | ee=52.82% (|d_ee|=12.82%) | 253.58 mol/s
+  [Suite3A | cmcds_imb_70_30 | DeFoG_AchiralFlow] valid=13.67% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 253.92 mol/s
+  [Suite3A | cmcds_imb_70_30 | Orig_NPE_GraphDiT_M1] valid=46.73% | R%=50.0% | ee=0.0% (|d_ee|=40.0%) | 562.72 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M2_ChiralNPE_GraphDiT] valid=45.13% | R%=41.52% | ee=-16.96% (|d_ee|=56.96%) | 518.33 mol/s
+  [Suite3A | cmcds_imb_70_30 | Ours_M4_PortNPE_TwoStage] valid=94.47% | R%=52.71% | ee=5.43% (|d_ee|=34.57%) | 87.91 mol/s
+
+[Suite3A | enantiopure_100_0] Training 3D & Chiral baselines on 2890 mols (target R=100.0%, ee=+100.0%)...
+  [3A-M1-OrigNPE] Ep 01/75 (4.1s) | train=8.1738 | val=4.7524 [best]
+  [3A-M1-OrigNPE] Ep 05/75 (20.8s) | train=3.0173 | val=2.9924 [best]
+  [3A-M1-OrigNPE] Ep 10/75 (40.4s) | train=2.7135 | val=2.8872
+  [3A-M1-OrigNPE] Ep 15/75 (60.4s) | train=2.5909 | val=2.8351
+  [3A-M1-OrigNPE] Ep 20/75 (80.1s) | train=2.5545 | val=2.9551
+  [3A-M1-OrigNPE] Ep 25/75 (100.0s) | train=2.5312 | val=2.6618 [best]
+  [3A-M1-OrigNPE] Ep 30/75 (119.6s) | train=2.5199 | val=2.8688
+  [3A-M1-OrigNPE] Ep 35/75 (138.7s) | train=2.4059 | val=2.7637
+  [3A-M1-OrigNPE] Ep 40/75 (158.1s) | train=2.3523 | val=2.8938
+  [3A-M1-OrigNPE] Ep 45/75 (177.9s) | train=2.3877 | val=2.7153
+  [3A-M1-OrigNPE] Ep 50/75 (197.6s) | train=2.2945 | val=2.9203
+  [3A-M1-OrigNPE] Ep 55/75 (216.0s) | train=2.3136 | val=2.9224
+  [3A-M1-OrigNPE] Ep 60/75 (235.2s) | train=2.2871 | val=2.6990
+  [3A-M1-OrigNPE] Ep 65/75 (254.7s) | train=2.2869 | val=2.8875
+  [3A-M1-OrigNPE] Ep 70/75 (274.8s) | train=2.2706 | val=2.7779
+  [3A-M1-OrigNPE] Ep 75/75 (294.4s) | train=2.2397 | val=2.7159
+  [3A-M2-ChiralNPE] Ep 01/75 (3.7s) | train=9.8674 | val=5.2805 [best]
+  [3A-M2-ChiralNPE] Ep 05/75 (20.9s) | train=3.3571 | val=3.3834 [best]
+  [3A-M2-ChiralNPE] Ep 10/75 (42.6s) | train=3.0455 | val=3.0827
+  [3A-M2-ChiralNPE] Ep 15/75 (63.8s) | train=2.8576 | val=3.1822
+  [3A-M2-ChiralNPE] Ep 20/75 (83.8s) | train=2.7815 | val=3.0524
+  [3A-M2-ChiralNPE] Ep 25/75 (104.3s) | train=2.7701 | val=2.9712
+  [3A-M2-ChiralNPE] Ep 30/75 (124.9s) | train=2.6479 | val=3.0027
+  [3A-M2-ChiralNPE] Ep 35/75 (145.4s) | train=2.6708 | val=3.0402
+  [3A-M2-ChiralNPE] Ep 40/75 (165.1s) | train=2.6561 | val=3.0132
+  [3A-M2-ChiralNPE] Ep 45/75 (185.3s) | train=2.5694 | val=3.1491
+  [3A-M2-ChiralNPE] Ep 50/75 (205.6s) | train=2.5615 | val=3.1627
+  [3A-M2-ChiralNPE] Ep 55/75 (227.0s) | train=2.5691 | val=3.0789
+  [3A-M2-ChiralNPE] Ep 60/75 (247.1s) | train=2.5206 | val=3.0293
+  [3A-M2-ChiralNPE] Ep 65/75 (266.1s) | train=2.4612 | val=3.0689
+  [3A-M2-ChiralNPE] Ep 70/75 (286.2s) | train=2.5783 | val=3.0526
+  [3A-M2-ChiralNPE] Ep 75/75 (306.1s) | train=2.4423 | val=2.9306
+  [M3-Stage1] Ep 01/65 (3.1s) | train=5.4416 | val=4.1137 [best]
+  [M3-Stage1] Ep 05/65 (15.9s) | train=3.8766 | val=3.9295 [best]
+  [M3-Stage1] Ep 10/65 (31.4s) | train=3.7409 | val=3.9220
+  [M3-Stage1] Ep 15/65 (47.4s) | train=3.6397 | val=3.9166
+  [M3-Stage1] Ep 20/65 (62.8s) | train=3.5275 | val=3.8095
+  [M3-Stage1] Ep 25/65 (78.2s) | train=3.4334 | val=3.7780
+  [M3-Stage1] Ep 30/65 (93.5s) | train=3.3369 | val=3.7851
+  [M3-Stage1] Ep 35/65 (109.0s) | train=3.2452 | val=3.7811
+  [M3-Stage1] Ep 40/65 (124.6s) | train=3.1672 | val=3.5873 [best]
+  [M3-Stage1] Ep 45/65 (139.6s) | train=3.1403 | val=3.7692
+  [M3-Stage1] Ep 50/65 (154.7s) | train=3.1035 | val=3.6746
+  [M3-Stage1] Ep 55/65 (170.2s) | train=3.0729 | val=3.6441
+  [M3-Stage1] Ep 60/65 (185.6s) | train=3.0507 | val=3.7487
+  [M3-Stage1] Ep 65/65 (200.8s) | train=3.0145 | val=3.7090
+  [Suite3A | enantiopure_100_0 | E3_EDM_3D] valid=0.0% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 28.32 mol/s
+  [Suite3A | enantiopure_100_0 | E3_MiDi_2D3D] valid=0.13% | R%=83.33% | ee=66.67% (|d_ee|=33.33%) | 97.66 mol/s
+  [Suite3A | enantiopure_100_0 | SE3_Chiral_MiDi_2D3D] valid=0.67% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 90.08 mol/s
+  [Suite3A | enantiopure_100_0 | ChiDFM_AtomFlow] valid=9.2% | R%=97.62% | ee=95.24% (|d_ee|=4.76%) | 253.43 mol/s
+  [Suite3A | enantiopure_100_0 | DeFoG_AchiralFlow] valid=13.47% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 254.49 mol/s
+  [Suite3A | enantiopure_100_0 | Orig_NPE_GraphDiT_M1] valid=57.2% | R%=50.0% | ee=0.0% (|d_ee|=100.0%) | 565.67 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M2_ChiralNPE_GraphDiT] valid=39.67% | R%=56.31% | ee=12.63% (|d_ee|=87.37%) | 467.52 mol/s
+  [Suite3A | enantiopure_100_0 | Ours_M4_PortNPE_TwoStage] valid=94.33% | R%=61.84% | ee=23.68% (|d_ee|=76.32%) | 87.87 mol/s
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:976: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  m2_splits = pickle.load(gz)
+GraphDiT Loaded to device: cuda
+  [Suite3B | JANUS_NonStereo] done: albuterol=0.1866 | mestranol=0.2086 | CD_Rvel_top10=0.0 | 4LDE_top10=9.45
+  [Suite3B | JANUS_Stereo] done: albuterol=0.1939 | mestranol=0.2186 | CD_Rvel_top10=239.443 | 4LDE_top10=9.417
+
+================ SUITE 3B: PNAS NEXUS (2025) STEREOGENERATION 7-TASK BENCHMARK ================
+  [Suite3B | REINVENT_NonStereo] done: albuterol=0.2059 | mestranol=0.1962 | CD_Rvel_top10=0.0 | 4LDE_top10=10.593
+  [Suite3B | REINVENT_Stereo] done: albuterol=0.1906 | mestranol=0.1937 | CD_Rvel_top10=0.0 | 4LDE_top10=10.277
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1270, in <module>
+    main()
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1125, in main
+    report["suite3b_pnas_nexus_2025_stereogeneration"][m_label] = run_suite3b_tasks_for_runner(
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 546, in run_suite3b_tasks_for_runner
+    opt_runner_fn(_fp_batch_oracle, bud_fp, bs_fp, sd)
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1115, in <lambda>
+    ("SE3_Chiral_MiDi_3D", lambda ofn, bud, bs, sd: _run_3d_or_chidfm_opt("se3_chiral_midi", shared_se3_midi, ofn, bud, bs, sd)),
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1098, in _run_3d_or_chidfm_opt
+    smis = sample_3d_or_chidfm_scaffold_analogs(mkind, mdl, rng.choice(elites), nb, device, seed=sd + len(ev))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 442, in sample_3d_or_chidfm_scaffold_analogs
+    pX = ab0 * F.one_hot(x0, num_classes=model.Dx).float() + (1.0 - ab0) * model.x_marg.view(1, 1, -1)
+               ^
+NameError: name 'F' is not defined
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T12:05:52Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: SKIPPED (COMPLETE MODULE 2 REPORT ALREADY PRESENT) ================
+================ STEP 1: SKIPPED (SMOKE GATE ALREADY VERIFIED) ================
+================ STEP 2: MODULE 3 FULL 3D & PUBLIC CHIRALITY BENCHMARKS (M1 + M2 + M4 + BASELINES) ================
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:164: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  data = pickle.load(gz)
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.3s
+[Module3] Selected SINGLE Primary Model: M4 | Selected SINGLE primary model M4 from Module 2 ablation (M2=43.755, M3=61.069, M4=77.733; zero variant soup in Module 3).
+[Module3-Resume] Loaded existing checkpoint report: 3A=['cmcds_imb_70_30', 'enantiopure_100_0'] | 3B=['JANUS_NonStereo', 'JANUS_Stereo', 'REINVENT_NonStereo', 'REINVENT_Stereo']
+[Suite3A-Resume] Rebuilding shared 3D/ChiDFM models for Suite 3B/3C...
+[Suite3A-Resume] Skipping completed Suite 3A dataset cmcds_imb_70_30
+[Suite3A-Resume] Skipping completed Suite 3A dataset enantiopure_100_0
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:1023: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  m2_splits = pickle.load(gz)
+GraphDiT Loaded to device: cuda
+  [Suite3B | JANUS_NonStereo] skipped (already in checkpoint)
+  [Suite3B | JANUS_Stereo] skipped (already in checkpoint)
+
+================ SUITE 3B: PNAS NEXUS (2025) STEREOGENERATION 7-TASK BENCHMARK ================
+  [Suite3B | REINVENT_NonStereo] skipped (already in checkpoint)
+  [Suite3B | REINVENT_Stereo] skipped (already in checkpoint)
+  [Suite3B | SE3_Chiral_MiDi_3D] done: albuterol=0.1612 | mestranol=0.2124 | CD_Rvel_top10=230.82 | 4LDE_top10=9.823
+  [Suite3B | ChiDFM_AtomFlow] done: albuterol=0.1507 | mestranol=0.2091 | CD_Rvel_top10=230.82 | 4LDE_top10=9.847
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1323, in <module>
+    main()
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1178, in main
+    report["suite3b_pnas_nexus_2025_stereogeneration"][m_label] = run_suite3b_tasks_for_runner(
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 547, in run_suite3b_tasks_for_runner
+    opt_runner_fn(_fp_batch_oracle, bud_fp, bs_fp, sd)
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1102, in _run_safegpt_opt
+    rows = sg_bundle._fast_sample_round(ranked, nb, rng, seed_val=sd + len(ev))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SafeGPT3DBundle' object has no attribute '_fast_sample_round'
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T13:10:35Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: SKIPPED (COMPLETE MODULE 2 REPORT ALREADY PRESENT) ================
+================ STEP 1: SKIPPED (SMOKE GATE ALREADY VERIFIED) ================
+================ STEP 2: MODULE 3 FULL 3D & PUBLIC CHIRALITY BENCHMARKS (M1 + M2 + M4 + BASELINES) ================
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:164: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  data = pickle.load(gz)
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.4s
+[Module3] Selected SINGLE Primary Model: M4 | Selected SINGLE primary model M4 from Module 2 ablation (M2=43.755, M3=61.069, M4=77.733; zero variant soup in Module 3).
+[Module3-Resume] Loaded existing checkpoint report: 3A=['cmcds_imb_70_30', 'enantiopure_100_0'] | 3B=['JANUS_NonStereo', 'JANUS_Stereo', 'REINVENT_NonStereo', 'REINVENT_Stereo', 'SE3_Chiral_MiDi_3D', 'ChiDFM_AtomFlow']
+[Suite3A-Resume] Loaded cached shared 3D/ChiDFM checkpoints in 0.1s
+[Suite3A-Resume] Skipping completed Suite 3A dataset cmcds_imb_70_30
+[Suite3A-Resume] Skipping completed Suite 3A dataset enantiopure_100_0
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:1023: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  m2_splits = pickle.load(gz)
+GraphDiT Loaded to device: cuda
+  [Suite3B | JANUS_NonStereo] skipped (already in checkpoint)
+  [Suite3B | JANUS_Stereo] skipped (already in checkpoint)
+
+================ SUITE 3B: PNAS NEXUS (2025) STEREOGENERATION 7-TASK BENCHMARK ================
+  [Suite3B | REINVENT_NonStereo] skipped (already in checkpoint)
+  [Suite3B | REINVENT_Stereo] skipped (already in checkpoint)
+  [Suite3B | SE3_Chiral_MiDi_3D] skipped (already in checkpoint)
+  [Suite3B | ChiDFM_AtomFlow] skipped (already in checkpoint)
+  [Suite3B | SAFE_GPT_87M] done: albuterol=0.187 | mestranol=0.3088 | CD_Rvel_top10=230.82 | 4LDE_top10=9.803
+  [Suite3B | NV_GenMol_v2_89M] done: albuterol=0.2 | mestranol=0.2615 | CD_Rvel_top10=230.82 | 4LDE_top10=9.913
+  [Suite3B | DemoDiff_07B_740M] done: albuterol=0.1604 | mestranol=0.1977 | CD_Rvel_top10=0.0 | 4LDE_top10=8.963
+  [Suite3B | Orig_NPE_GraphDiT_M1_15M] done: albuterol=0.1799 | mestranol=0.1986 | CD_Rvel_top10=0.0 | 4LDE_top10=9.433
+  [Suite3B | Ours_M2_ChiralNPE_GraphDiT_15M] done: albuterol=0.1838 | mestranol=0.1904 | CD_Rvel_top10=230.82 | 4LDE_top10=9.387
+  [Suite3B | Ours_M4_PortNPE_TwoStage_15M] done: albuterol=0.2292 | mestranol=0.1942 | CD_Rvel_top10=230.82 | 4LDE_top10=9.887
+
+================ SUITE 3C: WIKIPEDIA ENANTIOPURE_DRUG CLINICAL EUTOMER PANEL ================
+  [Suite3C | levalbuterol_beta2] M4 eut=99.443% (ee=100.0%) | M2 eut=53.61% (ee=91.253%) | M1-Orig eut=0.0%
+  [Suite3C | arformoterol_beta2] M4 eut=99.447% (ee=100.0%) | M2 eut=40.833% (ee=51.493%) | M1-Orig eut=0.0%
+  [Suite3C | s_carvedilol_beta2] M4 eut=54.723% (ee=100.0%) | M2 eut=65.28% (ee=97.883%) | M1-Orig eut=0.0%
+  [Suite3C | escitalopram_sert] M4 eut=92.5% (ee=100.0%) | M2 eut=58.613% (ee=100.0%) | M1-Orig eut=0.0%
+  [Suite3C | ethambutol_antitb] M4 eut=94.443% (ee=100.0%) | M2 eut=52.777% (ee=76.41%) | M1-Orig eut=0.0%
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1337, in <module>
+    main()
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py", line 1288, in main
+    "Ours_M4_PortNPE_TwoStage_15M": ours_m4_adapter.sample_scaffold_analogs(core_smi, drug_smi, n_analog_3c, sample_steps=(18 if smoke else 45), seed=sd),
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/module3_baselines.py", line 692, in sample_scaffold_analogs
+    pe = encode_ported_anchor_to_vocab_ids(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_h100_overnight_master.py", line 521, in encode_ported_anchor_to_vocab_ids
+    rg = resolve_groups(g)
+         ^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_h100_overnight_master.py", line 503, in resolve_groups
+    ts = tmpl_of(cg)
+         ^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_h100_overnight_master.py", line 493, in tmpl_of
+    frec, _ = extract_ported_partition(mol, grps)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/codec_ported_safe.py", line 142, in extract_ported_partition
+    tsmi, eids, borders, n_heavy = canonicalize_ported_fragment(fm)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_fp/mol_exp/safe_exp/codec_ported_safe.py", line 105, in canonicalize_ported_fragment
+    root_idx = heavy_atoms[0][1]
+               ~~~~~~~~~~~^^^
+IndexError: list index out of range
+[Module3-4090] Starting bootstrap on jupyter-q93becxowww7rcqk at 2026-12-19T15:01:53Z
+NVIDIA GeForce RTX 4090, 49140 MiB
+================ STEP 0: SKIPPED (COMPLETE MODULE 2 REPORT ALREADY PRESENT) ================
+================ STEP 1: SKIPPED (SMOKE GATE ALREADY VERIFIED) ================
+================ STEP 2: MODULE 3 FULL 3D & PUBLIC CHIRALITY BENCHMARKS (M1 + M2 + M4 + BASELINES) ================
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:164: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  data = pickle.load(gz)
+[Suite3A-Cache] Loaded /root/rivermind-data/mol_fp/out/module3_full/caches/suite3a_3d_chiral_datasets_v1.pkl.gz in 0.3s
+[Module3] Selected SINGLE Primary Model: M4 | Selected SINGLE primary model M4 from Module 2 ablation (M2=43.755, M3=61.069, M4=77.733; zero variant soup in Module 3).
+[Module3-Resume] Loaded existing checkpoint report: 3A=['cmcds_imb_70_30', 'enantiopure_100_0'] | 3B=['JANUS_NonStereo', 'JANUS_Stereo', 'REINVENT_NonStereo', 'REINVENT_Stereo', 'SE3_Chiral_MiDi_3D', 'ChiDFM_AtomFlow', 'SAFE_GPT_87M', 'NV_GenMol_v2_89M', 'DemoDiff_07B_740M', 'Orig_NPE_GraphDiT_M1_15M', 'Ours_M2_ChiralNPE_GraphDiT_15M', 'Ours_M4_PortNPE_TwoStage_15M']
+[Suite3A-Resume] Loaded cached shared 3D/ChiDFM checkpoints in 0.1s
+[Suite3A-Resume] Skipping completed Suite 3A dataset cmcds_imb_70_30
+[Suite3A-Resume] Skipping completed Suite 3A dataset enantiopure_100_0
+/root/rivermind-data/mol_fp/mol_exp/safe_exp/run_module3_3d_and_chiral_benchmarks.py:1023: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  m2_splits = pickle.load(gz)
+GraphDiT Loaded to device: cuda
+  [Suite3B | JANUS_NonStereo] skipped (already in checkpoint)
+  [Suite3B | JANUS_Stereo] skipped (already in checkpoint)
+
+================ SUITE 3B: PNAS NEXUS (2025) STEREOGENERATION 7-TASK BENCHMARK ================
+  [Suite3B | REINVENT_NonStereo] skipped (already in checkpoint)
+  [Suite3B | REINVENT_Stereo] skipped (already in checkpoint)
+  [Suite3B | SE3_Chiral_MiDi_3D] skipped (already in checkpoint)
+  [Suite3B | ChiDFM_AtomFlow] skipped (already in checkpoint)
+  [Suite3B | SAFE_GPT_87M] skipped (already in checkpoint)
+  [Suite3B | NV_GenMol_v2_89M] skipped (already in checkpoint)
+  [Suite3B | DemoDiff_07B_740M] skipped (already in checkpoint)
+  [Suite3B | Orig_NPE_GraphDiT_M1_15M] skipped (already in checkpoint)
+  [Suite3B | Ours_M2_ChiralNPE_GraphDiT_15M] skipped (already in checkpoint)
+  [Suite3B | Ours_M4_PortNPE_TwoStage_15M] skipped (already in checkpoint)
+
+================ SUITE 3C: WIKIPEDIA ENANTIOPURE_DRUG CLINICAL EUTOMER PANEL ================
+  [Suite3C | levalbuterol_beta2] skipped (already in checkpoint)
+  [Suite3C | arformoterol_beta2] skipped (already in checkpoint)
+  [Suite3C | s_carvedilol_beta2] skipped (already in checkpoint)
+  [Suite3C | escitalopram_sert] skipped (already in checkpoint)
+  [Suite3C | ethambutol_antitb] skipped (already in checkpoint)
+  [Suite3C | esomeprazole_sulfoxide] M4 eut=0.0% (ee=0.0%) | M2 eut=17.5% (ee=50.777%) | M1-Orig eut=0.0%
+
+[Module3 DONE] Saved complete report to /root/rivermind-data/mol_fp/out/module3_full/module3_full_report.json in 79.1s

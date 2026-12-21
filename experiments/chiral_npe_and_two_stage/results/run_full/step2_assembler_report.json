@@ -1,0 +1,92 @@
+{
+  "preset": "base",
+  "parameters": 4218335,
+  "device": "cuda",
+  "best_val_loss": 1.0047,
+  "permutation_equivariance_max_error": 2.682209014892578e-07,
+  "n_unseen_test_evaluated": 2000,
+  "safe_chemical_validity_rate": 0.9775,
+  "single_connected_molecule_rate": 0.93,
+  "edge_pair_accuracy": 0.567,
+  "exact_2d_reconstruction_top1_shuffled": 0.5515,
+  "exact_isomeric_reconstruction_top1_shuffled": 0.541,
+  "exact_2d_reconstruction_top8_shuffled": 0.681,
+  "exact_isomeric_reconstruction_top8_shuffled": 0.6675,
+  "mean_tanimoto_similarity_top1": 0.7932,
+  "five_permutation_consistency_rate": 0.89,
+  "eval_wall_seconds": 546.35,
+  "showcase_examples": [
+    {
+      "cid": "CHEMBL83611",
+      "num_fragments": 4,
+      "ground_truth_smiles": "O=C(NC1CCN(CCCc2ccccc2)C1)C12CC3CC(CC(C3)C1)C2",
+      "assembled_safe_plusplus": "C1C2CC3CC1CC%(102)(C2)C3.O=C(N%(103))%(102).C1=CC=C(CCC%(101))C=C1.C1CN%(101)CC1%(103)",
+      "decoded_smiles": "O=C(NC1CCN(CCCc2ccccc2)C1)C12CC3CC(CC(C3)C1)C2",
+      "exact_isomeric_top1": true,
+      "exact_isomeric_top8": true
+    },
+    {
+      "cid": "CHEMBL4924534",
+      "num_fragments": 11,
+      "ground_truth_smiles": "C[C@H]1CN(S(=O)(=O)CC2CC2)CCN1S(=O)(=O)CC1CC1",
+      "assembled_safe_plusplus": "O=S(=O)(C%(103))%(104).N%(106)%(104)%(109).C%(111)%(106).C%(101).[C@H]%(101)%(108)%(109).N%(107)%(105)%(110).C%(108)%(107).C1CC1%(102).C%(110)%(111).C1CC1%(103).O=S(=O)(C%(102))%(105)",
+      "decoded_smiles": "C[C@H]1CN(S(=O)(=O)CC2CC2)CCN1S(=O)(=O)CC1CC1",
+      "exact_isomeric_top1": true,
+      "exact_isomeric_top8": true
+    },
+    {
+      "cid": "CHEMBL96756",
+      "num_fragments": 22,
+      "ground_truth_smiles": "CC(=O)OC1=C[C@@]2(C)C(=CC1=O)C=C[C@H]1[C@@H]3CC[C@H](OC(C)=O)[C@@]3(C)CC[C@@H]12",
+      "assembled_safe_plusplus": "C%(124)%(118).C%(119)%(123).[C@@]%(114)%(102)%(119)%(110).[C@@H]%(116)%(114)%(109).C%(117)%(105)=%(122).CC(=O)O%(111).C%(103)=%(121).[C@H]%(112)%(124)%(115).[C@H]%(118)%(111)%(113).C%(104)=%(120).C%(125)%(117).C%(107)%(108)=%(106).CC(=O)O%(112).C%(123)%(116).[C@@H]%(113)%(115)%(110).[C@@]%(108)%(101)%(125)%(109).C%(101).O=%(106).C%(104)=%(122).C%(102).C%(103)=%(120).C%(107)%(105)=%(121)",
+      "decoded_smiles": "CC(=O)O[C@H]1C[C@@H](OC(C)=O)[C@H]1[C@]1(C)CC[C@H]1[C@]1(C)Cc2ccccc2C1=O",
+      "exact_isomeric_top1": false,
+      "exact_isomeric_top8": false
+    },
+    {
+      "cid": "CHEMBL1309595",
+      "num_fragments": 13,
+      "ground_truth_smiles": "COC(=O)c1ccc(Cn2c(O)c(N=O)c3ccccc32)o1",
+      "assembled_safe_plusplus": "C%(103)%(108)=%(113).C1=C%(102)OC(C%(101))=C1.N%(101)%(106)%(107).C%(110)=%(112).C%(107)%(104)=%(112).O=N%(103).C%(108)%(104)=%(114).O%(105).C%(106)%(105)=%(113).C%(110)=%(111).C%(109)=%(111).COC(=O)%(102).C%(109)=%(114)",
+      "decoded_smiles": "COC(=O)c1ccc(Cn2c(O)c(N=O)c3ccccc32)o1",
+      "exact_isomeric_top1": true,
+      "exact_isomeric_top8": true
+    },
+    {
+      "cid": "CHEMBL4588667",
+      "num_fragments": 13,
+      "ground_truth_smiles": "CCNC(=O)N1CCc2nc(NCc3cccc(Oc4ccccc4)c3)ncc2C1",
+      "assembled_safe_plusplus": "C%(105)%(107)=%(114).N%(104)=%(113).C%(107)%(108).N%(103)=%(111).C%(106)%(104)=%(111).C%(105)=%(113).C1=CC(CN%(106))=CC%(102)=C1.C1=CC=C(O%(102))C=C1.CCNC(=O)%(101).N%(101)%(110)%(108).C%(109)%(103)=%(114).C%(110)%(112).C%(112)%(109)",
+      "decoded_smiles": "CCNC(=O)N1CCc2nc(NCc3cccc(Oc4ccccc4)c3)ncc2C1",
+      "exact_isomeric_top1": true,
+      "exact_isomeric_top8": true
+    },
+    {
+      "cid": "CHEMBL4781504",
+      "num_fragments": 20,
+      "ground_truth_smiles": "CCn1c(Cc2ccc(Cl)cc2Cl)cn(Cc2nc3nc(F)ccc3[nH]2)c1=O",
+      "assembled_safe_plusplus": "C%(112)%(117)=%(119).C%(116)=%(120).C%(104)%(105)=%(106).O=%(106).N%(115)=%(121).N%(110)=%(122).C%(109)%(110)=%(113).C%(108)%(118)=%(122).F%(112).C%(107)%(114)=%(121).C%(116)%(111)=%(113).C%(102)%(108).C%(117)=%(120).CC%(101).ClC1=CC%(103)=C(C%(114))C=C1.N%(105)%(107).N%(115)%(102)%(109).C%(118)=%(119).Cl%(103).N%(101)%(104)%(111)",
+      "decoded_smiles": "CCn1c2c3n(nc(Cc4ccc(Cl)cc4Cl)[nH]c1=O)CC(=N3)C=C(F)C=C2",
+      "exact_isomeric_top1": false,
+      "exact_isomeric_top8": false
+    },
+    {
+      "cid": "CHEMBL331204",
+      "num_fragments": 9,
+      "ground_truth_smiles": "Cc1cc2c(cc1Cc1ccc(C(=O)NC[C@H]3CC[C@H](CNc4ccnc(NC[C@H]5CCCO5)n4)CC3)o1)C(C)(C)CCC2(C)C",
+      "assembled_safe_plusplus": "C%(102).C1=CC%(104)=NC(NC%(107))=N1.C%(101).CC1%(102)CCC(C)(C)C2=C1C=C%(101)C%(103)=C2.C1C[C@H]%(105)CC[C@H]1%(106).C(N%(104))%(105).O=C(NC%(106))%(108).C1=C%(108)OC(C%(103))=C1.C1CO[C@@H]%(107)C1",
+      "decoded_smiles": "Cc1cc2c(cc1Cc1ccc(C(=O)NC[C@H]3CC[C@H](CNc4ccnc(NC[C@H]5CCCO5)n4)CC3)o1)C(C)(C)CCC2(C)C",
+      "exact_isomeric_top1": true,
+      "exact_isomeric_top8": true
+    },
+    {
+      "cid": "CHEMBL219300",
+      "num_fragments": 6,
+      "ground_truth_smiles": "N#Cc1c(N)nc(Sc2ccccc2N)c(C#N)c1-c1ccco1",
+      "assembled_safe_plusplus": "NC1=CC=CC=C1%(105).C1=COC%(101)=C1.N#C%(103).N%(102).N#CC1=C%(101)C%(103)=C%(104)N=C1%(102).S%(104)%(105)",
+      "decoded_smiles": "N#Cc1c(N)nc(Sc2ccccc2N)c(C#N)c1-c1ccco1",
+      "exact_isomeric_top1": true,
+      "exact_isomeric_top8": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[DualKinase] Scoring 714,866 training molecules for GSK3B & JNK3 across 16 workers...
+[DualKinase] Cached 714,866 scores in 31.8s | Train GSK3B>=0.5: 15,192 | JNK3>=0.5: 2,883 | Quadruple Hits: 417 (0.058%)
+[Mining] Top GSK3B motif: C1=CC2=C([*:1])N=CN=C2N1 (enr=59.753x)
+[Mining] Top JNK3  motif: C1=CC([*:2])=NC(NC2=CC=C([*:1])C=C2)=N1 (enr=220.075x)
+
+=== PART 1: Running Tier-0 Baseline (Pure De Novo 2,560 calls, NO Evolution) across all 4 tasks ===
+  [Tier0 No-Evo | seed=101] Osimertinib Top10=0.7774 AUC10=0.7509 | pLogP Top10=2.8935 | DualKinase Top10=0.4536 QuadHits=0
+  [Tier0 No-Evo | seed=202] Osimertinib Top10=0.7880 AUC10=0.7537 | pLogP Top10=3.2718 | DualKinase Top10=0.3856 QuadHits=0
+  [Tier0 No-Evo | seed=303] Osimertinib Top10=0.7857 AUC10=0.7573 | pLogP Top10=3.1096 | DualKinase Top10=0.4508 QuadHits=1
+
+=== PART 2: Sparse Dual-Kinase (`GSK3B + JNK3 + QED + SA`) Controlled Evolution ===
+  [DualKinase | unconstrained        | seed=101] Top1=0.9073 | Top10=0.7226 | AUC10=0.5213 | QuadHits= 25 (NovelRef= 17) | SA=2.28 | Ret=100.0% (25.1s)
+  [DualKinase | unconstrained        | seed=202] Top1=0.9073 | Top10=0.8477 | AUC10=0.6794 | QuadHits= 43 (NovelRef= 16) | SA=2.14 | Ret=100.0% (19.1s)
+  [DualKinase | unconstrained        | seed=303] Top1=0.9073 | Top10=0.8119 | AUC10=0.6743 | QuadHits= 35 (NovelRef= 10) | SA=2.16 | Ret=100.0% (18.1s)
+  [DualKinase | random_k1            | seed=101] Top1=0.7376 | Top10=0.7052 | AUC10=0.4965 | QuadHits= 33 (NovelRef= 21) | SA=2.42 | Ret=100.0% (19.6s)
+  [DualKinase | random_k1            | seed=202] Top1=0.7202 | Top10=0.6384 | AUC10=0.4970 | QuadHits=  1 (NovelRef=  0) | SA=2.29 | Ret=100.0% (19.4s)
+  [DualKinase | random_k1            | seed=303] Top1=0.6928 | Top10=0.6748 | AUC10=0.4662 | QuadHits= 13 (NovelRef=  7) | SA=2.22 | Ret=100.0% (20.2s)
+  [DualKinase | enriched_single_k1   | seed=101] Top1=0.8293 | Top10=0.7847 | AUC10=0.7307 | QuadHits=263 (NovelRef=115) | SA=2.65 | Ret=97.5% (25.0s)
+  [DualKinase | enriched_single_k1   | seed=202] Top1=0.8293 | Top10=0.7907 | AUC10=0.7451 | QuadHits=334 (NovelRef=140) | SA=2.77 | Ret=98.0% (23.6s)
+  [DualKinase | enriched_single_k1   | seed=303] Top1=0.8270 | Top10=0.7793 | AUC10=0.7209 | QuadHits=284 (NovelRef=177) | SA=2.79 | Ret=97.9% (24.4s)
+  [DualKinase | cross_target_pair_k2 | seed=101] Top1=0.7430 | Top10=0.7252 | AUC10=0.6550 | QuadHits=206 (NovelRef=186) | SA=2.75 | Ret=95.4% (30.9s)
+  [DualKinase | cross_target_pair_k2 | seed=202] Top1=0.7804 | Top10=0.7629 | AUC10=0.6878 | QuadHits=162 (NovelRef=116) | SA=3.28 | Ret=96.9% (26.1s)
+  [DualKinase | cross_target_pair_k2 | seed=303] Top1=0.7950 | Top10=0.7691 | AUC10=0.6802 | QuadHits=236 (NovelRef=229) | SA=2.94 | Ret=95.6% (24.0s)
+  [DualKinase | dual_enriched_pair_k2 | seed=101] Top1=0.8050 | Top10=0.7870 | AUC10=0.6761 | QuadHits=180 (NovelRef=108) | SA=3.17 | Ret=94.9% (26.0s)
+  [DualKinase | dual_enriched_pair_k2 | seed=202] Top1=0.7831 | Top10=0.7317 | AUC10=0.6380 | QuadHits= 51 (NovelRef= 44) | SA=2.89 | Ret=95.3% (23.5s)
+  [DualKinase | dual_enriched_pair_k2 | seed=303] Top1=0.8000 | Top10=0.7941 | AUC10=0.7197 | QuadHits=169 (NovelRef=166) | SA=2.86 | Ret=95.0% (26.5s)
+
+[Step 5] Saved complete report to outputs/run_full/genmol_opt/genmol_step5_dual_and_tier0.json

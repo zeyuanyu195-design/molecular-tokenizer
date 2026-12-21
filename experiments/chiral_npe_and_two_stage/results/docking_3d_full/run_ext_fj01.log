@@ -1,0 +1,18 @@
+[3D-Docking] mode=full | suites=['genmol_lead', 'genmol_hit', 'tartarus'] | gm_targets=['5ht1b', 'braf', 'jak2'] | tart_targets=['1syh', '4lde'] | models=['safe_gpt', 'genmol_v2_aligned', 'lstm_hc', 'janus', 'geam', 'b2_base', 'b2_xl', 'genmol_v2', 'graphga', 'reinvent4'] | seeds=[101, 202, 303] | device=cuda
+[3D-Docking] ZINC250k novelty matrix ready (224,568 mols) in 0.7s
+BertForMaskedLM has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+Traceback (most recent call last):
+  File "/root/rivermind-data/mol_exp/safe_exp/run_genmol_tartarus_3d_benchmarks.py", line 1968, in <module>
+    main()
+  File "/root/rivermind-data/mol_exp/safe_exp/run_genmol_tartarus_3d_benchmarks.py", line 1764, in main
+    sg_bundle = SafeGPT3DBundle(ext_dir, device=device) if "safe_gpt" in models_run else None
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/mol_exp/safe_exp/extended_3d_baselines.py", line 210, in __init__
+    self.gpt = SAFEDoubleHeadsModel.from_pretrained(str(ext_dir / "safe-gpt")).to(device)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/transformers/modeling_utils.py", line 3730, in from_pretrained
+    raise EnvironmentError(
+OSError: Error no file named pytorch_model.bin, model.safetensors, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /root/rivermind-data/mol_exp/ext_models/safe-gpt.

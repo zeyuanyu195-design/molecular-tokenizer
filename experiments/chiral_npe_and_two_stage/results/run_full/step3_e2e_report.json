@@ -1,0 +1,111 @@
+{
+  "preset": "base",
+  "model1_parameters": 11211576,
+  "device": "cuda",
+  "best_val_nll": 4.45856,
+  "model1_permutation_equivariance_max_error": 5.960464477539062e-07,
+  "de_novo": {
+    "attempted": 1000,
+    "stage1_port_balanced_rate": 1.0,
+    "validity_rate": 0.842,
+    "connected_single_molecule_rate": 0.829,
+    "connected_of_valid_rate": 0.98456,
+    "uniqueness_rate": 0.99879,
+    "novelty_vs_train_rate": 0.99034,
+    "mean_qed": 0.6005,
+    "mean_mw": 259.59,
+    "mean_logp": 2.389,
+    "wasserstein1_vs_test": {
+      "qed": 0.0631,
+      "mw": 138.64,
+      "logp": 1.0788
+    },
+    "wall_seconds": 64.74,
+    "molecules_per_second": 15.45,
+    "showcase_novel_molecules": [
+      {
+        "num_fragments": 4,
+        "safe_plusplus": "C1=C%(103)NN=C1%(102).CC(C)(CO)%(101).C1=CC=C%(103)C=C1.C%(101)%(102)",
+        "smiles": "CC(C)(CO)Cc1cc(-c2ccccc2)[nH]n1",
+        "qed": 0.848
+      },
+      {
+        "num_fragments": 5,
+        "safe_plusplus": "O=C(CCC%(102))%(104).N%(101)%(104).C1=CSC%(102)=C1.C%(103).N%(103)%(101)",
+        "smiles": "CNNC(=O)CCCc1cccs1",
+        "qed": 0.701
+      },
+      {
+        "num_fragments": 13,
+        "safe_plusplus": "N%(107)%(104)%(103).C%(113)%(105)=%(111).C%(103)%(101).CO%(106).C%(113)%(107)=%(112).C%(106)%(109)=%(114).C%(101)%(102).C%(110)%(108)=%(111).N%(102)%(105).C%(110)=%(114).F%(108).NC(=O)%(104).C%(109)=%(112)",
+        "smiles": "COc1cc(F)c2c(c1)N(C(N)=O)CCN2",
+        "qed": 0.753
+      },
+      {
+        "num_fragments": 12,
+        "safe_plusplus": "C%(104)%(103).C%(110)%(106)=%(108).C%(105)%(107)=%(113).C%(103)%(102).C%(111)%(109)=%(108).O%(107).C%(109)=%(112).N%(111)=%(112).N%(102)%(105).COC1=CC%(101)=CC=C1.C%(110)=%(113).N%(101)%(104)%(106)",
+        "smiles": "COc1cccc(N2CCNC(O)=CC2=C2C=N2)c1",
+        "qed": 0.848
+      },
+      {
+        "num_fragments": 15,
+        "safe_plusplus": "C%(103)%(106).O=%(114).C%(109)%(110)=%(117).C%(108)%(111)=%(115).C%(111)%(112)=%(116).C%(109)%(107)=%(116).C%(104)=%(118).C%(108)=%(118).C%(106)%(113)=%(117).C%(101).C%(105)%(110)=%(115).C%(113)%(112)=%(114).N%(104)%(105).[C@H]%(101)%(102)%(107).C%(102)%(103)",
+        "smiles": "C[C@H]1CCC2=C3C1=C(C2=O)c1cc[nH]c13",
+        "qed": 0.681
+      },
+      {
+        "num_fragments": 14,
+        "safe_plusplus": "C%(104)%(110)=%(115).C%(105)=%(102).C%(106)%(107)=%(115).N%(104)=%(114).N%(111)%(101)%(109).C%(108)%(103)=%(114).C%(106)=%(102).S%(110)%(105).C%(108)%(109)=%(112).O=%(112).Cl%(103).C%(107)%(111)=%(113).O=%(113).C1=CC=C%(101)C=C1",
+        "smiles": "O=c1c(Cl)nc2sccc2c(=O)n1-c1ccccc1",
+        "qed": 0.692
+      },
+      {
+        "num_fragments": 13,
+        "safe_plusplus": "C%(104)=%(113).C%(107)%(108)=%(113).C%(104)%(105)=%(112).O=%(112).N1=C%(103)NC%(102)=C1%(106).C%(109)%(111).N%(105)%(101)%(109).C%(106)%(107).C%(102).C%(111)%(110).CC(C)C%(101).C%(110)%(108).C%(103)",
+        "smiles": "Cc1nc(CC2=CC(=O)N(CC(C)C)CCC2)c(C)[nH]1",
+        "qed": 0.918
+      },
+      {
+        "num_fragments": 17,
+        "safe_plusplus": "C%(112)%(114)=%(120).C%(114)=%(117).C%(116)=%(118).C%(116)%(111)=%(120).C%(113)%(110)=%(119).C%(105)%(106).C%(115)%(109)=%(118).N%(108)%(113)%(109).C%(104)%(105).C%(103).C1=CC=C%(101)C=C1.C%(107)%(112).N%(106)%(107)%(111).N%(102)%(104).C%(103)%(101)%(102)%(110).C%(115)=%(119).N%(108)=%(117)",
+        "smiles": "CC1(c2ccccc2)NCCN2Cc3cnn4c1cc-4cc32",
+        "qed": 0.747
+      },
+      {
+        "num_fragments": 12,
+        "safe_plusplus": "C%(112)=%(110).C%(113)%(104)=%(106).O%(104)%(101).Cl%(105).C%(105)%(112)=%(108).C%(103)%(102)=%(111).C%(113)=%(111).C%(109)%(107)=%(106).C%(107)=%(108).C%(101)%(102).ClC1=CC=C%(103)S1.C%(109)=%(110)",
+        "smiles": "ClC1=CC(=C2C=C(c3ccc(Cl)s3)CO2)C=C1",
+        "qed": 0.722
+      },
+      {
+        "num_fragments": 4,
+        "safe_plusplus": "C(O%(103))%(102).C%(103)%(101).C%(102).OC1=CC%(101)=CC=C1",
+        "smiles": "CCOCc1cccc(O)c1",
+        "qed": 0.717
+      }
+    ]
+  },
+  "inpainting_unordered_scaffold_retention": {
+    "k=1": {
+      "attempted": 500,
+      "validity_rate": 0.874,
+      "connected_rate": 0.85,
+      "all_kept_retained_of_valid_rate": 0.8902,
+      "all_kept_retained_overall_rate": 0.778
+    },
+    "k=2": {
+      "attempted": 500,
+      "validity_rate": 0.862,
+      "connected_rate": 0.846,
+      "all_kept_retained_of_valid_rate": 0.8631,
+      "all_kept_retained_overall_rate": 0.744
+    },
+    "k=3": {
+      "attempted": 500,
+      "validity_rate": 0.898,
+      "connected_rate": 0.85,
+      "all_kept_retained_of_valid_rate": 0.7906,
+      "all_kept_retained_overall_rate": 0.71
+    }
+  }
+}

@@ -1,0 +1,8550 @@
+[
+  {
+    "id": 0,
+    "template_smiles": "C([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 1,
+    "template_smiles": "C([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 2,
+    "template_smiles": "C([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 3,
+    "template_smiles": "C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 4,
+    "template_smiles": "O=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 5,
+    "template_smiles": "N([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 6,
+    "template_smiles": "N([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 7,
+    "template_smiles": "O[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 8,
+    "template_smiles": "O([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 9,
+    "template_smiles": "N([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 10,
+    "template_smiles": "C([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 11,
+    "template_smiles": "[C@@H]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 12,
+    "template_smiles": "[C@H]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 13,
+    "template_smiles": "Cl[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 14,
+    "template_smiles": "F[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 15,
+    "template_smiles": "C([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 16,
+    "template_smiles": "N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 17,
+    "template_smiles": "S([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 18,
+    "template_smiles": "[C@]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 19,
+    "template_smiles": "[C@@]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 20,
+    "template_smiles": "Br[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 21,
+    "template_smiles": "Cl",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 22,
+    "template_smiles": "S([*:1])([*:2])(=[*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 23,
+    "template_smiles": "[N+]([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 24,
+    "template_smiles": "[O-][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 25,
+    "template_smiles": "C([*:1])#[*:2]",
+    "port_bond_orders": [
+      1,
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 26,
+    "template_smiles": "C=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 27,
+    "template_smiles": "I[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 28,
+    "template_smiles": "S=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 29,
+    "template_smiles": "N#[*:1]",
+    "port_bond_orders": [
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 30,
+    "template_smiles": "N=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 31,
+    "template_smiles": "[Na+]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 32,
+    "template_smiles": "S[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 33,
+    "template_smiles": "[Br-]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 34,
+    "template_smiles": "P([*:1])([*:2])([*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 35,
+    "template_smiles": "[N+]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 36,
+    "template_smiles": "C#[*:1]",
+    "port_bond_orders": [
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 37,
+    "template_smiles": "[I-]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 38,
+    "template_smiles": "[Cl-]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 39,
+    "template_smiles": "Br",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 40,
+    "template_smiles": "[S+]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 41,
+    "template_smiles": "B([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 42,
+    "template_smiles": "[Se]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 43,
+    "template_smiles": "[2H][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 44,
+    "template_smiles": "[K+]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 45,
+    "template_smiles": "O",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 46,
+    "template_smiles": "N",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 47,
+    "template_smiles": "[Si]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 48,
+    "template_smiles": "[N-]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 49,
+    "template_smiles": "[P+]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 50,
+    "template_smiles": "[Li+]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 51,
+    "template_smiles": "[18F][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 52,
+    "template_smiles": "[N-]=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 53,
+    "template_smiles": "C(=[*:1])=[*:2]",
+    "port_bond_orders": [
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 54,
+    "template_smiles": "[N+](=[*:1])=[*:2]",
+    "port_bond_orders": [
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 55,
+    "template_smiles": "[O][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 56,
+    "template_smiles": "P([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 57,
+    "template_smiles": "I",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 58,
+    "template_smiles": "[Cl+3]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 59,
+    "template_smiles": "[11CH3][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 60,
+    "template_smiles": "[3H][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 61,
+    "template_smiles": "S([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 62,
+    "template_smiles": "[125I][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 63,
+    "template_smiles": "[B-]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 64,
+    "template_smiles": "[N+]([*:1])#[*:2]",
+    "port_bond_orders": [
+      1,
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 65,
+    "template_smiles": "[O+]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 66,
+    "template_smiles": "[C+]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 67,
+    "template_smiles": "[S+]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 68,
+    "template_smiles": "[S-][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 69,
+    "template_smiles": "[Te]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 70,
+    "template_smiles": "[C-]#[*:1]",
+    "port_bond_orders": [
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 71,
+    "template_smiles": "B[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 72,
+    "template_smiles": "[I+]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 73,
+    "template_smiles": "[PH]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 74,
+    "template_smiles": "[Se]=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 75,
+    "template_smiles": "[PH]([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 76,
+    "template_smiles": "P([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 77,
+    "template_smiles": "[11C]([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 78,
+    "template_smiles": "S([*:1])([*:2])([*:3])([*:4])([*:5])[*:6]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 79,
+    "template_smiles": "[123I][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 80,
+    "template_smiles": "S(=[*:1])=[*:2]",
+    "port_bond_orders": [
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 81,
+    "template_smiles": "[BH2-]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 82,
+    "template_smiles": "[SeH][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 83,
+    "template_smiles": "[Ca+2]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 84,
+    "template_smiles": "[As]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 85,
+    "template_smiles": "[As]([*:1])([*:2])([*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 86,
+    "template_smiles": "[14C]([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 87,
+    "template_smiles": "[P-]([*:1])([*:2])([*:3])([*:4])([*:5])[*:6]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 88,
+    "template_smiles": "[OH-]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 89,
+    "template_smiles": "[Se+]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 90,
+    "template_smiles": "[Zn]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 91,
+    "template_smiles": "[SiH2]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 92,
+    "template_smiles": "[Ag+]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 93,
+    "template_smiles": "[Zn+2]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 94,
+    "template_smiles": "I([*:1])(=[*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 95,
+    "template_smiles": "[NH-][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 96,
+    "template_smiles": "[131I][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 97,
+    "template_smiles": "[Se+]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 98,
+    "template_smiles": "[Se]([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 99,
+    "template_smiles": "[Te+]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 100,
+    "template_smiles": "[Si](=[*:1])=[*:2]",
+    "port_bond_orders": [
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 101,
+    "template_smiles": "[Se]([*:1])([*:2])(=[*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 102,
+    "template_smiles": "[SiH4]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 103,
+    "template_smiles": "[Mg]=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 104,
+    "template_smiles": "[Zn]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 105,
+    "template_smiles": "[NH2+]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 106,
+    "template_smiles": "[Ag][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 107,
+    "template_smiles": "B([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 108,
+    "template_smiles": "[124I][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 109,
+    "template_smiles": "[127I][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 110,
+    "template_smiles": "[NH+]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 111,
+    "template_smiles": "[14C]([*:1])#[*:2]",
+    "port_bond_orders": [
+      1,
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 112,
+    "template_smiles": "F",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 113,
+    "template_smiles": "[13CH2]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 114,
+    "template_smiles": "I([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 115,
+    "template_smiles": "[14CH3][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 116,
+    "template_smiles": "[15NH]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 117,
+    "template_smiles": "C",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 118,
+    "template_smiles": "[125IH]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 119,
+    "template_smiles": "[MgH2]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 120,
+    "template_smiles": "I([*:1])([*:2])([*:3])([*:4])[*:5]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 121,
+    "template_smiles": "I([*:1])([*:2])([*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 122,
+    "template_smiles": "[Ra]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 123,
+    "template_smiles": "[Cs]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 124,
+    "template_smiles": "[11CH]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 125,
+    "template_smiles": "[14CH2]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 126,
+    "template_smiles": "[13CH3][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 127,
+    "template_smiles": "[13C]([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 128,
+    "template_smiles": "[211At][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 129,
+    "template_smiles": "P[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 130,
+    "template_smiles": "[Te]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 131,
+    "template_smiles": "[Al-3]([*:1])([*:2])([*:3])([*:4])([*:5])[*:6]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 132,
+    "template_smiles": "[14C@@]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 133,
+    "template_smiles": "[135I][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 134,
+    "template_smiles": "[As+]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 135,
+    "template_smiles": "[CaH2]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 136,
+    "template_smiles": "[Mg+2]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 137,
+    "template_smiles": "[35S]([*:1])([*:2])(=[*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 138,
+    "template_smiles": "[Al]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 139,
+    "template_smiles": "B",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 140,
+    "template_smiles": "P([*:1])([*:2])([*:3])([*:4])[*:5]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 141,
+    "template_smiles": "[11C]([*:1])#[*:2]",
+    "port_bond_orders": [
+      1,
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 142,
+    "template_smiles": "[BH3-][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 143,
+    "template_smiles": "[NaH]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 144,
+    "template_smiles": "[19F][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 145,
+    "template_smiles": "[Br+2]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 146,
+    "template_smiles": "[At][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 147,
+    "template_smiles": "[I-].[K+]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 148,
+    "template_smiles": "[As]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 149,
+    "template_smiles": "[PH](=[*:1])=[*:2]",
+    "port_bond_orders": [
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 150,
+    "template_smiles": "[76Br][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 151,
+    "template_smiles": "[32PH]([*:1])([*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 152,
+    "template_smiles": "[35S]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 153,
+    "template_smiles": "[73Se]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 154,
+    "template_smiles": "B([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 155,
+    "template_smiles": "[BH-]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 156,
+    "template_smiles": "S([*:1])#[*:2]",
+    "port_bond_orders": [
+      1,
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 157,
+    "template_smiles": "[Se-][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 158,
+    "template_smiles": "[18OH][*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 159,
+    "template_smiles": "[14C@@H]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 160,
+    "template_smiles": "[SH]([*:1])(=[*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 161,
+    "template_smiles": "[Cs+]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 162,
+    "template_smiles": "[Al]#[*:1]",
+    "port_bond_orders": [
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 163,
+    "template_smiles": "P#[*:1]",
+    "port_bond_orders": [
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 164,
+    "template_smiles": "[Te]([*:1])([*:2])(=[*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 165,
+    "template_smiles": "[32P]([*:1])([*:2])([*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 166,
+    "template_smiles": "[Zn+]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 167,
+    "template_smiles": "[C-]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 168,
+    "template_smiles": "[129Xe]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 169,
+    "template_smiles": "[TeH]([*:1])([*:2])([*:3])([*:4])[*:5]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 170,
+    "template_smiles": "[Se-2]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 171,
+    "template_smiles": "[F-]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 172,
+    "template_smiles": "[Si-]([*:1])([*:2])([*:3])([*:4])[*:5]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 173,
+    "template_smiles": "S([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 174,
+    "template_smiles": "[14C]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 175,
+    "template_smiles": "[18O]=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 176,
+    "template_smiles": "[SH+]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 177,
+    "template_smiles": "[I+2]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 178,
+    "template_smiles": "[I+3]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 179,
+    "template_smiles": "[Al]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 180,
+    "template_smiles": "[N]=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 181,
+    "template_smiles": "[75Se]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 182,
+    "template_smiles": "[Rb]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 183,
+    "template_smiles": "[S-]([*:1])(=[*:2])=[*:3]",
+    "port_bond_orders": [
+      1,
+      2,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 184,
+    "template_smiles": "S",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 185,
+    "template_smiles": "[81Kr]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 186,
+    "template_smiles": "[14CH]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 187,
+    "template_smiles": "[K]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 188,
+    "template_smiles": "[SH]([*:1])([*:2])([*:3])=[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 189,
+    "template_smiles": "[Cl+2]([*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 190,
+    "template_smiles": "[Zn-2]([*:1])([*:2])([*:3])[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 191,
+    "template_smiles": "[O+]#[*:1]",
+    "port_bond_orders": [
+      3
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 192,
+    "template_smiles": "[AsH3]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 193,
+    "template_smiles": "[Kr]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 194,
+    "template_smiles": "[Xe]",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 195,
+    "template_smiles": "[IH]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 196,
+    "template_smiles": "[NH+]([*:1])=[*:2]",
+    "port_bond_orders": [
+      1,
+      2
+    ],
+    "n_heavy_atoms": 1
+  },
+  {
+    "id": 197,
+    "template_smiles": "CO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 198,
+    "template_smiles": "C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 199,
+    "template_smiles": "O=C(N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 200,
+    "template_smiles": "O=C(O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 201,
+    "template_smiles": "CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 202,
+    "template_smiles": "C(C[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 203,
+    "template_smiles": "CC(C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 204,
+    "template_smiles": "C1=CC([*:2])=CC=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 205,
+    "template_smiles": "C(O[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 206,
+    "template_smiles": "C1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 207,
+    "template_smiles": "C(N[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 208,
+    "template_smiles": "O=[N+]([O-])[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 209,
+    "template_smiles": "C1=CC([*:2])=CC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 210,
+    "template_smiles": "OC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 211,
+    "template_smiles": "O=C(O)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 212,
+    "template_smiles": "C(CO[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 213,
+    "template_smiles": "O=C(C[*:1])N[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 214,
+    "template_smiles": "O=S(=O)([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 215,
+    "template_smiles": "O=C(C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 216,
+    "template_smiles": "CCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 217,
+    "template_smiles": "N#C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 218,
+    "template_smiles": "FC(F)(F)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 219,
+    "template_smiles": "C1CN([*:2])CCC1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 220,
+    "template_smiles": "COC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 221,
+    "template_smiles": "C1CN([*:2])CCN1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 222,
+    "template_smiles": "CC(C)(C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 223,
+    "template_smiles": "C(CN[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 224,
+    "template_smiles": "C1=CC(C[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 225,
+    "template_smiles": "C1CCC([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 226,
+    "template_smiles": "NC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 227,
+    "template_smiles": "FC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 228,
+    "template_smiles": "CCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 229,
+    "template_smiles": "CN(C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 230,
+    "template_smiles": "C(CCC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 231,
+    "template_smiles": "ClC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 232,
+    "template_smiles": "CC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 233,
+    "template_smiles": "O=C(O[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 234,
+    "template_smiles": "C1CN([*:1])CCO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 235,
+    "template_smiles": "C(CC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 236,
+    "template_smiles": "CCO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 237,
+    "template_smiles": "C1CC1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 238,
+    "template_smiles": "C1=CC=C([*:1])N=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 239,
+    "template_smiles": "O=C([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 240,
+    "template_smiles": "C(N([*:2])[*:3])[*:1]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 241,
+    "template_smiles": "COC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 242,
+    "template_smiles": "CN([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 243,
+    "template_smiles": "C1=CN=CC([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 244,
+    "template_smiles": "COC1=C([*:2])C=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 245,
+    "template_smiles": "CC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 246,
+    "template_smiles": "CS(=O)(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 247,
+    "template_smiles": "CC(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 248,
+    "template_smiles": "CCOC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 249,
+    "template_smiles": "C1=CC([*:1])=CC=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 250,
+    "template_smiles": "CC(=O)O[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 251,
+    "template_smiles": "CC(C)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 252,
+    "template_smiles": "C1=CC([*:2])=NC=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 253,
+    "template_smiles": "O=C(NCC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 254,
+    "template_smiles": "CN[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 255,
+    "template_smiles": "OC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 256,
+    "template_smiles": "O=C(NC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 257,
+    "template_smiles": "C1=CC=C(CO[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 258,
+    "template_smiles": "O=C([C@@H](N[*:1])[*:3])[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 259,
+    "template_smiles": "OCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 260,
+    "template_smiles": "C1=CC(N[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 261,
+    "template_smiles": "N=C(N)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 262,
+    "template_smiles": "C1CCN([*:1])C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 263,
+    "template_smiles": "C1CCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 264,
+    "template_smiles": "CS[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 265,
+    "template_smiles": "C1=CC(O[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 266,
+    "template_smiles": "O=S(=O)(N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 267,
+    "template_smiles": "O=C(N[*:1])C1=CC=C([*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 268,
+    "template_smiles": "CN1CCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 269,
+    "template_smiles": "C1=CC=C2C=C([*:1])C=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 270,
+    "template_smiles": "C(CCN[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 271,
+    "template_smiles": "NC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 272,
+    "template_smiles": "O=P(O)(O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 273,
+    "template_smiles": "C1=CC=C(CC[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 274,
+    "template_smiles": "C1=CC=C2C(=C1)NC=C2[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 275,
+    "template_smiles": "C1=CC(OC[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 276,
+    "template_smiles": "NCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 277,
+    "template_smiles": "OC(C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 278,
+    "template_smiles": "C1=CC=C2C(=C1)C=CC=C2[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 279,
+    "template_smiles": "FC(F)(F)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 280,
+    "template_smiles": "C1=CSC([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 281,
+    "template_smiles": "C1CCC([*:1])C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 282,
+    "template_smiles": "O=C(NO)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 283,
+    "template_smiles": "O=S(=O)(C1=CC=C([*:1])C=C1)[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 284,
+    "template_smiles": "CC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 285,
+    "template_smiles": "CCCCCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 286,
+    "template_smiles": "C1=C([*:1])N=C([*:2])S1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 287,
+    "template_smiles": "COC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 288,
+    "template_smiles": "N[C@H](C(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 289,
+    "template_smiles": "NS(=O)(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 290,
+    "template_smiles": "O=C(N[*:1])N[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 291,
+    "template_smiles": "O=C(C1=CC=C([*:2])C=C1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 292,
+    "template_smiles": "C1=COC([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 293,
+    "template_smiles": "CC(C)([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 294,
+    "template_smiles": "C1C[C@@H]([*:1])N([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 295,
+    "template_smiles": "C1=CC=C(O[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 296,
+    "template_smiles": "C1=CC(C[*:1])=CC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 297,
+    "template_smiles": "O[C@@H](C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 298,
+    "template_smiles": "CCCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 299,
+    "template_smiles": "COC1=C([*:2])C=CC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 300,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])OCO2",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 301,
+    "template_smiles": "C(S[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 302,
+    "template_smiles": "C1=CC(CC[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 303,
+    "template_smiles": "O=C(C1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 304,
+    "template_smiles": "C(CCO[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 305,
+    "template_smiles": "O=C(N[C@@H](C[*:1])[*:3])[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 306,
+    "template_smiles": "C1=CN([*:1])C=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 307,
+    "template_smiles": "CCN(CC)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 308,
+    "template_smiles": "COC1=CC([*:1])=CC(OC)=C1OC",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 309,
+    "template_smiles": "C1=CN=C([*:2])C([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 310,
+    "template_smiles": "CC1=C([*:2])C=CC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 311,
+    "template_smiles": "O=C(N[C@@H](CC1=CC=CC=C1)[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 312,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])C([*:2])=CN2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 313,
+    "template_smiles": "O=C(NC1=CC=C([*:2])C=C1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 314,
+    "template_smiles": "CN(C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 315,
+    "template_smiles": "O=C(C[*:1])O[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 316,
+    "template_smiles": "O=C(CCC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 317,
+    "template_smiles": "O[C@H](C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 318,
+    "template_smiles": "N#CC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 319,
+    "template_smiles": "ClC1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 320,
+    "template_smiles": "C1=CC([*:1])=NC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 321,
+    "template_smiles": "O=S(=O)(C1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 322,
+    "template_smiles": "C1=CC=C(CN[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 323,
+    "template_smiles": "C1=C([*:1])N=NN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 324,
+    "template_smiles": "CC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 325,
+    "template_smiles": "O=C(CN[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 326,
+    "template_smiles": "OC1=C([*:2])C=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 327,
+    "template_smiles": "C1=CC([*:1])=CC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 328,
+    "template_smiles": "FC(F)(F)C1=CC=CC([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 329,
+    "template_smiles": "C1CN(C[*:1])CCN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 330,
+    "template_smiles": "C1=NC2=C([*:2])N=C([*:1])N=C2N1[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 331,
+    "template_smiles": "C1=CC(OCC[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 332,
+    "template_smiles": "COC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 333,
+    "template_smiles": "C(CCCCCCC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 334,
+    "template_smiles": "O=C(CC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 335,
+    "template_smiles": "NC(=O)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 336,
+    "template_smiles": "N1=C([*:1])N=C([*:2])O1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 337,
+    "template_smiles": "O=C(N[*:1])C1=CC=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 338,
+    "template_smiles": "CC1=C([*:2])C=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 339,
+    "template_smiles": "C1=NC([*:1])=CN1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 340,
+    "template_smiles": "C1=C([*:1])SC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 341,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])N=C([*:2])N2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 342,
+    "template_smiles": "ClC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 343,
+    "template_smiles": "C1=CC=C(C[*:1])C([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 344,
+    "template_smiles": "O=C(N1CCN([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 345,
+    "template_smiles": "O=C(N[*:1])OCC1=CC=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 346,
+    "template_smiles": "C1=CC(CN[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 347,
+    "template_smiles": "S=C(N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 348,
+    "template_smiles": "C1CN([*:1])CCN1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 349,
+    "template_smiles": "N[C@@H](C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 350,
+    "template_smiles": "CN(C)CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 351,
+    "template_smiles": "CN(C(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 352,
+    "template_smiles": "O=S(=O)(C1=CC=CC=C1[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 353,
+    "template_smiles": "O=C(O)C(F)(F)F",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 354,
+    "template_smiles": "FC1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 355,
+    "template_smiles": "C1=NC([*:1])=NC([*:3])=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 356,
+    "template_smiles": "C1=C([*:1])OC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 357,
+    "template_smiles": "CN(C)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 358,
+    "template_smiles": "C(CCCCC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 359,
+    "template_smiles": "ClC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 360,
+    "template_smiles": "C=CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 361,
+    "template_smiles": "OC1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 362,
+    "template_smiles": "C1CN(C[*:1])CCC1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 363,
+    "template_smiles": "C(CN1CCN([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 364,
+    "template_smiles": "O=C(N[*:1])C1=CC=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 365,
+    "template_smiles": "O=C([C@H](C[*:1])[*:3])[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 366,
+    "template_smiles": "O=C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 367,
+    "template_smiles": "CS(=O)(=O)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 368,
+    "template_smiles": "C1=C([*:1])SC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 369,
+    "template_smiles": "C1=C([*:1])N=C([*:3])N=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 370,
+    "template_smiles": "O=C(CC[*:1])N[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 371,
+    "template_smiles": "CC(C)(C)OC(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 372,
+    "template_smiles": "C1=C([*:1])N([*:3])N=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 373,
+    "template_smiles": "CC1=CC=C(S(=O)(=O)[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 374,
+    "template_smiles": "OC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 375,
+    "template_smiles": "C1=CC([*:2])=NC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 376,
+    "template_smiles": "C1CC([*:1])CCN1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 377,
+    "template_smiles": "O=C(O)CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 378,
+    "template_smiles": "N1=C([*:1])N=C([*:3])N=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 379,
+    "template_smiles": "NC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 380,
+    "template_smiles": "C1=CC=C(N[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 381,
+    "template_smiles": "O=C(C[*:1])NO",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 382,
+    "template_smiles": "O=P(O)([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 383,
+    "template_smiles": "O=C(OC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 384,
+    "template_smiles": "ClC1=C([*:2])C=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 385,
+    "template_smiles": "CS(=O)(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 386,
+    "template_smiles": "CN(CC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 387,
+    "template_smiles": "C1=NC([*:1])=C2N=CN([*:2])C2=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 388,
+    "template_smiles": "FC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 389,
+    "template_smiles": "C1C2CC3CC1CC([*:1])(C2)C3",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 390,
+    "template_smiles": "C[C@H](N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 391,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])SC([*:2])=N2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 392,
+    "template_smiles": "CC(C)(C)OC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 393,
+    "template_smiles": "ClC1=CC(Cl)=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 394,
+    "template_smiles": "[O-][S+]([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 395,
+    "template_smiles": "N1=C([*:1])SC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 396,
+    "template_smiles": "O=C(CO[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 397,
+    "template_smiles": "C1=NC=C([*:1])C=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 398,
+    "template_smiles": "C1=CSC([*:1])=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 399,
+    "template_smiles": "O=C([C@@H](NC(=O)[C@@H](N[*:1])[*:4])[*:3])[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 400,
+    "template_smiles": "C1=CC(N[*:1])=CC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 401,
+    "template_smiles": "N1=NC([*:1])=NN1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 402,
+    "template_smiles": "CN(C)C(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 403,
+    "template_smiles": "CCCCCCCCCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 404,
+    "template_smiles": "N#CC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 405,
+    "template_smiles": "C1CC([*:1])CN([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 406,
+    "template_smiles": "C1=CC=C2C(=C1)N=C([*:1])N2[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 407,
+    "template_smiles": "N=C(N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 408,
+    "template_smiles": "C1=CC=C(N[*:1])C([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 409,
+    "template_smiles": "C1=CC=C2NC([*:1])=NC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 410,
+    "template_smiles": "C1=CC([*:2])=C2C=CC([*:1])=CC2=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 411,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])C=C([*:2])N2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 412,
+    "template_smiles": "CCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 413,
+    "template_smiles": "O=C(C1=CC=CC=C1[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 414,
+    "template_smiles": "CC(N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 415,
+    "template_smiles": "C1=CC=C(C(C2=CC=CC=C2)[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 13
+  },
+  {
+    "id": 416,
+    "template_smiles": "N=C(N)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 417,
+    "template_smiles": "O=C(NC1=CC=C([*:2])C=C1)N[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 418,
+    "template_smiles": "O=P(O[*:1])([*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 419,
+    "template_smiles": "CC(C)O[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 420,
+    "template_smiles": "O=C(NCCCC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 421,
+    "template_smiles": "CCNC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 422,
+    "template_smiles": "O=S(=O)(C1=CC=C(Cl)C=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 423,
+    "template_smiles": "C1=CC([*:1])=CS1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 424,
+    "template_smiles": "C[N+](C)(C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 425,
+    "template_smiles": "O=C(O)CO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 426,
+    "template_smiles": "O=C1O[C@@H]([*:1])CN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 427,
+    "template_smiles": "C1CC([*:1])C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 428,
+    "template_smiles": "N1=C([*:1])OC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 429,
+    "template_smiles": "C1CN([*:2])C[C@H]1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 430,
+    "template_smiles": "CC(C)(C)O[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 431,
+    "template_smiles": "O=C(NC1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 432,
+    "template_smiles": "C1=CC(CO[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 433,
+    "template_smiles": "CCN[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 434,
+    "template_smiles": "C1=CC2=CC([*:1])=CC=C2C=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 435,
+    "template_smiles": "C1=C([*:1])ON=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 436,
+    "template_smiles": "O=C(NCCC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 437,
+    "template_smiles": "O=C(C[*:2])NC[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 438,
+    "template_smiles": "O=C(O)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 439,
+    "template_smiles": "O=C(NCC1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 440,
+    "template_smiles": "C(C1CC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 441,
+    "template_smiles": "N1=C([*:1])SC([*:3])=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 442,
+    "template_smiles": "O=C(C[*:1])N[C@@H](C[*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 443,
+    "template_smiles": "N1=C([*:1])N([*:3])C([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 444,
+    "template_smiles": "O=C(C1=CC=CC([*:2])=C1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 445,
+    "template_smiles": "FC(F)(F)C1=C([*:2])C=CC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 446,
+    "template_smiles": "FC(F)(F)OC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 447,
+    "template_smiles": "CC(C)C[C@H](N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 448,
+    "template_smiles": "O=C(C[*:2])NCC[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 449,
+    "template_smiles": "NCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 450,
+    "template_smiles": "C1=CC=C(O[*:1])C([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 451,
+    "template_smiles": "CC(=O)NC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 452,
+    "template_smiles": "CCCCO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 453,
+    "template_smiles": "COC1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 454,
+    "template_smiles": "CNC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 455,
+    "template_smiles": "O=S(=O)(N[*:1])C1=CC=C([*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 456,
+    "template_smiles": "CCCCCCCCCCCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 14
+  },
+  {
+    "id": 457,
+    "template_smiles": "FC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 458,
+    "template_smiles": "CC1=CC([*:1])=CC(C)=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 459,
+    "template_smiles": "C1CN([*:2])CC1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 460,
+    "template_smiles": "C1=CC=C(CCC[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 461,
+    "template_smiles": "O=C(N1CCC([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 462,
+    "template_smiles": "C[C@@H](O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 463,
+    "template_smiles": "C1=NN([*:2])C=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 464,
+    "template_smiles": "COC(=O)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 465,
+    "template_smiles": "CC(C)C[C@H](NC(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 466,
+    "template_smiles": "NC1=C2N=CN([*:1])C2=NC=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 467,
+    "template_smiles": "NS(=O)(=O)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 468,
+    "template_smiles": "FC(F)(F)C1=CC([*:1])=CC(C(F)(F)F)=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 14
+  },
+  {
+    "id": 469,
+    "template_smiles": "CCCCCCCCCCCCCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 16
+  },
+  {
+    "id": 470,
+    "template_smiles": "FC1=C([*:2])C=CC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 471,
+    "template_smiles": "CC1=CC([*:1])=CC(C)=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 472,
+    "template_smiles": "C1=CC([*:1])=CO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 473,
+    "template_smiles": "C1=NC([*:2])=NC=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 474,
+    "template_smiles": "FC1=C([*:2])C=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 475,
+    "template_smiles": "O=C(OCC1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 476,
+    "template_smiles": "C(CCCO[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 477,
+    "template_smiles": "CCC(C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 478,
+    "template_smiles": "C1CNC([*:1])=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 479,
+    "template_smiles": "CC1=CC([*:2])=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 480,
+    "template_smiles": "C(CCCN[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 481,
+    "template_smiles": "C1=CC=C2C(=C1)C([*:1])=CN2[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 482,
+    "template_smiles": "C(CNC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 483,
+    "template_smiles": "CCCN(CCC)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 484,
+    "template_smiles": "N1=C([*:1])NC([*:3])=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 485,
+    "template_smiles": "CCOC(=O)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 486,
+    "template_smiles": "C1CN([*:2])C[C@@H]1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 487,
+    "template_smiles": "CN(C(=O)C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 488,
+    "template_smiles": "COC1=CC=CC([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 489,
+    "template_smiles": "O=S(=O)(O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 490,
+    "template_smiles": "C1=CC=C(C2=NNN=N2)C(C2=CC=C(C[*:1])C=C2)=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 18
+  },
+  {
+    "id": 491,
+    "template_smiles": "CC(=O)OC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 492,
+    "template_smiles": "COC1=CC=CC=C1N1CCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 14
+  },
+  {
+    "id": 493,
+    "template_smiles": "C=C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 494,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])C([*:2])=C([*:3])N2[*:4]",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 495,
+    "template_smiles": "C1CCC(C[*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 496,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])N=C([*:2])N2[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 497,
+    "template_smiles": "COC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 498,
+    "template_smiles": "C[C@@H](N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 499,
+    "template_smiles": "O=C1C2=CC=CC=C2C(=O)N1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 500,
+    "template_smiles": "OC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 501,
+    "template_smiles": "CC(C)CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 502,
+    "template_smiles": "O=S(=O)(C1=CC=CC([*:1])=C1)[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 503,
+    "template_smiles": "O=C(C[*:1])NC1=CC=C([*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 504,
+    "template_smiles": "ClC1=CC=CC(Cl)=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 505,
+    "template_smiles": "C1=CN=C([*:1])N=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 506,
+    "template_smiles": "C(CO[*:2])#[*:1]",
+    "port_bond_orders": [
+      3,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 507,
+    "template_smiles": "C1=CC=C(CN([*:1])[*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 508,
+    "template_smiles": "CC1=CC=CC(C)=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 509,
+    "template_smiles": "N=C(N)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 510,
+    "template_smiles": "N1=NN([*:2])N=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 511,
+    "template_smiles": "C1=CC(O[*:1])=C([*:3])C=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 512,
+    "template_smiles": "O=C(OCC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 513,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])C([*:2])=CN2[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 514,
+    "template_smiles": "C1=CC=C2N=C([*:1])C=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 515,
+    "template_smiles": "C(=N\\[*:2])/[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 516,
+    "template_smiles": "C1=CN([*:2])C([*:1])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 517,
+    "template_smiles": "C1CC1([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 518,
+    "template_smiles": "N=C(N)NCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 519,
+    "template_smiles": "CC(C)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 520,
+    "template_smiles": "FC(F)(F)C1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 521,
+    "template_smiles": "CC[C@H](C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 522,
+    "template_smiles": "O=[N+]([O-])C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 523,
+    "template_smiles": "FC1=CC(F)=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 524,
+    "template_smiles": "CN(C)CCNC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 525,
+    "template_smiles": "FC(F)(F)C1=CC([*:2])=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 526,
+    "template_smiles": "NC(N)=NCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 527,
+    "template_smiles": "CC1=CC(C)=C([*:1])C(C)=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 528,
+    "template_smiles": "OC[C@H]1O[C@@H]([*:1])[C@H](O)[C@@H]1O",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 529,
+    "template_smiles": "C1=CC([*:2])=NC(N[*:1])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 530,
+    "template_smiles": "BrC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 531,
+    "template_smiles": "O=C(O)C1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 532,
+    "template_smiles": "C1=CC=C2SC([*:1])=NC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 533,
+    "template_smiles": "N1=C([*:1])C([*:3])=C([*:2])O1",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 534,
+    "template_smiles": "C1=C([*:1])OC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 535,
+    "template_smiles": "C1=CC=C2C(C[*:1])=CNC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 536,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])C([*:3])=C([*:2])N2",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 537,
+    "template_smiles": "C1=C([*:1])CCN([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 538,
+    "template_smiles": "NCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 539,
+    "template_smiles": "O=P(O)(O)O[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 540,
+    "template_smiles": "CCCC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 541,
+    "template_smiles": "C1=CC=C2C(=C1)C([*:1])=CC=C2[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 542,
+    "template_smiles": "C1=CC=C(CN2CCC([*:1])CC2)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 13
+  },
+  {
+    "id": 543,
+    "template_smiles": "CC(C)(C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 544,
+    "template_smiles": "O=C(N(C[*:1])[*:3])[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 545,
+    "template_smiles": "CCCO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 546,
+    "template_smiles": "C1=NC([*:1])=CN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 547,
+    "template_smiles": "COC1=CC=C(S(=O)(=O)[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 548,
+    "template_smiles": "O=C(N[*:1])C1=C([*:3])C=CC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 549,
+    "template_smiles": "CC(C)=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 550,
+    "template_smiles": "O=C(C(=O)N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 551,
+    "template_smiles": "NC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 552,
+    "template_smiles": "O=C(N[*:1])C1=CC=CC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 553,
+    "template_smiles": "C(CCCC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 554,
+    "template_smiles": "O=C([O-])[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 555,
+    "template_smiles": "O=C(N1CCC[C@H]1[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 556,
+    "template_smiles": "COCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 557,
+    "template_smiles": "C1=C[N+]([*:2])=CC=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 558,
+    "template_smiles": "CC(C)=CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 559,
+    "template_smiles": "C1CC([*:1])N([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 560,
+    "template_smiles": "COC1=CC([*:2])=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 561,
+    "template_smiles": "C1=CC=C(S[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 562,
+    "template_smiles": "CC1=CN([*:1])C(=O)NC1=O",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 563,
+    "template_smiles": "C(CN1CCC([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 564,
+    "template_smiles": "C1CCC([*:1])([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 565,
+    "template_smiles": "C1=CC(O[*:1])=CC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 566,
+    "template_smiles": "C1=CC=C(N2CCN([*:1])CC2)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 567,
+    "template_smiles": "C=C(C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 568,
+    "template_smiles": "C1=CC=C(OC[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 569,
+    "template_smiles": "OC(C[*:1])C[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 570,
+    "template_smiles": "CN1C=NC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 571,
+    "template_smiles": "CN1CCC([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 572,
+    "template_smiles": "O=C(NCC1=CC=C([*:2])C=C1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 573,
+    "template_smiles": "CCCN[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 574,
+    "template_smiles": "CC(C)(C)NC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 575,
+    "template_smiles": "CCCN([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 576,
+    "template_smiles": "O=C(NC1=CC=CC=C1[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 577,
+    "template_smiles": "C[C@H](NC(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 578,
+    "template_smiles": "N1=NN([*:2])C([*:1])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 579,
+    "template_smiles": "O=C1NC(=O)N([*:2])C=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 580,
+    "template_smiles": "C1=CC([*:1])=C([*:2])S1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 581,
+    "template_smiles": "N1=NNC([*:1])=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 582,
+    "template_smiles": "O=C(O[*:1])C1=CC=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 583,
+    "template_smiles": "O=C(CS[*:2])N[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 584,
+    "template_smiles": "C1=NC=NN1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 585,
+    "template_smiles": "O=C(C[*:1])N[C@H](C(=O)[*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 586,
+    "template_smiles": "C1=C([*:1])N=C([*:2])N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 587,
+    "template_smiles": "OC1=C([*:3])C=C([*:1])C=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 588,
+    "template_smiles": "C(NC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 589,
+    "template_smiles": "O=C(N[C@@H](C[*:1])C(=O)O)[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 590,
+    "template_smiles": "CN(C)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 591,
+    "template_smiles": "FC1=CC=CC=C1C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 592,
+    "template_smiles": "COC1=CC([*:1])=CC(OC)=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 593,
+    "template_smiles": "O=C1C=CN([*:1])C(=O)N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 594,
+    "template_smiles": "O=S(=O)(C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 595,
+    "template_smiles": "NC(N)=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 596,
+    "template_smiles": "O[C@@H]1[C@H](O)[C@@H]([*:2])O[C@H]1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 597,
+    "template_smiles": "C1=NC([*:1])=CC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 598,
+    "template_smiles": "N#CC1=C([*:2])C=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 599,
+    "template_smiles": "C(CS[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 600,
+    "template_smiles": "CC(O[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 601,
+    "template_smiles": "O=C(N[*:2])OC[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 602,
+    "template_smiles": "C1=CC=C(CS[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 603,
+    "template_smiles": "O=S(=O)(NCC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 604,
+    "template_smiles": "C1=CC([*:2])=NN=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 605,
+    "template_smiles": "ClC1=CC=CC=C1C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 606,
+    "template_smiles": "C1=CC=C2C(=C1)N=C([*:1])N=C2[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 607,
+    "template_smiles": "C[N+](C)([*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 608,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])C=C([*:2])O2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 609,
+    "template_smiles": "O=N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 610,
+    "template_smiles": "C1=CC=C2C(=C1)N=C([*:2])C=C2[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 611,
+    "template_smiles": "CC(C)(O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 612,
+    "template_smiles": "CC1=C([*:2])SC([*:1])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 613,
+    "template_smiles": "COC(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 614,
+    "template_smiles": "FC(F)(F)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 615,
+    "template_smiles": "C1=CC=C2OC([*:1])=NC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 616,
+    "template_smiles": "COC1=C([*:2])C=C(Cl)C([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 617,
+    "template_smiles": "CC#[*:1]",
+    "port_bond_orders": [
+      3
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 618,
+    "template_smiles": "CCN(CC)CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 619,
+    "template_smiles": "FC1=CC=CC(F)=C1C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 620,
+    "template_smiles": "C1C([*:1])CN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 621,
+    "template_smiles": "[N-]=[N+]=[*:1]",
+    "port_bond_orders": [
+      2
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 622,
+    "template_smiles": "C1C([*:1])=NN([*:3])C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 623,
+    "template_smiles": "[N-]=[N+]=N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 624,
+    "template_smiles": "O=C([C@H](CC[*:1])[*:3])[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 625,
+    "template_smiles": "C1=C([*:1])NN=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 626,
+    "template_smiles": "CCC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 627,
+    "template_smiles": "O=C(CCCCC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 628,
+    "template_smiles": "OCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 629,
+    "template_smiles": "OC(C(F)(F)F)(C(F)(F)F)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 630,
+    "template_smiles": "ClC1=C([*:2])C=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 631,
+    "template_smiles": "O=C(C1=CC=C(Cl)C=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 632,
+    "template_smiles": "C(CCCN1CCN([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 633,
+    "template_smiles": "O=C(CC1=CC=CC=C1)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 634,
+    "template_smiles": "C1CC([*:1])CCO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 635,
+    "template_smiles": "O=C(N[*:1])C1=C([*:3])C=C([*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 636,
+    "template_smiles": "C1=CC2=NC([*:2])=NC([*:3])=C2C=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 637,
+    "template_smiles": "O=C(N[*:1])C1=CC([*:2])=CC=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 638,
+    "template_smiles": "C1=CC=C(C2=CC=C([*:1])C=C2)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 639,
+    "template_smiles": "O=S(=O)(N(C[*:1])[*:2])[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 640,
+    "template_smiles": "C1=CC2=C(C=CN2[*:2])C=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 641,
+    "template_smiles": "C1CCCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 642,
+    "template_smiles": "CCCCCCCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 643,
+    "template_smiles": "C1=CN=C([*:1])C=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 644,
+    "template_smiles": "C1=CC=C2NC([*:1])=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 645,
+    "template_smiles": "NC(N)=NCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 646,
+    "template_smiles": "C(CNCC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 647,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])N([*:3])C([*:2])=N2",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 648,
+    "template_smiles": "OC1=C([*:3])C([*:2])=NC([*:1])=N1",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 649,
+    "template_smiles": "NC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 650,
+    "template_smiles": "CC(C)(C)C(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 651,
+    "template_smiles": "CCS[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 652,
+    "template_smiles": "ClC1=CC=C(N[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 653,
+    "template_smiles": "CC(C)(C(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 654,
+    "template_smiles": "C1=CC([*:1])=C[N+]([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 655,
+    "template_smiles": "ClCCN(CCCl)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 656,
+    "template_smiles": "CCC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 657,
+    "template_smiles": "COC1=CC(C(=O)[*:1])=CC(OC)=C1OC",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 14
+  },
+  {
+    "id": 658,
+    "template_smiles": "ClC1=CC=C(O[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 659,
+    "template_smiles": "FC1=C([*:2])C=C(N[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 660,
+    "template_smiles": "O=C(O)C(=O)O",
+    "port_bond_orders": [],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 661,
+    "template_smiles": "FC(F)(F)O[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 662,
+    "template_smiles": "O=[N+]([O-])C1=CC=CC([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 663,
+    "template_smiles": "O=S(=O)(N1CCC([*:1])CC1)[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 664,
+    "template_smiles": "CC1=C([*:2])C=CC=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 665,
+    "template_smiles": "CC(C)(C)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 666,
+    "template_smiles": "O=C(C[*:1])N1CCN([*:2])CC1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 667,
+    "template_smiles": "COC(=O)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 668,
+    "template_smiles": "CC1=NC2=CC=CC=C2C([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 669,
+    "template_smiles": "C1=CC(O[*:2])=CC=C1C[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 670,
+    "template_smiles": "C1=CC2=NC([*:2])=CC([*:3])=C2C=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 671,
+    "template_smiles": "C1=CC=C(COC[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 672,
+    "template_smiles": "C(CCN1CCN([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 673,
+    "template_smiles": "COC1=CC([*:1])=C(OC)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 674,
+    "template_smiles": "C1=CC=C(COC2=CC=C([*:1])C=C2)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 14
+  },
+  {
+    "id": 675,
+    "template_smiles": "CC1=C([*:2])C([*:1])=CC=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 676,
+    "template_smiles": "CCCCN[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 677,
+    "template_smiles": "N[C@@H](C[*:1])C(=O)O",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 678,
+    "template_smiles": "COC1=C([*:2])C=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 679,
+    "template_smiles": "O=C(N[C@@H](CC1=CC=C([*:2])C=C1)C(=O)O)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 14
+  },
+  {
+    "id": 680,
+    "template_smiles": "O=C(CO[*:2])N[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 681,
+    "template_smiles": "C1C([*:1])=NOC1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 682,
+    "template_smiles": "ClC1=CC(C[*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 683,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])N([*:3])C=C2[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 684,
+    "template_smiles": "C(COC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 685,
+    "template_smiles": "C1=CC=C(CCN[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 686,
+    "template_smiles": "C1=CC([*:2])=CC(O[*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 687,
+    "template_smiles": "CN1C=C([*:1])C=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 688,
+    "template_smiles": "C1=CC=C2SC([*:1])=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 689,
+    "template_smiles": "SC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 690,
+    "template_smiles": "CN(C)CCN[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 691,
+    "template_smiles": "CSCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 692,
+    "template_smiles": "CCN(CC)C(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 693,
+    "template_smiles": "COCCO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 694,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])OCCO2",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 695,
+    "template_smiles": "C1=CC=C2N=CC([*:1])=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 696,
+    "template_smiles": "C1=CC(CS[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 697,
+    "template_smiles": "C1=CC=C(CCCC[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 698,
+    "template_smiles": "C1=NC(C[*:1])=CN1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 699,
+    "template_smiles": "C1=CC(OCC[*:1])=CC=C1C[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 700,
+    "template_smiles": "CC(C(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 701,
+    "template_smiles": "C[C@@H](C(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 702,
+    "template_smiles": "C1CCCC([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 703,
+    "template_smiles": "CC(C)C(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 704,
+    "template_smiles": "O=C(N1CCOCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 705,
+    "template_smiles": "O=C(N[*:1])[C@@H]1CCCN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 706,
+    "template_smiles": "CCN(C(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 707,
+    "template_smiles": "CC(O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 708,
+    "template_smiles": "O=C(NCCC1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 709,
+    "template_smiles": "C1=NC=C([*:1])C=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 710,
+    "template_smiles": "O[C@@H]1[C@H](O)[C@@H](CO[*:1])O[C@H]1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 711,
+    "template_smiles": "O=C(NC[*:1])N[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 712,
+    "template_smiles": "C1=C([*:1])C([*:2])=CC2=C1N=C([*:3])N2",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 713,
+    "template_smiles": "C1=CC([*:1])=C2C=CN=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 714,
+    "template_smiles": "O=C1C2=CC=CC=C2C([*:1])=NN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 715,
+    "template_smiles": "O=C(O[*:1])C1=CC=C([*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 716,
+    "template_smiles": "OC1=C([*:2])C=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 717,
+    "template_smiles": "C(CCN1CCC([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 718,
+    "template_smiles": "CC(C(=O)N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 719,
+    "template_smiles": "OCCN[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 720,
+    "template_smiles": "CC(C)(C)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 721,
+    "template_smiles": "OC1=C([*:2])C=CC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 722,
+    "template_smiles": "O=C(NC1=CC([*:2])=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 723,
+    "template_smiles": "C1=CC(N2CCN([*:2])CC2)=CC=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 724,
+    "template_smiles": "ClC1=CC=C([*:1])S1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 725,
+    "template_smiles": "O=C1C2=CC=CC=C2N=C([*:1])N1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 726,
+    "template_smiles": "N=C(N)NCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 727,
+    "template_smiles": "N1=C([*:2])N([*:3])C(S[*:1])=N1",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 728,
+    "template_smiles": "S(S[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 729,
+    "template_smiles": "CC1=C([*:1])C(Cl)=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 730,
+    "template_smiles": "COC1=CC(OC)=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 731,
+    "template_smiles": "FC(F)(F)C1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 732,
+    "template_smiles": "CN(C)CCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 733,
+    "template_smiles": "CC1=CC(C)=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 734,
+    "template_smiles": "N1=C([*:1])N=C([*:2])N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 735,
+    "template_smiles": "ClC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 736,
+    "template_smiles": "O=S(=O)(NC[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 737,
+    "template_smiles": "C1CCC(O[*:1])C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 738,
+    "template_smiles": "OB(O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 739,
+    "template_smiles": "CC(C)(N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 740,
+    "template_smiles": "FC1=CC=C(N[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 741,
+    "template_smiles": "C1=CNC([*:1])=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 742,
+    "template_smiles": "O=C1N([*:2])N=C([*:1])N1[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 743,
+    "template_smiles": "O=C(O)CNC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 744,
+    "template_smiles": "COC1=CC=CC(OC)=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 745,
+    "template_smiles": "FC1=CC([*:1])=CC(F)=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 746,
+    "template_smiles": "O=C(C[*:1])N1CCC([*:2])CC1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 747,
+    "template_smiles": "O=S(=O)(NC1=CC=C([*:1])C=C1)[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 748,
+    "template_smiles": "N#CC1=C([*:2])C=CC([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 749,
+    "template_smiles": "O=C(C[*:2])OC[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 750,
+    "template_smiles": "C1=CN=CC(C[*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 751,
+    "template_smiles": "OC(CO[*:2])C[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 752,
+    "template_smiles": "ClC1=CC([*:2])=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 753,
+    "template_smiles": "O=C(NC1CCCCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 754,
+    "template_smiles": "COC1=CC=C(CN[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 755,
+    "template_smiles": "C1CN([*:1])CCN([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 756,
+    "template_smiles": "ClC1=CC(N[*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 757,
+    "template_smiles": "FC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 758,
+    "template_smiles": "FC1=CC(C[*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 759,
+    "template_smiles": "O=C(NC1=CC=CC=C1)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 760,
+    "template_smiles": "NC1=C2C([*:1])=CN([*:2])C2=NC=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 761,
+    "template_smiles": "O=C1C2=CC=CC=C2C(=O)C([*:2])=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 762,
+    "template_smiles": "C1=CC=C2OC([*:1])=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 763,
+    "template_smiles": "O=S(=O)(N[*:1])C1=CC=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 764,
+    "template_smiles": "O=S(=O)([O-])[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 765,
+    "template_smiles": "BrC1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 766,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])NC=C2[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 767,
+    "template_smiles": "O=C(O)[C@H](C[*:1])N[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 768,
+    "template_smiles": "C1=CC=C(C2=CC=C(C[*:1])C=C2)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 13
+  },
+  {
+    "id": 769,
+    "template_smiles": "C1=CN([*:2])N=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 770,
+    "template_smiles": "CC1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 771,
+    "template_smiles": "C1=CC(OCCC[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 772,
+    "template_smiles": "CC(=O)NCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 773,
+    "template_smiles": "N1=C([*:1])N=C([*:2])N1[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 774,
+    "template_smiles": "C1=NN=CN1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 775,
+    "template_smiles": "C1=CN([*:1])N=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 776,
+    "template_smiles": "CC1(C)N=C(N)N=C(N)N1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 777,
+    "template_smiles": "C(CO[*:2])O[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 778,
+    "template_smiles": "NC(N)=N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 779,
+    "template_smiles": "COC1=CC=C(N[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 780,
+    "template_smiles": "C1=CC2=NC=NC([*:2])=C2C=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 781,
+    "template_smiles": "O=C1CCCN1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 782,
+    "template_smiles": "COC1=CC=CC(C[*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 783,
+    "template_smiles": "C1=C([*:1])N=C([*:2])O1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 784,
+    "template_smiles": "C(COCCO[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 785,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])NC([*:2])=N2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 786,
+    "template_smiles": "CC(=O)N1CCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 787,
+    "template_smiles": "O=C(N1CCCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 788,
+    "template_smiles": "C(CN1CCOCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 789,
+    "template_smiles": "OC(CN1C=NC=N1)(C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 790,
+    "template_smiles": "O=C(O)CCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 791,
+    "template_smiles": "O=S(=O)(C1=CC=C(F)C=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 792,
+    "template_smiles": "C1=CC=C2CN([*:1])CCC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 793,
+    "template_smiles": "COC1=C([*:1])C=C2CN([*:2])CCC2=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 794,
+    "template_smiles": "CCOC(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 795,
+    "template_smiles": "CC1CCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 796,
+    "template_smiles": "CC(C)OC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 797,
+    "template_smiles": "CS(=O)(=O)NC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 798,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])C([*:2])=NN2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 799,
+    "template_smiles": "N#CC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 800,
+    "template_smiles": "C1CCC(N[*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 801,
+    "template_smiles": "C1=NC=C([*:1])N=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 802,
+    "template_smiles": "CCC(CC)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 803,
+    "template_smiles": "C(CN(C[*:2])[*:3])[*:1]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 804,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])N([*:2])C=C2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 805,
+    "template_smiles": "C1=CC=C2CC([*:1])CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 806,
+    "template_smiles": "OCCO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 807,
+    "template_smiles": "C1=CC=C(OCC[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 808,
+    "template_smiles": "O=S(=O)(O[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 809,
+    "template_smiles": "C1=CC=C2C(=C1)N=CC=C2[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 810,
+    "template_smiles": "C1CCN(C[*:1])C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 811,
+    "template_smiles": "O=C(N[*:1])O[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 812,
+    "template_smiles": "C1=CC=C(/C=C/[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 813,
+    "template_smiles": "C(=C\\[*:2])/[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 2
+  },
+  {
+    "id": 814,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])N=C([*:2])S2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 815,
+    "template_smiles": "FC1=CC=C(O[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 816,
+    "template_smiles": "C(CCCCCO[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 817,
+    "template_smiles": "CC(C)(C)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 818,
+    "template_smiles": "CN1CCN(C[*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 819,
+    "template_smiles": "O=C(NCC[*:1])N[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 820,
+    "template_smiles": "CCN(CC)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 821,
+    "template_smiles": "O=C(N1CCCCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 822,
+    "template_smiles": "CC1=NOC([*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 823,
+    "template_smiles": "C1=CC(CN[*:1])=CC([*:2])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 824,
+    "template_smiles": "C1=CC=C(C[C@H](N[*:1])[*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 825,
+    "template_smiles": "OC[C@H]1O[C@@H]([*:1])[C@H](O)[C@@H](O)[C@@H]1O",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 826,
+    "template_smiles": "C1=CC=C2OC([*:1])COC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 827,
+    "template_smiles": "COC1=C([*:2])C([*:1])=CC=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 828,
+    "template_smiles": "O=C1N([*:1])CCN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 829,
+    "template_smiles": "FC(F)(F)C1=NN([*:2])C([*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 830,
+    "template_smiles": "NC1=C2N=CN([*:2])C2=NC([*:1])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 831,
+    "template_smiles": "CCOP(=O)(OCC)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 832,
+    "template_smiles": "CCCCCCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 833,
+    "template_smiles": "O=C1C=CC([*:1])=NN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 834,
+    "template_smiles": "CN1N=C([*:2])C=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 835,
+    "template_smiles": "O=C(C1=CC=C(F)C=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 836,
+    "template_smiles": "CC(C)CO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 837,
+    "template_smiles": "C[C@@H](O[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 838,
+    "template_smiles": "O=C(N[*:2])C1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 839,
+    "template_smiles": "N#CC1=CC([*:2])=C([*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 840,
+    "template_smiles": "CN(C)CCO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 841,
+    "template_smiles": "C(CCCCCN[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 842,
+    "template_smiles": "CC1=CC(C)=NC([*:1])=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 843,
+    "template_smiles": "CN(C)C(=O)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 844,
+    "template_smiles": "CCOC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 845,
+    "template_smiles": "O=C(N[*:1])C1=CC=C(Cl)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 846,
+    "template_smiles": "O=C(CC1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 847,
+    "template_smiles": "CCN(C[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 848,
+    "template_smiles": "O=C(N[*:1])C1CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 849,
+    "template_smiles": "CCC(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 850,
+    "template_smiles": "C1=CC=C(OC2=CC=C([*:1])C=C2)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 13
+  },
+  {
+    "id": 851,
+    "template_smiles": "O=C(COC1=CC=C([*:2])C=C1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 852,
+    "template_smiles": "O=[N+]([O-])C1=CC=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 853,
+    "template_smiles": "BrC1=CC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 854,
+    "template_smiles": "C1CN(C[*:1])CCO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 855,
+    "template_smiles": "O=C(NC1=CC=C(Cl)C=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 856,
+    "template_smiles": "O=C1C([*:1])=CN([*:4])C2=C1C=C([*:2])C([*:3])=C2",
+    "port_bond_orders": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 857,
+    "template_smiles": "O=C(NCCN1CCOCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 858,
+    "template_smiles": "C1=NC([*:1])=CN=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 859,
+    "template_smiles": "C1=C([*:1])C([*:2])=NN1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 860,
+    "template_smiles": "O=C1NC([*:1])=NC([*:2])=C1[*:3]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 861,
+    "template_smiles": "NC(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 862,
+    "template_smiles": "CN1N=NN=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 863,
+    "template_smiles": "COC1=CC=C(C(=O)N[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 864,
+    "template_smiles": "O=C(CCC[*:1])N[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 865,
+    "template_smiles": "N#CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 866,
+    "template_smiles": "CN(S(=O)(=O)[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 867,
+    "template_smiles": "C1=CN([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 868,
+    "template_smiles": "O=C([C@@H](O)[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 869,
+    "template_smiles": "C#CC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 870,
+    "template_smiles": "O=C(NC[*:1])C1=CC=C([*:2])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 871,
+    "template_smiles": "O=C1CSC([*:1])N1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 872,
+    "template_smiles": "C1=CN=C2C(=C1)C=CC=C2[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 873,
+    "template_smiles": "CC(=O)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 874,
+    "template_smiles": "CN(CC1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 875,
+    "template_smiles": "COC1=CC([*:1])=CC(OC)=C1O",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 876,
+    "template_smiles": "C(CCN1CCCCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 877,
+    "template_smiles": "COC1=CC=C(C(=O)[*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 878,
+    "template_smiles": "C1=CN(C[*:1])C=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 879,
+    "template_smiles": "COC1=NC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 880,
+    "template_smiles": "CC(=O)NC1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 881,
+    "template_smiles": "NC1=NC([*:1])=CC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 882,
+    "template_smiles": "C=CCO[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 883,
+    "template_smiles": "C1=NC(N[*:1])=NC([*:3])=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 884,
+    "template_smiles": "ClC1=CC([*:1])=CC(Cl)=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 885,
+    "template_smiles": "C1CC[C@@H]([*:2])[C@H]([*:1])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 886,
+    "template_smiles": "C(OC[*:2])[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 887,
+    "template_smiles": "O=C1C=C([*:2])C2=C(C=C([*:1])C=C2)O1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 888,
+    "template_smiles": "C1=CC2=CC([*:1])=CC=C2N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 889,
+    "template_smiles": "O=C(N[*:1])N1CCN([*:2])CC1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 890,
+    "template_smiles": "C1=CC(/C=N/[*:1])=CC=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 891,
+    "template_smiles": "O=C(NCCC1=CC=C([*:2])C=C1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 892,
+    "template_smiles": "O=C(NC1CCN([*:2])CC1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 893,
+    "template_smiles": "CC1=NC([*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 894,
+    "template_smiles": "C1=CC=C(C[*:1])N=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 895,
+    "template_smiles": "C1CN([*:1])CCS1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 896,
+    "template_smiles": "O=C1OC2=C(C=CC([*:1])=C2)C([*:3])=C1[*:2]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 897,
+    "template_smiles": "CC1=C([*:2])C=C(C(=O)N[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 898,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])CCN2[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 899,
+    "template_smiles": "FC1=CC([*:2])=C(O[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 900,
+    "template_smiles": "C1=CC([*:2])=C2N=C([*:1])NC2=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 901,
+    "template_smiles": "ClC1=C([*:2])N=C(N[*:1])N=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 902,
+    "template_smiles": "CC1=C([*:2])N=C([*:1])O1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 903,
+    "template_smiles": "C1C[C@H]([*:1])CN([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 904,
+    "template_smiles": "CC(C)NC(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 905,
+    "template_smiles": "FC(F)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 3
+  },
+  {
+    "id": 906,
+    "template_smiles": "COC1=C([*:1])C=C(Cl)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 907,
+    "template_smiles": "CC[C@@H](C)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 908,
+    "template_smiles": "CC1=CC(C[*:1])=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 909,
+    "template_smiles": "CCN1CCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 910,
+    "template_smiles": "CC(C1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 911,
+    "template_smiles": "C[C@@H](C1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 912,
+    "template_smiles": "C1CC([*:1])([*:2])C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 913,
+    "template_smiles": "CC1=C([*:1])C=NN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 914,
+    "template_smiles": "O=C(NC1=CC([*:2])=CC=C1)N[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 915,
+    "template_smiles": "C1=NC([*:1])=CS1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 916,
+    "template_smiles": "NC1=C2C(=NC=N1)N([*:2])N=C2[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 917,
+    "template_smiles": "C1CCN(C[*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 918,
+    "template_smiles": "COC1=CC=CC=C1C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 919,
+    "template_smiles": "OC[C@H]1O[C@@H](O[*:1])[C@H](O)[C@@H](O)[C@@H]1O",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 12
+  },
+  {
+    "id": 920,
+    "template_smiles": "CCC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 921,
+    "template_smiles": "NC1=NC(=O)N([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 922,
+    "template_smiles": "O=C(C[*:1])C1=CC=CC=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 923,
+    "template_smiles": "CC(C)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 924,
+    "template_smiles": "CCOC1=CC=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 925,
+    "template_smiles": "C1=C([*:2])N=C(N[*:1])S1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 926,
+    "template_smiles": "NC(=O)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 927,
+    "template_smiles": "C1=CC(C[*:1])=CC=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 928,
+    "template_smiles": "C1=CC([*:1])=NN1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 929,
+    "template_smiles": "N[C@H](C(=O)N[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 930,
+    "template_smiles": "CN(C)S(=O)(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 931,
+    "template_smiles": "O=C(N[*:1])N1CCC([*:2])CC1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 932,
+    "template_smiles": "CC1=CC([*:1])=NC([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 933,
+    "template_smiles": "C1=NC2=C(C=C1[*:1])C([*:2])=CN2",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 934,
+    "template_smiles": "CC1=CC([*:1])=NO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 935,
+    "template_smiles": "C1=NC([*:2])=C([*:3])N=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 936,
+    "template_smiles": "O=C(NC1=NC([*:2])=CS1)[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 937,
+    "template_smiles": "CC(C)S(=O)(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 938,
+    "template_smiles": "C1=CC(CN2CCC([*:2])CC2)=CC=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 13
+  },
+  {
+    "id": 939,
+    "template_smiles": "O=C1CC([*:1])CN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 940,
+    "template_smiles": "C1CC([*:1])([*:2])CCO1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 941,
+    "template_smiles": "O=S(=O)(N1CCOCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 942,
+    "template_smiles": "CC1=CC=C([*:1])S1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 943,
+    "template_smiles": "C1=CC2=C(C=C1[*:1])CCC2",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 944,
+    "template_smiles": "C1=NN=NN1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 945,
+    "template_smiles": "CCS(=O)(=O)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 946,
+    "template_smiles": "CN1C=C([*:1])C2=CC=CC=C21",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 947,
+    "template_smiles": "CNCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 948,
+    "template_smiles": "CC1=CC([*:1])=C(C)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 949,
+    "template_smiles": "C1=CN=C2C=CC([*:1])=CC2=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 950,
+    "template_smiles": "O=C(NCC1=CC=C(F)C=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 951,
+    "template_smiles": "CC(NC(=O)[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 952,
+    "template_smiles": "C1=NNC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 953,
+    "template_smiles": "N1=C([*:1])N=C([*:2])S1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 954,
+    "template_smiles": "C1=CC([*:2])=CC(CN[*:1])=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 955,
+    "template_smiles": "CC1=CC=C([*:1])O1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 956,
+    "template_smiles": "C1COC([*:1])C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 957,
+    "template_smiles": "FC1=C([*:2])C=C(C[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 958,
+    "template_smiles": "O=C(N[*:1])C1=CC=CO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 959,
+    "template_smiles": "O=C(N[*:1])C1=CC=C([*:2])O1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 960,
+    "template_smiles": "O=C(N[*:1])C1=CC=CS1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 961,
+    "template_smiles": "CC1=NOC([*:1])=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 962,
+    "template_smiles": "CCOC(=O)C1=CC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 963,
+    "template_smiles": "O=C(N[*:1])C1=CC=C(F)C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 964,
+    "template_smiles": "CN1C=CN=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 965,
+    "template_smiles": "C1=C(CO[*:1])N=NN1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 966,
+    "template_smiles": "C1=NN([*:3])C2=NC([*:1])=NC([*:2])=C12",
+    "port_bond_orders": [
+      1,
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 967,
+    "template_smiles": "C=CC(=O)N[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 968,
+    "template_smiles": "CC1=NOC(C)=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 969,
+    "template_smiles": "CC1=C([*:2])C=C(NC(=O)[*:1])C=C1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 970,
+    "template_smiles": "CNC(=O)C[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 971,
+    "template_smiles": "CC1=NC([*:1])=CS1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 972,
+    "template_smiles": "O=C(NC1CC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 973,
+    "template_smiles": "CC1=C([*:2])C([*:1])=NO1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 974,
+    "template_smiles": "N#CCC[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 975,
+    "template_smiles": "C1CC([*:1])CO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 976,
+    "template_smiles": "O=C(C[*:2])NCCC[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 977,
+    "template_smiles": "CC1=CSC([*:1])=N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 978,
+    "template_smiles": "CC1=NC=C([*:1])C=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 979,
+    "template_smiles": "O=C(NC1=CC=C(F)C=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 10
+  },
+  {
+    "id": 980,
+    "template_smiles": "CN(C[*:1])C(=O)[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 981,
+    "template_smiles": "CN1CCCN([*:1])CC1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 982,
+    "template_smiles": "O=C(CS[*:1])[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 983,
+    "template_smiles": "C1=C([*:2])N=NN1C[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 984,
+    "template_smiles": "O=C1CCC([*:1])C(=O)N1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 8
+  },
+  {
+    "id": 985,
+    "template_smiles": "CN1C=C([*:1])C([*:2])=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 986,
+    "template_smiles": "CN1N=CC=C1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 987,
+    "template_smiles": "CC1=CC(C)=NN1[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 988,
+    "template_smiles": "C1=COC(C[*:1])=C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 6
+  },
+  {
+    "id": 989,
+    "template_smiles": "NC1=C([*:2])C=C([*:1])C=N1",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 990,
+    "template_smiles": "C1C[C@H]([*:1])CO1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 991,
+    "template_smiles": "CN(C[*:1])C[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 4
+  },
+  {
+    "id": 992,
+    "template_smiles": "OC(C1=CC=CC=C1)(C1=CC=CC=C1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 14
+  },
+  {
+    "id": 993,
+    "template_smiles": "O=S(=O)(N1CCCCC1)[*:1]",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 994,
+    "template_smiles": "O=C1C2=CC=CC([*:1])=C2C(=O)N1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 11
+  },
+  {
+    "id": 995,
+    "template_smiles": "C1CO[C@@H]([*:1])C1",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 5
+  },
+  {
+    "id": 996,
+    "template_smiles": "CC1=NN([*:2])C(C)=C1[*:1]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 997,
+    "template_smiles": "CC1=CC([*:1])=C(C)N1[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 7
+  },
+  {
+    "id": 998,
+    "template_smiles": "OC[C@H]1OC([*:1])[C@H](O)[C@@H]1O",
+    "port_bond_orders": [
+      1
+    ],
+    "n_heavy_atoms": 9
+  },
+  {
+    "id": 999,
+    "template_smiles": "C1C[C@H]2CN([*:1])C[C@@H]1CN2[*:2]",
+    "port_bond_orders": [
+      1,
+      1
+    ],
+    "n_heavy_atoms": 9
+  }
+]

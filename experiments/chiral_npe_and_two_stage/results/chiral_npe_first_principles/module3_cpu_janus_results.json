@@ -1,0 +1,247 @@
+{
+  "suite3b": {
+    "JANUS_NonStereo": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.1866,
+        "direct_chiral_top10": 0.1649,
+        "pnas_racemic_draw_top1": 0.1866,
+        "pnas_racemic_draw_top10": 0.1649,
+        "achiral_2d_top1": 0.1866,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2086,
+        "direct_chiral_top10": 0.188,
+        "pnas_racemic_draw_top1": 0.2138,
+        "pnas_racemic_draw_top10": 0.1903,
+        "achiral_2d_top1": 0.2217,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 0.0,
+        "rotatory_strength_top10": 0.0,
+        "cd_uv_210_380_auc_top10": 0.0,
+        "cd_vis_450_550_auc_top10": 0.0
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 9.1,
+        "top10_ds_kcal": 7.76,
+        "top25_ds_kcal": 7.003,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.667,
+        "top10_ds_kcal": 9.003,
+        "top25_ds_kcal": 8.541,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 10.833,
+        "top10_ds_kcal": 10.287,
+        "top25_ds_kcal": 9.557,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.9,
+        "top10_ds_kcal": 7.323,
+        "top25_ds_kcal": 6.936,
+        "top_hits_enantioselective_gap_kcal": 0.0
+      }
+    },
+    "JANUS_Stereo": {
+      "fp-albuterol": {
+        "direct_chiral_top1": 0.1939,
+        "direct_chiral_top10": 0.1801,
+        "pnas_racemic_draw_top1": 0.1939,
+        "pnas_racemic_draw_top10": 0.1801,
+        "achiral_2d_top1": 0.1939,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "fp-mestranol": {
+        "direct_chiral_top1": 0.2186,
+        "direct_chiral_top10": 0.1922,
+        "pnas_racemic_draw_top1": 0.2186,
+        "pnas_racemic_draw_top10": 0.1922,
+        "achiral_2d_top1": 0.2186,
+        "exact_stereoisomer_rediscovery_rate": 0.0
+      },
+      "cd_quantum_stda": {
+        "rotatory_strength_top1": 579.889,
+        "rotatory_strength_top10": 321.743,
+        "cd_uv_210_380_auc_top10": 1740.907,
+        "cd_vis_450_550_auc_top10": 708.9467
+      },
+      "docking_1SYH": {
+        "top1_ds_kcal": 8.167,
+        "top10_ds_kcal": 7.267,
+        "top25_ds_kcal": 5.812,
+        "top_hits_enantioselective_gap_kcal": -0.104
+      },
+      "docking_1OYT": {
+        "top1_ds_kcal": 9.8,
+        "top10_ds_kcal": 8.81,
+        "top25_ds_kcal": 8.271,
+        "top_hits_enantioselective_gap_kcal": 0.198
+      },
+      "docking_4LDE": {
+        "top1_ds_kcal": 10.767,
+        "top10_ds_kcal": 10.043,
+        "top25_ds_kcal": 9.453,
+        "top_hits_enantioselective_gap_kcal": 0.287
+      },
+      "docking_6Y2F": {
+        "top1_ds_kcal": 7.833,
+        "top10_ds_kcal": 7.347,
+        "top25_ds_kcal": 6.877,
+        "top_hits_enantioselective_gap_kcal": 0.242
+      }
+    }
+  },
+  "suite3c": {
+    "JANUS_NonStereo": {
+      "levalbuterol_beta2": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 14.723,
+        "eutomer_retention_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "druglike_eutomer_hit_pct": 0.0
+      },
+      "arformoterol_beta2": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 9.72,
+        "eutomer_retention_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "effective_distomer_contamination_pct": 75.0,
+        "effective_ee_pct": -50.0,
+        "druglike_eutomer_hit_pct": 0.0
+      },
+      "s_carvedilol_beta2": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 9.163,
+        "eutomer_retention_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "druglike_eutomer_hit_pct": 0.0
+      },
+      "escitalopram_sert": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 10.553,
+        "eutomer_retention_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "druglike_eutomer_hit_pct": 0.0
+      },
+      "ethambutol_antitb": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 15.553,
+        "eutomer_retention_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "effective_distomer_contamination_pct": 66.67,
+        "effective_ee_pct": -33.33,
+        "druglike_eutomer_hit_pct": 0.0
+      },
+      "esomeprazole_sulfoxide": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 13.61,
+        "eutomer_retention_pct": 0.0,
+        "eutomer_given_2d_pct": 0.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 100.0,
+        "effective_distomer_contamination_pct": 50.0,
+        "effective_ee_pct": 0.0,
+        "druglike_eutomer_hit_pct": 0.0
+      }
+    },
+    "JANUS_Stereo": {
+      "levalbuterol_beta2": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 14.72,
+        "eutomer_retention_pct": 14.72,
+        "eutomer_given_2d_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "druglike_eutomer_hit_pct": 13.887,
+        "eutomer_mean_smina_ds": 7.25,
+        "inverted_distomer_mean_smina_ds": 7.392,
+        "enantioselective_smina_gap_kcal": -0.142
+      },
+      "arformoterol_beta2": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 11.39,
+        "eutomer_retention_pct": 11.39,
+        "eutomer_given_2d_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "druglike_eutomer_hit_pct": 11.11,
+        "eutomer_mean_smina_ds": 9.525,
+        "inverted_distomer_mean_smina_ds": 9.558,
+        "enantioselective_smina_gap_kcal": -0.033
+      },
+      "s_carvedilol_beta2": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 11.11,
+        "eutomer_retention_pct": 11.11,
+        "eutomer_given_2d_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "druglike_eutomer_hit_pct": 11.11,
+        "eutomer_mean_smina_ds": 8.3,
+        "inverted_distomer_mean_smina_ds": 8.3,
+        "enantioselective_smina_gap_kcal": 0.0
+      },
+      "escitalopram_sert": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 13.057,
+        "eutomer_retention_pct": 13.057,
+        "eutomer_given_2d_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "druglike_eutomer_hit_pct": 13.057
+      },
+      "ethambutol_antitb": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 20.553,
+        "eutomer_retention_pct": 20.0,
+        "eutomer_given_2d_pct": 97.557,
+        "explicit_distomer_pct": 2.443,
+        "unassigned_racemic_leak_pct": 0.0,
+        "effective_distomer_contamination_pct": 2.443,
+        "effective_ee_pct": 95.11,
+        "druglike_eutomer_hit_pct": 5.837
+      },
+      "esomeprazole_sulfoxide": {
+        "strict_valid_pct": 100.0,
+        "scaffold_2d_match_pct": 14.72,
+        "eutomer_retention_pct": 14.72,
+        "eutomer_given_2d_pct": 100.0,
+        "explicit_distomer_pct": 0.0,
+        "unassigned_racemic_leak_pct": 0.0,
+        "effective_distomer_contamination_pct": 0.0,
+        "effective_ee_pct": 100.0,
+        "druglike_eutomer_hit_pct": 14.72
+      }
+    }
+  }
+}

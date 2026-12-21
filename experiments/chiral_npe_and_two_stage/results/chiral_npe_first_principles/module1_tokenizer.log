@@ -1,0 +1,126 @@
+[Module-1] Loading held-out test set from ${AFS_ROOT}/mol_exp_h100/overnight_assets/aligned_test.pkl.gz...
+[Module-1] Evaluating 89,792 unseen ChEMBL-35 test molecules across 14 workers...
+[Module-1 Wiki-Enantiopure-26] Summary: {"orig_npe_3k": {"exact_ord": 3, "exact_shuf": 3, "2d_shuf": 26, "sum_nodes": 169, "covered": 26, "total": 26, "exact_shuf_pct": 11.54, "mean_nodes": 6.5}, "port_npe_3k": {"exact_ord": 24, "exact_shuf": 24, "2d_shuf": 24, "sum_nodes": 215, "covered": 24, "total": 26, "exact_shuf_pct": 92.31, "mean_nodes": 8.958}, "chiral_npe_3k": {"exact_ord": 26, "exact_shuf": 26, "2d_shuf": 26, "sum_nodes": 183, "covered": 26, "total": 26, "exact_shuf_pct": 100.0, "mean_nodes": 7.038}}
+[Module-1] Processed 40/180 chunks (30.1s)
+[Module-1] Processed 80/180 chunks (57.2s)
+[Module-1] Processed 120/180 chunks (83.5s)
+[Module-1] Processed 160/180 chunks (108.6s)
+[Module-1] Processed 180/180 chunks (116.7s)
+[Module-1 DONE] Saved report to ${AFS_ROOT}/mol_exp_h100/chiral_npe_fp_out/module1_tokenizer_report.json in 116.7s
+{
+  "suite1a": {
+    "orig_npe_3k": {
+      "total": 89792,
+      "covered": 89792,
+      "sum_atoms": 2528736,
+      "sum_nodes": 731986,
+      "ord_2d_ok": 85060,
+      "shuf_2d_ok": 85060,
+      "n_tetra": 26476,
+      "ord_tetra_ok": 1113,
+      "shuf_tetra_ok": 1113,
+      "n_ez": 1473,
+      "ord_ez_ok": 91,
+      "shuf_ez_ok": 91,
+      "ord_full_iso_ok": 59901,
+      "shuf_full_iso_ok": 59901,
+      "coverage_pct": 100.0,
+      "mean_nodes_per_mol": 8.152,
+      "atoms_per_node_compression": 3.4546,
+      "ord_2d_exact_pct": 94.73,
+      "shuf_2d_exact_pct": 94.73,
+      "ord_tetra_exact_pct": 4.2038,
+      "shuf_tetra_exact_pct": 4.2038,
+      "ord_ez_exact_pct": 6.1779,
+      "shuf_ez_exact_pct": 6.1779,
+      "ord_full_isomeric_exact_pct": 66.7108,
+      "shuf_full_isomeric_exact_pct": 66.7108
+    },
+    "port_npe_3k": {
+      "total": 89792,
+      "covered": 89792,
+      "sum_atoms": 2528736,
+      "sum_nodes": 994287,
+      "ord_2d_ok": 85428,
+      "shuf_2d_ok": 85428,
+      "n_tetra": 26476,
+      "ord_tetra_ok": 25249,
+      "shuf_tetra_ok": 25249,
+      "n_ez": 1473,
+      "ord_ez_ok": 694,
+      "shuf_ez_ok": 694,
+      "ord_full_iso_ok": 84759,
+      "shuf_full_iso_ok": 84759,
+      "coverage_pct": 100.0,
+      "mean_nodes_per_mol": 11.0732,
+      "atoms_per_node_compression": 2.5433,
+      "ord_2d_exact_pct": 95.1399,
+      "shuf_2d_exact_pct": 95.1399,
+      "ord_tetra_exact_pct": 95.3656,
+      "shuf_tetra_exact_pct": 95.3656,
+      "ord_ez_exact_pct": 47.1147,
+      "shuf_ez_exact_pct": 47.1147,
+      "ord_full_isomeric_exact_pct": 94.3948,
+      "shuf_full_isomeric_exact_pct": 94.3948
+    },
+    "chiral_npe_3k": {
+      "total": 89792,
+      "covered": 89792,
+      "sum_atoms": 2528736,
+      "sum_nodes": 748595,
+      "ord_2d_ok": 85369,
+      "shuf_2d_ok": 85369,
+      "n_tetra": 26476,
+      "ord_tetra_ok": 25209,
+      "shuf_tetra_ok": 25210,
+      "n_ez": 1473,
+      "ord_ez_ok": 1361,
+      "shuf_ez_ok": 1354,
+      "ord_full_iso_ok": 85315,
+      "shuf_full_iso_ok": 85309,
+      "coverage_pct": 100.0,
+      "mean_nodes_per_mol": 8.337,
+      "atoms_per_node_compression": 3.378,
+      "ord_2d_exact_pct": 95.0742,
+      "shuf_2d_exact_pct": 95.0742,
+      "ord_tetra_exact_pct": 95.2145,
+      "shuf_tetra_exact_pct": 95.2183,
+      "ord_ez_exact_pct": 92.3965,
+      "shuf_ez_exact_pct": 91.9212,
+      "ord_full_isomeric_exact_pct": 95.014,
+      "shuf_full_isomeric_exact_pct": 95.0074
+    }
+  },
+  "wiki26": {
+    "orig_npe_3k": {
+      "exact_ord": 3,
+      "exact_shuf": 3,
+      "2d_shuf": 26,
+      "sum_nodes": 169,
+      "covered": 26,
+      "total": 26,
+      "exact_shuf_pct": 11.54,
+      "mean_nodes": 6.5
+    },
+    "port_npe_3k": {
+      "exact_ord": 24,
+      "exact_shuf": 24,
+      "2d_shuf": 24,
+      "sum_nodes": 215,
+      "covered": 24,
+      "total": 26,
+      "exact_shuf_pct": 92.31,
+      "mean_nodes": 8.958
+    },
+    "chiral_npe_3k": {
+      "exact_ord": 26,
+      "exact_shuf": 26,
+      "2d_shuf": 26,
+      "sum_nodes": 183,
+      "covered": 26,
+      "total": 26,
+      "exact_shuf_pct": 100.0,
+      "mean_nodes": 7.038
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "vocab_size": 3000,
+  "vocab_1atom_templates": 197,
+  "vocab_multiatom_templates": 2803,
+  "max_heavy_atoms": 72,
+  "wall_seconds": 880.49,
+  "splits": {
+    "train": {
+      "total_molecules": 714923,
+      "covered_molecules": 714866,
+      "coverage_rate": 0.99992,
+      "mean_tokens": 11.065,
+      "mean_cut_bonds": 11.246,
+      "multi_atom_token_share": 0.3192,
+      "backoff_triggered_rate": 0.5674
+    },
+    "valid": {
+      "total_molecules": 89582,
+      "covered_molecules": 89566,
+      "coverage_rate": 0.99982,
+      "mean_tokens": 11.06,
+      "mean_cut_bonds": 11.24,
+      "multi_atom_token_share": 0.3194,
+      "backoff_triggered_rate": 0.5671
+    },
+    "test": {
+      "total_molecules": 89804,
+      "covered_molecules": 89792,
+      "coverage_rate": 0.99987,
+      "mean_tokens": 11.073,
+      "mean_cut_bonds": 11.258,
+      "multi_atom_token_share": 0.3179,
+      "backoff_triggered_rate": 0.5686
+    }
+  },
+  "test_roundtrip_audit": {
+    "verified_test_molecules": 5000,
+    "ordered_2d_exact_rate": 1.0,
+    "ordered_isomeric_exact_rate": 0.9926,
+    "shuffled_2d_exact_rate": 1.0,
+    "shuffled_isomeric_exact_rate": 0.9926
+  }
+}

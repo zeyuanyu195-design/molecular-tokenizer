@@ -1,0 +1,360 @@
+{
+  "mode": "full",
+  "dataset_sizes": {
+    "train": 673006,
+    "valid": 84328,
+    "test": 84539
+  },
+  "training": {
+    "M1_orig_npe_single_graphdit": {
+      "params": 15025440,
+      "best_val_loss": 2.53272,
+      "wall_seconds": 1229.57,
+      "cached": true
+    },
+    "M2_chiral_npe_single_graphdit": {
+      "params": 15240480,
+      "best_val_loss": 2.70817,
+      "wall_seconds": 1813.4,
+      "cached": true
+    },
+    "M3_chiral_npe_two_stage": {
+      "total_params": 15822260,
+      "stage1": {
+        "params": 11215416,
+        "best_val_nll": 3.41577,
+        "wall_seconds": 1020.31,
+        "cached": true
+      },
+      "stage2": {
+        "params": 4606844,
+        "best_val_loss": 0.3735,
+        "wall_seconds": 1863.11,
+        "cached": true
+      }
+    },
+    "M4_port_npe_two_stage": {
+      "total_params": 15433751,
+      "stage1_params": 11215416,
+      "stage2_params": 4218335
+    }
+  },
+  "eval2a_unconditional_denovo": {
+    "ground_truth_test_reference": {
+      "chiral_mol_fraction_pct": 27.525,
+      "ez_mol_fraction_pct": 2.025
+    },
+    "M1_orig_single_raw": {
+      "validity_pct": 39.9,
+      "strict_single_pct": 22.6,
+      "uniqueness_pct": 100.0,
+      "novelty_vs_715k_pct": 99.25,
+      "morgan_fcd": 8.322,
+      "snn": 0.305,
+      "frag_sim": 0.956,
+      "scaf_sim": 0.619,
+      "w1_sa": 0.455,
+      "mean_qed": 0.569,
+      "mean_sa": 3.391,
+      "medchem_17filter_pass_pct": 42.523,
+      "chiral_generated_pct": 5.853,
+      "chiral_mol_fraction_pct": 5.851,
+      "ez_mol_fraction_pct": 0.082,
+      "molecules_per_sec": 362.13,
+      "strict_single_std": 0.374,
+      "morgan_fcd_std": 0.031
+    },
+    "M1_orig_single_valproj": {
+      "validity_pct": 100.0,
+      "strict_single_pct": 30.633,
+      "uniqueness_pct": 99.867,
+      "novelty_vs_715k_pct": 97.867,
+      "morgan_fcd": 5.006,
+      "snn": 0.295,
+      "frag_sim": 0.943,
+      "scaf_sim": 0.706,
+      "w1_sa": 0.921,
+      "mean_qed": 0.543,
+      "mean_sa": 3.815,
+      "medchem_17filter_pass_pct": 39.1,
+      "chiral_generated_pct": 6.467,
+      "chiral_mol_fraction_pct": 6.467,
+      "ez_mol_fraction_pct": 0.1,
+      "molecules_per_sec": 362.13,
+      "strict_single_std": 0.732,
+      "morgan_fcd_std": 0.041
+    },
+    "M2_chiral_single_raw": {
+      "validity_pct": 52.267,
+      "strict_single_pct": 33.867,
+      "uniqueness_pct": 100.0,
+      "novelty_vs_715k_pct": 100.0,
+      "morgan_fcd": 7.156,
+      "snn": 0.289,
+      "frag_sim": 0.954,
+      "scaf_sim": 0.488,
+      "w1_sa": 0.984,
+      "mean_qed": 0.539,
+      "mean_sa": 3.945,
+      "medchem_17filter_pass_pct": 31.233,
+      "chiral_generated_pct": 45.063,
+      "chiral_mol_fraction_pct": 45.064,
+      "ez_mol_fraction_pct": 0.958,
+      "molecules_per_sec": 348.1,
+      "strict_single_std": 1.115,
+      "morgan_fcd_std": 0.357
+    },
+    "M2_chiral_single_valproj": {
+      "validity_pct": 99.4,
+      "strict_single_pct": 35.633,
+      "uniqueness_pct": 99.9,
+      "novelty_vs_715k_pct": 98.927,
+      "morgan_fcd": 5.079,
+      "snn": 0.292,
+      "frag_sim": 0.952,
+      "scaf_sim": 0.653,
+      "w1_sa": 0.895,
+      "mean_qed": 0.57,
+      "mean_sa": 3.831,
+      "medchem_17filter_pass_pct": 36.85,
+      "chiral_generated_pct": 47.013,
+      "chiral_mol_fraction_pct": 47.015,
+      "ez_mol_fraction_pct": 0.637,
+      "molecules_per_sec": 348.1,
+      "strict_single_std": 1.808,
+      "morgan_fcd_std": 0.033
+    },
+    "M3_chiral_twostage_raw": {
+      "validity_pct": 25.0,
+      "strict_single_pct": 24.733,
+      "uniqueness_pct": 100.0,
+      "novelty_vs_715k_pct": 94.927,
+      "morgan_fcd": 13.143,
+      "snn": 0.314,
+      "frag_sim": 0.807,
+      "scaf_sim": 0.224,
+      "w1_sa": 1.0,
+      "mean_qed": 0.659,
+      "mean_sa": 3.917,
+      "medchem_17filter_pass_pct": 39.463,
+      "chiral_generated_pct": 17.733,
+      "chiral_mol_fraction_pct": 17.734,
+      "ez_mol_fraction_pct": 0.538,
+      "molecules_per_sec": 250.69,
+      "strict_single_std": 0.531,
+      "morgan_fcd_std": 0.192
+    },
+    "M3_chiral_twostage_valproj": {
+      "validity_pct": 96.1,
+      "strict_single_pct": 78.267,
+      "uniqueness_pct": 100.0,
+      "novelty_vs_715k_pct": 97.813,
+      "morgan_fcd": 11.385,
+      "snn": 0.265,
+      "frag_sim": 0.908,
+      "scaf_sim": 0.392,
+      "w1_sa": 2.088,
+      "mean_qed": 0.613,
+      "mean_sa": 5.048,
+      "medchem_17filter_pass_pct": 26.397,
+      "chiral_generated_pct": 26.853,
+      "chiral_mol_fraction_pct": 26.85,
+      "ez_mol_fraction_pct": 0.625,
+      "molecules_per_sec": 250.69,
+      "strict_single_std": 2.024,
+      "morgan_fcd_std": 0.27
+    },
+    "M4_port_twostage": {
+      "validity_pct": 96.433,
+      "strict_single_pct": 96.267,
+      "uniqueness_pct": 100.0,
+      "novelty_vs_715k_pct": 97.717,
+      "morgan_fcd": 3.435,
+      "snn": 0.342,
+      "frag_sim": 0.988,
+      "scaf_sim": 0.586,
+      "w1_sa": 0.116,
+      "mean_qed": 0.637,
+      "mean_sa": 2.989,
+      "medchem_17filter_pass_pct": 54.227,
+      "chiral_generated_pct": 19.697,
+      "chiral_mol_fraction_pct": 19.698,
+      "ez_mol_fraction_pct": 0.518,
+      "molecules_per_sec": 84.773,
+      "strict_single_std": 0.624,
+      "morgan_fcd_std": 0.08
+    }
+  },
+  "eval2b_shuffled_set_edge_assembly": {
+    "general_unseen": {
+      "M1_orig_single_valproj": {
+        "strict_single_pct": 24.25,
+        "exact_2d_pct": 1.0,
+        "exact_isomeric_chiral_pct": 1.0
+      },
+      "M2_chiral_single_valproj": {
+        "strict_single_pct": 27.75,
+        "exact_2d_pct": 0.5,
+        "exact_isomeric_chiral_pct": 0.5
+      },
+      "M3_chiral_stage2_valproj": {
+        "strict_single_pct": 70.5,
+        "exact_2d_pct": 3.75,
+        "exact_isomeric_chiral_pct": 3.25
+      },
+      "M4_port_stage2": {
+        "strict_single_pct": 97.25,
+        "exact_2d_pct": 53.0,
+        "exact_isomeric_chiral_pct": 52.75
+      }
+    },
+    "chiral_unseen": {
+      "M1_orig_single_valproj": {
+        "strict_single_pct": 24.5,
+        "exact_2d_pct": 0.25,
+        "exact_isomeric_chiral_pct": 0.0
+      },
+      "M2_chiral_single_valproj": {
+        "strict_single_pct": 21.0,
+        "exact_2d_pct": 0.0,
+        "exact_isomeric_chiral_pct": 0.0
+      },
+      "M3_chiral_stage2_valproj": {
+        "strict_single_pct": 66.75,
+        "exact_2d_pct": 2.5,
+        "exact_isomeric_chiral_pct": 1.25
+      },
+      "M4_port_stage2": {
+        "strict_single_pct": 96.75,
+        "exact_2d_pct": 45.75,
+        "exact_isomeric_chiral_pct": 44.0
+      }
+    }
+  },
+  "eval2c_unified_chiral_core_completion": {
+    "chembl_unseen_chiral_cores": {
+      "n_cores": 120,
+      "models": {
+        "M1_orig_single_valproj": {
+          "strict_single_pct": 30.66,
+          "core_2d_match_pct": 30.56,
+          "core_chiral_match_pct": 10.17,
+          "chiral_retention_given_2d_pct": 33.27
+        },
+        "M2_chiral_single_valproj": {
+          "strict_single_pct": 40.97,
+          "core_2d_match_pct": 40.83,
+          "core_chiral_match_pct": 37.43,
+          "chiral_retention_given_2d_pct": 91.68
+        },
+        "M3_chiral_twostage_valproj": {
+          "strict_single_pct": 87.22,
+          "core_2d_match_pct": 86.67,
+          "core_chiral_match_pct": 75.07,
+          "chiral_retention_given_2d_pct": 86.62
+        },
+        "M4_port_twostage": {
+          "strict_single_pct": 92.57,
+          "core_2d_match_pct": 92.5,
+          "core_chiral_match_pct": 92.5,
+          "chiral_retention_given_2d_pct": 100.0
+        }
+      }
+    },
+    "wikipedia_enantiopure_drug_cores": {
+      "n_cores": 11,
+      "models": {
+        "M1_orig_single_valproj": {
+          "strict_single_pct": 57.58,
+          "core_2d_match_pct": 57.58,
+          "core_chiral_match_pct": 13.26,
+          "chiral_retention_given_2d_pct": 23.09
+        },
+        "M2_chiral_single_valproj": {
+          "strict_single_pct": 67.42,
+          "core_2d_match_pct": 67.42,
+          "core_chiral_match_pct": 62.5,
+          "chiral_retention_given_2d_pct": 92.67
+        },
+        "M3_chiral_twostage_valproj": {
+          "strict_single_pct": 88.64,
+          "core_2d_match_pct": 88.64,
+          "core_chiral_match_pct": 79.17,
+          "chiral_retention_given_2d_pct": 89.41
+        },
+        "M4_port_twostage": {
+          "strict_single_pct": 95.83,
+          "core_2d_match_pct": 93.56,
+          "core_chiral_match_pct": 93.56,
+          "chiral_retention_given_2d_pct": 100.0
+        }
+      }
+    }
+  },
+  "eval2d_multi_pharmacophore_k123": {
+    "k=1": {
+      "n_tasks": 60,
+      "models": {
+        "M1_orig_single_valproj": {
+          "co_retention_2d_pct": 27.5,
+          "co_retention_chiral_pct": 27.5
+        },
+        "M2_chiral_single_valproj": {
+          "co_retention_2d_pct": 34.91,
+          "co_retention_chiral_pct": 34.91
+        },
+        "M3_chiral_twostage_valproj": {
+          "co_retention_2d_pct": 77.41,
+          "co_retention_chiral_pct": 77.41
+        },
+        "M4_port_twostage": {
+          "co_retention_2d_pct": 52.5,
+          "co_retention_chiral_pct": 52.5
+        }
+      }
+    },
+    "k=2": {
+      "n_tasks": 60,
+      "models": {
+        "M1_orig_single_valproj": {
+          "co_retention_2d_pct": 18.8,
+          "co_retention_chiral_pct": 18.8
+        },
+        "M2_chiral_single_valproj": {
+          "co_retention_2d_pct": 30.28,
+          "co_retention_chiral_pct": 30.28
+        },
+        "M3_chiral_twostage_valproj": {
+          "co_retention_2d_pct": 79.44,
+          "co_retention_chiral_pct": 79.44
+        },
+        "M4_port_twostage": {
+          "co_retention_2d_pct": 34.17,
+          "co_retention_chiral_pct": 34.07
+        }
+      }
+    },
+    "k=3": {
+      "n_tasks": 60,
+      "models": {
+        "M1_orig_single_valproj": {
+          "co_retention_2d_pct": 14.72,
+          "co_retention_chiral_pct": 14.72
+        },
+        "M2_chiral_single_valproj": {
+          "co_retention_2d_pct": 23.7,
+          "co_retention_chiral_pct": 23.7
+        },
+        "M3_chiral_twostage_valproj": {
+          "co_retention_2d_pct": 82.13,
+          "co_retention_chiral_pct": 82.13
+        },
+        "M4_port_twostage": {
+          "co_retention_2d_pct": 36.48,
+          "co_retention_chiral_pct": 36.48
+        }
+      }
+    }
+  },
+  "total_elapsed_seconds": 546.25
+}

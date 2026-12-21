@@ -1,0 +1,3567 @@
+{
+  "mode": "full",
+  "our_single_model": "我们的方法 (Ours, 86.9M, Ported-3k-NPE + Two-Stage Set Diffusion & Port-Pointer, 71.5w ChEMBL-35, 0 Fine-Tuning)",
+  "started_at_epoch": 1797304521.8162694,
+  "suites": {
+    "suite_a_cross_paradigm_and_natural_products": {
+      "A1_drug_like_and_A2_uncond_np": {
+        "A1_chembl_distribution": {
+          "smiles_lstm_prior": {
+            "chiral_generated_pct": 55.06,
+            "frag_sim": 0.9577,
+            "mean_qed": 0.7339,
+            "mean_sa": 3.0577,
+            "medchem_17filter_pass_pct": 56.5733,
+            "morgan_fcd": 5.4786,
+            "novelty_vs_715k_pct": 99.71,
+            "scaf_sim": 0.671,
+            "snn": 0.3302,
+            "strict_single_pct": 92.2667,
+            "uniqueness_pct": 99.9633,
+            "validity_pct": 92.2667,
+            "w1_sa": 0.1137,
+            "display": "SMILES-LSTM (ChEMBL Prior, 1D SMILES)",
+            "nfe_setting": "autoregressive_seq",
+            "mols_per_sec": 2751.09
+          },
+          "safe_gpt": {
+            "chiral_generated_pct": 63.5333,
+            "frag_sim": 0.9467,
+            "mean_qed": 0.7068,
+            "mean_sa": 3.2927,
+            "medchem_17filter_pass_pct": 57.0,
+            "morgan_fcd": 6.1087,
+            "novelty_vs_715k_pct": 99.5,
+            "scaf_sim": 0.6631,
+            "snn": 0.3169,
+            "strict_single_pct": 94.0333,
+            "uniqueness_pct": 99.9667,
+            "validity_pct": 100.0,
+            "w1_sa": 0.3236,
+            "display": "SAFE-GPT (87.3M, 1D Autoregressive SAFE)",
+            "nfe_setting": "autoregressive_seq",
+            "mols_per_sec": 157.61
+          },
+          "genmol_v2": {
+            "chiral_generated_pct": 28.8267,
+            "frag_sim": 0.9631,
+            "mean_qed": 0.7046,
+            "mean_sa": 2.942,
+            "medchem_17filter_pass_pct": 61.7267,
+            "morgan_fcd": 7.7229,
+            "novelty_vs_715k_pct": 97.2767,
+            "scaf_sim": 0.807,
+            "snn": 0.3102,
+            "strict_single_pct": 71.0,
+            "uniqueness_pct": 97.94,
+            "validity_pct": 98.7667,
+            "w1_sa": 0.152,
+            "display": "NV-GenMol-v2 (89.0M, ICML'25 1D Masked Diffusion)",
+            "nfe_setting": "38_step_mdlm",
+            "mols_per_sec": 117.84
+          },
+          "geam_fgib": {
+            "chiral_generated_pct": 39.76,
+            "frag_sim": 0.236,
+            "mean_qed": 0.556,
+            "mean_sa": 3.297,
+            "medchem_17filter_pass_pct": 45.91,
+            "morgan_fcd": 8.0314,
+            "novelty_vs_715k_pct": 99.8667,
+            "scaf_sim": 0.6201,
+            "snn": 0.294,
+            "strict_single_pct": 99.7667,
+            "uniqueness_pct": 99.9667,
+            "validity_pct": 99.7667,
+            "w1_sa": 0.3759,
+            "display": "GEAM-FGIB (ICML'24 2D Motif-Graph Assembly)",
+            "nfe_setting": "motif_attach",
+            "mols_per_sec": 747.49
+          },
+          "digress_2d": {
+            "chiral_generated_pct": 0.0,
+            "frag_sim": 0.4388,
+            "mean_qed": 0.4932,
+            "mean_sa": 4.6913,
+            "medchem_17filter_pass_pct": 7.4833,
+            "morgan_fcd": 27.1072,
+            "novelty_vs_715k_pct": 96.1667,
+            "scaf_sim": 0.3045,
+            "snn": 0.2044,
+            "strict_single_pct": 4.0,
+            "uniqueness_pct": 98.1667,
+            "validity_pct": 13.6667,
+            "w1_sa": 1.7175,
+            "display": "DiGress (ICLR'23 2D Atom-Level Graph Diffusion)",
+            "nfe_setting": 100,
+            "mols_per_sec": 37.37
+          },
+          "defog_2d": {
+            "chiral_generated_pct": 0.0,
+            "frag_sim": 0.8812,
+            "mean_qed": 0.6097,
+            "mean_sa": 3.95,
+            "medchem_17filter_pass_pct": 31.1267,
+            "morgan_fcd": 5.8992,
+            "novelty_vs_715k_pct": 99.0833,
+            "scaf_sim": 0.7546,
+            "snn": 0.278,
+            "strict_single_pct": 51.2667,
+            "uniqueness_pct": 99.79,
+            "validity_pct": 94.6,
+            "w1_sa": 1.0019,
+            "display": "DeFoG (ICML'25 2D Atom-Level Discrete Graph Flow Matching)",
+            "nfe_setting": 50,
+            "mols_per_sec": 73.19
+          },
+          "demodiff_07b": {
+            "chiral_generated_pct": 12.2333,
+            "frag_sim": 0.8249,
+            "mean_qed": 0.5116,
+            "mean_sa": 3.2363,
+            "medchem_17filter_pass_pct": 40.96,
+            "morgan_fcd": 17.7325,
+            "novelty_vs_715k_pct": 94.28,
+            "scaf_sim": 0.7697,
+            "snn": 0.3249,
+            "strict_single_pct": 4.4167,
+            "uniqueness_pct": 97.6367,
+            "validity_pct": 46.0833,
+            "w1_sa": 0.4669,
+            "display": "DemoDiff-0.7B (739.6M 2D Unported-NPE Graph-DiT)",
+            "nfe_setting": 80,
+            "mols_per_sec": 9.37
+          },
+          "ours_86m": {
+            "chiral_generated_pct": 21.7133,
+            "frag_sim": 0.9919,
+            "mean_qed": 0.6217,
+            "mean_sa": 2.938,
+            "medchem_17filter_pass_pct": 55.9467,
+            "morgan_fcd": 3.2006,
+            "novelty_vs_715k_pct": 95.8133,
+            "scaf_sim": 0.57,
+            "snn": 0.3533,
+            "strict_single_pct": 97.9667,
+            "uniqueness_pct": 100.0,
+            "validity_pct": 97.9667,
+            "w1_sa": 0.0601,
+            "display": "我们的方法 (Ours, 86.9M, Ported-NPE + Two-Stage Pointer)",
+            "nfe_setting": "avg_9_s1_steps",
+            "mols_per_sec": 130.49
+          },
+          "ours_86m_fast4x": {
+            "chiral_generated_pct": 24.7267,
+            "frag_sim": 0.9901,
+            "mean_qed": 0.6338,
+            "mean_sa": 3.016,
+            "medchem_17filter_pass_pct": 54.2833,
+            "morgan_fcd": 3.3982,
+            "novelty_vs_715k_pct": 97.57,
+            "scaf_sim": 0.6212,
+            "snn": 0.3366,
+            "strict_single_pct": 97.3333,
+            "uniqueness_pct": 100.0,
+            "validity_pct": 97.3333,
+            "w1_sa": 0.0728,
+            "display": "我们的方法-加速采样 (Ours-Fast, k=4/step, ~3 S1 Steps)",
+            "nfe_setting": "avg_3_s1_steps",
+            "mols_per_sec": 128.27
+          }
+        },
+        "A2_unconditional_np_complexity": {
+          "smiles_lstm_prior": {
+            "chiral_generated_pct": 55.06,
+            "frag_sim": 0.9291,
+            "mean_fsp3": 0.4049,
+            "mean_qed": 0.7339,
+            "mean_sa": 3.0577,
+            "medchem_17filter_pass_pct": 56.5733,
+            "morgan_fcd": 11.805,
+            "multi_chiral_ge2_pct": 22.22,
+            "novelty_vs_715k_pct": 99.71,
+            "polycyclic_ge3_rings_pct": 55.68,
+            "scaf_sim": 0.0,
+            "snn": 0.2685,
+            "spiro_or_bridged_pct": 3.3633,
+            "strict_single_pct": 92.2667,
+            "uniqueness_pct": 99.9633,
+            "validity_pct": 92.2667,
+            "w1_sa": 1.0528,
+            "display": "SMILES-LSTM (ChEMBL Prior, 1D SMILES)"
+          },
+          "safe_gpt": {
+            "chiral_generated_pct": 63.5333,
+            "frag_sim": 0.9235,
+            "mean_fsp3": 0.4666,
+            "mean_qed": 0.7068,
+            "mean_sa": 3.2927,
+            "medchem_17filter_pass_pct": 57.0,
+            "morgan_fcd": 11.1438,
+            "multi_chiral_ge2_pct": 37.4967,
+            "novelty_vs_715k_pct": 99.5,
+            "polycyclic_ge3_rings_pct": 62.4233,
+            "scaf_sim": 0.0,
+            "snn": 0.2677,
+            "spiro_or_bridged_pct": 9.0767,
+            "strict_single_pct": 94.0333,
+            "uniqueness_pct": 99.9667,
+            "validity_pct": 100.0,
+            "w1_sa": 0.8213,
+            "display": "SAFE-GPT (87.3M, 1D Autoregressive SAFE)"
+          },
+          "genmol_v2": {
+            "chiral_generated_pct": 28.8267,
+            "frag_sim": 0.9482,
+            "mean_fsp3": 0.4832,
+            "mean_qed": 0.7046,
+            "mean_sa": 2.942,
+            "medchem_17filter_pass_pct": 61.7267,
+            "morgan_fcd": 13.9688,
+            "multi_chiral_ge2_pct": 14.5767,
+            "novelty_vs_715k_pct": 97.2767,
+            "polycyclic_ge3_rings_pct": 42.61,
+            "scaf_sim": 0.0,
+            "snn": 0.2532,
+            "spiro_or_bridged_pct": 5.4467,
+            "strict_single_pct": 71.0,
+            "uniqueness_pct": 97.94,
+            "validity_pct": 98.7667,
+            "w1_sa": 1.1704,
+            "display": "NV-GenMol-v2 (89.0M, ICML'25 1D Masked Diffusion)"
+          },
+          "geam_fgib": {
+            "chiral_generated_pct": 39.76,
+            "frag_sim": 0.2248,
+            "mean_fsp3": 0.37,
+            "mean_qed": 0.556,
+            "mean_sa": 3.297,
+            "medchem_17filter_pass_pct": 45.91,
+            "morgan_fcd": 14.0903,
+            "multi_chiral_ge2_pct": 19.3133,
+            "novelty_vs_715k_pct": 99.8667,
+            "polycyclic_ge3_rings_pct": 70.43,
+            "scaf_sim": 0.0043,
+            "snn": 0.2513,
+            "spiro_or_bridged_pct": 5.8833,
+            "strict_single_pct": 99.7667,
+            "uniqueness_pct": 99.9667,
+            "validity_pct": 99.7667,
+            "w1_sa": 0.814,
+            "display": "GEAM-FGIB (ICML'24 2D Motif-Graph Assembly)"
+          },
+          "digress_2d": {
+            "chiral_generated_pct": 0.0,
+            "frag_sim": 0.405,
+            "mean_fsp3": 0.4387,
+            "mean_qed": 0.4932,
+            "mean_sa": 4.6913,
+            "medchem_17filter_pass_pct": 7.4833,
+            "morgan_fcd": 33.0734,
+            "multi_chiral_ge2_pct": 0.0,
+            "novelty_vs_715k_pct": 96.1667,
+            "polycyclic_ge3_rings_pct": 59.2567,
+            "scaf_sim": 0.0,
+            "snn": 0.1714,
+            "spiro_or_bridged_pct": 62.4933,
+            "strict_single_pct": 4.0,
+            "uniqueness_pct": 98.1667,
+            "validity_pct": 13.6667,
+            "w1_sa": 0.8972,
+            "display": "DiGress (ICLR'23 2D Atom-Level Graph Diffusion)"
+          },
+          "defog_2d": {
+            "chiral_generated_pct": 0.0,
+            "frag_sim": 0.8557,
+            "mean_fsp3": 0.4055,
+            "mean_qed": 0.6097,
+            "mean_sa": 3.95,
+            "medchem_17filter_pass_pct": 31.1267,
+            "morgan_fcd": 11.3019,
+            "multi_chiral_ge2_pct": 0.0,
+            "novelty_vs_715k_pct": 99.0833,
+            "polycyclic_ge3_rings_pct": 69.6367,
+            "scaf_sim": 0.0,
+            "snn": 0.2379,
+            "spiro_or_bridged_pct": 51.2333,
+            "strict_single_pct": 51.2667,
+            "uniqueness_pct": 99.79,
+            "validity_pct": 94.6,
+            "w1_sa": 0.477,
+            "display": "DeFoG (ICML'25 2D Atom-Level Discrete Graph Flow Matching)"
+          },
+          "demodiff_07b": {
+            "chiral_generated_pct": 12.2333,
+            "frag_sim": 0.8255,
+            "mean_fsp3": 0.493,
+            "mean_qed": 0.5116,
+            "mean_sa": 3.2363,
+            "medchem_17filter_pass_pct": 40.96,
+            "morgan_fcd": 23.3022,
+            "multi_chiral_ge2_pct": 7.02,
+            "novelty_vs_715k_pct": 94.28,
+            "polycyclic_ge3_rings_pct": 55.9067,
+            "scaf_sim": 0.0083,
+            "snn": 0.2609,
+            "spiro_or_bridged_pct": 9.24,
+            "strict_single_pct": 4.4167,
+            "uniqueness_pct": 97.6367,
+            "validity_pct": 46.0833,
+            "w1_sa": 0.8859,
+            "display": "DemoDiff-0.7B (739.6M 2D Unported-NPE Graph-DiT)"
+          },
+          "ours_86m": {
+            "chiral_generated_pct": 21.7133,
+            "frag_sim": 0.9699,
+            "mean_fsp3": 0.3253,
+            "mean_qed": 0.6217,
+            "mean_sa": 2.938,
+            "medchem_17filter_pass_pct": 55.9467,
+            "morgan_fcd": 9.9951,
+            "multi_chiral_ge2_pct": 11.5367,
+            "novelty_vs_715k_pct": 95.8133,
+            "polycyclic_ge3_rings_pct": 73.2967,
+            "scaf_sim": 0.0172,
+            "snn": 0.2813,
+            "spiro_or_bridged_pct": 12.3133,
+            "strict_single_pct": 97.9667,
+            "uniqueness_pct": 100.0,
+            "validity_pct": 97.9667,
+            "w1_sa": 1.1771,
+            "display": "我们的方法 (Ours, 86.9M, Ported-NPE + Two-Stage Pointer)"
+          },
+          "ours_86m_fast4x": {
+            "chiral_generated_pct": 24.7267,
+            "frag_sim": 0.9663,
+            "mean_fsp3": 0.325,
+            "mean_qed": 0.6338,
+            "mean_sa": 3.016,
+            "medchem_17filter_pass_pct": 54.2833,
+            "morgan_fcd": 10.1109,
+            "multi_chiral_ge2_pct": 11.0933,
+            "novelty_vs_715k_pct": 97.57,
+            "polycyclic_ge3_rings_pct": 71.5033,
+            "scaf_sim": 0.014,
+            "snn": 0.2756,
+            "spiro_or_bridged_pct": 13.0467,
+            "strict_single_pct": 97.3333,
+            "uniqueness_pct": 100.0,
+            "validity_pct": 97.3333,
+            "w1_sa": 1.0942,
+            "display": "我们的方法-加速采样 (Ours-Fast, k=4/step, ~3 S1 Steps)"
+          }
+        },
+        "digress_train_meta": {
+          "parameters": 7846068,
+          "epochs": 22,
+          "loss_history": [
+            1.6723,
+            1.5185,
+            1.5097,
+            1.5133,
+            1.507,
+            1.499,
+            1.5015,
+            1.5028,
+            1.4998,
+            1.4993,
+            1.4946,
+            1.4958,
+            1.4933,
+            1.4932,
+            1.4864,
+            1.4901,
+            1.4893,
+            1.4923,
+            1.4914,
+            1.4867,
+            1.4862,
+            1.4872
+          ],
+          "train_seconds": 1614.78
+        },
+        "defog_train_meta": {
+          "parameters": 7846068,
+          "epochs": 22,
+          "loss_history": [
+            1.7435,
+            1.5838,
+            1.571,
+            1.5703,
+            1.5615,
+            1.5605,
+            1.5601,
+            1.5562,
+            1.5606,
+            1.5547,
+            1.5541,
+            1.5523,
+            1.5543,
+            1.5555,
+            1.548,
+            1.5513,
+            1.5486,
+            1.5507,
+            1.5492,
+            1.5357,
+            1.5445,
+            1.5484
+          ],
+          "train_seconds": 1613.39
+        }
+      },
+      "A2_complex_np_chiral_core_completion": {
+        "n_complex_np_cores": 90,
+        "models": {
+          "safe_gpt": {
+            "strict_single_pct": 94.49,
+            "any_valid_pct": 100.0,
+            "core_2d_match_of_valid_pct": 95.05,
+            "exact_multichiral_core_retention_of_valid_pct": 95.05,
+            "exact_multichiral_overall_pct": 95.05,
+            "stereo_valid_quality_pct": 64.17
+          },
+          "genmol_v2": {
+            "strict_single_pct": 90.37,
+            "any_valid_pct": 99.91,
+            "core_2d_match_of_valid_pct": 97.31,
+            "exact_multichiral_core_retention_of_valid_pct": 0.0,
+            "exact_multichiral_overall_pct": 0.0,
+            "stereo_valid_quality_pct": 0.0
+          },
+          "demodiff_07b": {
+            "strict_single_pct": 0.46,
+            "any_valid_pct": 41.06,
+            "core_2d_match_of_valid_pct": 0.0,
+            "exact_multichiral_core_retention_of_valid_pct": 0.0,
+            "exact_multichiral_overall_pct": 0.0,
+            "stereo_valid_quality_pct": 0.0
+          },
+          "crem": {
+            "strict_single_pct": 100.0,
+            "any_valid_pct": 100.0,
+            "core_2d_match_of_valid_pct": 100.0,
+            "exact_multichiral_core_retention_of_valid_pct": 98.84,
+            "exact_multichiral_overall_pct": 98.84,
+            "stereo_valid_quality_pct": 60.97
+          },
+          "geam_fgib": {
+            "strict_single_pct": 99.44,
+            "any_valid_pct": 99.44,
+            "core_2d_match_of_valid_pct": 93.3,
+            "exact_multichiral_core_retention_of_valid_pct": 91.95,
+            "exact_multichiral_overall_pct": 91.44,
+            "stereo_valid_quality_pct": 56.76
+          },
+          "ours_86m": {
+            "strict_single_pct": 81.81,
+            "any_valid_pct": 81.81,
+            "core_2d_match_of_valid_pct": 100.0,
+            "exact_multichiral_core_retention_of_valid_pct": 97.74,
+            "exact_multichiral_overall_pct": 79.95,
+            "stereo_valid_quality_pct": 40.69
+          }
+        }
+      }
+    },
+    "suite_b_fragment_constrained_design": {
+      "B1_safe_drugs_5modes": {
+        "safe_gpt": {
+          "linker_design": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 0.333,
+            "uniqueness_pct": 41.154,
+            "anchor_match_pct": 7.538,
+            "chiral_anchor_retention_pct": 50.5,
+            "quality_pct": 15.359,
+            "diversity": 0.651,
+            "distance": 0.715,
+            "validity_std": 0.0,
+            "quality_std": 0.57
+          },
+          "scaffold_morphing": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 0.333,
+            "uniqueness_pct": 41.154,
+            "anchor_match_pct": 7.538,
+            "chiral_anchor_retention_pct": 50.5,
+            "quality_pct": 15.359,
+            "diversity": 0.651,
+            "distance": 0.715,
+            "validity_std": 0.0,
+            "quality_std": 0.57
+          },
+          "motif_extension": {
+            "validity_pct": 98.231,
+            "strict_single_pct": 93.615,
+            "uniqueness_pct": 69.893,
+            "anchor_match_pct": 96.171,
+            "chiral_anchor_retention_pct": 99.5,
+            "quality_pct": 18.949,
+            "diversity": 0.574,
+            "distance": 0.699,
+            "validity_std": 0.063,
+            "quality_std": 0.48
+          },
+          "scaffold_decoration": {
+            "validity_pct": 99.889,
+            "strict_single_pct": 94.639,
+            "uniqueness_pct": 72.053,
+            "anchor_match_pct": 72.35,
+            "chiral_anchor_retention_pct": 64.946,
+            "quality_pct": 3.556,
+            "diversity": 0.56,
+            "distance": 0.615,
+            "validity_std": 0.039,
+            "quality_std": 0.208
+          },
+          "superstructure_generation": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 98.687,
+            "uniqueness_pct": 54.55,
+            "anchor_match_pct": 99.013,
+            "chiral_anchor_retention_pct": 99.867,
+            "quality_pct": 15.479,
+            "diversity": 0.392,
+            "distance": 0.703,
+            "validity_std": 0.0,
+            "quality_std": 0.398
+          }
+        },
+        "genmol_v2": {
+          "linker_design": {
+            "validity_pct": 99.821,
+            "strict_single_pct": 87.308,
+            "uniqueness_pct": 94.886,
+            "anchor_match_pct": 91.394,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 34.615,
+            "diversity": 0.59,
+            "distance": 0.601,
+            "validity_std": 0.096,
+            "quality_std": 0.063
+          },
+          "scaffold_morphing": {
+            "validity_pct": 99.897,
+            "strict_single_pct": 87.026,
+            "uniqueness_pct": 93.843,
+            "anchor_match_pct": 91.041,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 34.308,
+            "diversity": 0.588,
+            "distance": 0.597,
+            "validity_std": 0.036,
+            "quality_std": 1.509
+          },
+          "motif_extension": {
+            "validity_pct": 99.974,
+            "strict_single_pct": 92.205,
+            "uniqueness_pct": 98.462,
+            "anchor_match_pct": 97.41,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 45.513,
+            "diversity": 0.645,
+            "distance": 0.692,
+            "validity_std": 0.036,
+            "quality_std": 1.081
+          },
+          "scaffold_decoration": {
+            "validity_pct": 99.694,
+            "strict_single_pct": 82.306,
+            "uniqueness_pct": 96.019,
+            "anchor_match_pct": 60.709,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 19.75,
+            "diversity": 0.556,
+            "distance": 0.601,
+            "validity_std": 0.142,
+            "quality_std": 0.491
+          },
+          "superstructure_generation": {
+            "validity_pct": 99.837,
+            "strict_single_pct": 89.91,
+            "uniqueness_pct": 96.022,
+            "anchor_match_pct": 97.285,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 22.354,
+            "diversity": 0.473,
+            "distance": 0.691,
+            "validity_std": 0.116,
+            "quality_std": 1.316
+          }
+        },
+        "ours_86m": {
+          "linker_design": {
+            "validity_pct": 90.897,
+            "strict_single_pct": 90.897,
+            "uniqueness_pct": 81.518,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 87.5,
+            "quality_pct": 23.462,
+            "diversity": 0.567,
+            "distance": 0.566,
+            "validity_std": 0.666,
+            "quality_std": 0.724
+          },
+          "scaffold_morphing": {
+            "validity_pct": 90.513,
+            "strict_single_pct": 90.513,
+            "uniqueness_pct": 81.323,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 87.5,
+            "quality_pct": 21.718,
+            "diversity": 0.568,
+            "distance": 0.564,
+            "validity_std": 0.428,
+            "quality_std": 0.254
+          },
+          "motif_extension": {
+            "validity_pct": 89.667,
+            "strict_single_pct": 89.667,
+            "uniqueness_pct": 97.629,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 87.5,
+            "quality_pct": 22.615,
+            "diversity": 0.668,
+            "distance": 0.678,
+            "validity_std": 0.428,
+            "quality_std": 0.628
+          },
+          "scaffold_decoration": {
+            "validity_pct": 86.972,
+            "strict_single_pct": 86.972,
+            "uniqueness_pct": 81.703,
+            "anchor_match_pct": 45.266,
+            "chiral_anchor_retention_pct": 36.775,
+            "quality_pct": 5.056,
+            "diversity": 0.598,
+            "distance": 0.622,
+            "validity_std": 0.991,
+            "quality_std": 0.685
+          },
+          "superstructure_generation": {
+            "validity_pct": 77.579,
+            "strict_single_pct": 77.579,
+            "uniqueness_pct": 90.795,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 100.0,
+            "quality_pct": 10.252,
+            "diversity": 0.472,
+            "distance": 0.72,
+            "validity_std": 0.188,
+            "quality_std": 1.207
+          }
+        },
+        "crem": {
+          "linker_design": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 98.103,
+            "anchor_match_pct": 99.846,
+            "chiral_anchor_retention_pct": 100.0,
+            "quality_pct": 36.744,
+            "diversity": 0.57,
+            "distance": 0.595
+          },
+          "scaffold_morphing": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 97.718,
+            "anchor_match_pct": 99.949,
+            "chiral_anchor_retention_pct": 100.0,
+            "quality_pct": 37.0,
+            "diversity": 0.57,
+            "distance": 0.594
+          },
+          "motif_extension": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 97.692,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 100.0,
+            "quality_pct": 51.103,
+            "diversity": 0.615,
+            "distance": 0.688
+          },
+          "scaffold_decoration": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 99.917,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 36.364,
+            "quality_pct": 1.0,
+            "diversity": 0.668,
+            "distance": 0.662
+          },
+          "superstructure_generation": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 97.593,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 100.0,
+            "quality_pct": 22.267,
+            "diversity": 0.456,
+            "distance": 0.706
+          }
+        },
+        "geam_fgib": {
+          "linker_design": {
+            "validity_pct": 76.795,
+            "strict_single_pct": 76.795,
+            "uniqueness_pct": 84.411,
+            "anchor_match_pct": 35.367,
+            "chiral_anchor_retention_pct": 50.0,
+            "quality_pct": 22.033,
+            "diversity": 0.566,
+            "distance": 0.641
+          },
+          "scaffold_morphing": {
+            "validity_pct": 76.744,
+            "strict_single_pct": 76.744,
+            "uniqueness_pct": 84.268,
+            "anchor_match_pct": 35.636,
+            "chiral_anchor_retention_pct": 50.0,
+            "quality_pct": 21.6,
+            "diversity": 0.569,
+            "distance": 0.644
+          },
+          "motif_extension": {
+            "validity_pct": 99.538,
+            "strict_single_pct": 99.538,
+            "uniqueness_pct": 93.405,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 100.0,
+            "quality_pct": 38.487,
+            "diversity": 0.634,
+            "distance": 0.694
+          },
+          "scaffold_decoration": {
+            "validity_pct": 96.389,
+            "strict_single_pct": 96.389,
+            "uniqueness_pct": 99.248,
+            "anchor_match_pct": 23.107,
+            "chiral_anchor_retention_pct": 9.003,
+            "quality_pct": 6.778,
+            "diversity": 0.642,
+            "distance": 0.676
+          },
+          "superstructure_generation": {
+            "validity_pct": 99.918,
+            "strict_single_pct": 99.918,
+            "uniqueness_pct": 92.96,
+            "anchor_match_pct": 100.0,
+            "chiral_anchor_retention_pct": 100.0,
+            "quality_pct": 20.521,
+            "diversity": 0.471,
+            "distance": 0.711
+          }
+        },
+        "graphga_constrained": {
+          "linker_design": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 76.436,
+            "anchor_match_pct": 43.538,
+            "chiral_anchor_retention_pct": 71.083,
+            "quality_pct": 7.744,
+            "diversity": 0.635,
+            "distance": 0.532
+          },
+          "scaffold_morphing": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 77.205,
+            "anchor_match_pct": 44.846,
+            "chiral_anchor_retention_pct": 76.167,
+            "quality_pct": 7.359,
+            "diversity": 0.623,
+            "distance": 0.524
+          },
+          "motif_extension": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 74.564,
+            "anchor_match_pct": 70.385,
+            "chiral_anchor_retention_pct": 88.833,
+            "quality_pct": 10.308,
+            "diversity": 0.657,
+            "distance": 0.569
+          },
+          "scaffold_decoration": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 79.333,
+            "anchor_match_pct": 40.222,
+            "chiral_anchor_retention_pct": 41.515,
+            "quality_pct": 5.694,
+            "diversity": 0.581,
+            "distance": 0.46
+          },
+          "superstructure_generation": {
+            "validity_pct": 100.0,
+            "strict_single_pct": 100.0,
+            "uniqueness_pct": 77.258,
+            "anchor_match_pct": 20.616,
+            "chiral_anchor_retention_pct": 33.0,
+            "quality_pct": 11.803,
+            "diversity": 0.66,
+            "distance": 0.525
+          }
+        },
+        "demodiff_07b": {
+          "linker_design": {
+            "validity_pct": 47.564,
+            "strict_single_pct": 3.013,
+            "uniqueness_pct": 97.698,
+            "anchor_match_pct": 0.802,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 12.885,
+            "diversity": 0.86,
+            "distance": 0.886
+          },
+          "scaffold_morphing": {
+            "validity_pct": 48.077,
+            "strict_single_pct": 3.141,
+            "uniqueness_pct": 97.571,
+            "anchor_match_pct": 0.0,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 13.013,
+            "diversity": 0.844,
+            "distance": 0.886
+          },
+          "motif_extension": {
+            "validity_pct": 58.59,
+            "strict_single_pct": 7.821,
+            "uniqueness_pct": 97.966,
+            "anchor_match_pct": 5.679,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 16.282,
+            "diversity": 0.863,
+            "distance": 0.895
+          },
+          "scaffold_decoration": {
+            "validity_pct": 47.917,
+            "strict_single_pct": 3.958,
+            "uniqueness_pct": 94.994,
+            "anchor_match_pct": 0.0,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 12.639,
+            "diversity": 0.822,
+            "distance": 0.87
+          },
+          "superstructure_generation": {
+            "validity_pct": 44.113,
+            "strict_single_pct": 2.823,
+            "uniqueness_pct": 95.657,
+            "anchor_match_pct": 1.671,
+            "chiral_anchor_retention_pct": 0.0,
+            "quality_pct": 12.228,
+            "diversity": 0.805,
+            "distance": 0.863
+          }
+        }
+      },
+      "B2_multipharmacophore_k123_and_swap": {
+        "n_items": 180,
+        "models": {
+          "safe_gpt": {
+            "k=1": {
+              "strict_single_pct": 94.44,
+              "co_retention_of_strict_pct": 88.82,
+              "co_retention_overall_pct": 83.89
+            },
+            "k=2": {
+              "strict_single_pct": 0.56,
+              "co_retention_of_strict_pct": 100.0,
+              "co_retention_overall_pct": 0.56
+            },
+            "k=3": {
+              "strict_single_pct": 0.0,
+              "co_retention_of_strict_pct": 0.0,
+              "co_retention_overall_pct": 0.0
+            },
+            "order_swap_k2": {
+              "ab_retention_pct": 0.0,
+              "ba_retention_pct": 2.0,
+              "abs_gap_pct": 2.0
+            }
+          },
+          "genmol_v2": {
+            "k=1": {
+              "strict_single_pct": 88.89,
+              "co_retention_of_strict_pct": 88.12,
+              "co_retention_overall_pct": 78.33
+            },
+            "k=2": {
+              "strict_single_pct": 87.78,
+              "co_retention_of_strict_pct": 79.11,
+              "co_retention_overall_pct": 69.44
+            },
+            "k=3": {
+              "strict_single_pct": 62.78,
+              "co_retention_of_strict_pct": 70.8,
+              "co_retention_overall_pct": 44.44
+            },
+            "order_swap_k2": {
+              "ab_retention_pct": 62.67,
+              "ba_retention_pct": 62.33,
+              "abs_gap_pct": 11.67
+            }
+          },
+          "demodiff_07b": {
+            "k=1": {
+              "strict_single_pct": 7.22,
+              "co_retention_of_strict_pct": 92.31,
+              "co_retention_overall_pct": 6.67
+            },
+            "k=2": {
+              "strict_single_pct": 3.33,
+              "co_retention_of_strict_pct": 83.33,
+              "co_retention_overall_pct": 2.78
+            },
+            "k=3": {
+              "strict_single_pct": 1.11,
+              "co_retention_of_strict_pct": 100.0,
+              "co_retention_overall_pct": 1.11
+            },
+            "order_swap_k2": {
+              "ab_retention_pct": 2.0,
+              "ba_retention_pct": 3.33,
+              "abs_gap_pct": 4.0
+            }
+          },
+          "crem": {
+            "k=1": {
+              "strict_single_pct": 99.44,
+              "co_retention_of_strict_pct": 88.27,
+              "co_retention_overall_pct": 87.78
+            },
+            "k=2": {
+              "strict_single_pct": 99.44,
+              "co_retention_of_strict_pct": 78.77,
+              "co_retention_overall_pct": 78.33
+            },
+            "k=3": {
+              "strict_single_pct": 84.44,
+              "co_retention_of_strict_pct": 69.08,
+              "co_retention_overall_pct": 58.33
+            },
+            "order_swap_k2": {
+              "ab_retention_pct": 72.0,
+              "ba_retention_pct": 72.0,
+              "abs_gap_pct": 0.0
+            }
+          },
+          "geam_fgib": {
+            "k=1": {
+              "strict_single_pct": 97.78,
+              "co_retention_of_strict_pct": 90.34,
+              "co_retention_overall_pct": 88.33
+            },
+            "k=2": {
+              "strict_single_pct": 68.89,
+              "co_retention_of_strict_pct": 87.9,
+              "co_retention_overall_pct": 60.56
+            },
+            "k=3": {
+              "strict_single_pct": 40.0,
+              "co_retention_of_strict_pct": 83.33,
+              "co_retention_overall_pct": 33.33
+            },
+            "order_swap_k2": {
+              "ab_retention_pct": 56.33,
+              "ba_retention_pct": 50.67,
+              "abs_gap_pct": 36.33
+            }
+          },
+          "ours_86m": {
+            "k=1": {
+              "strict_single_pct": 97.22,
+              "co_retention_of_strict_pct": 88.0,
+              "co_retention_overall_pct": 85.56
+            },
+            "k=2": {
+              "strict_single_pct": 96.11,
+              "co_retention_of_strict_pct": 79.19,
+              "co_retention_overall_pct": 76.11
+            },
+            "k=3": {
+              "strict_single_pct": 93.33,
+              "co_retention_of_strict_pct": 68.45,
+              "co_retention_overall_pct": 63.89
+            },
+            "order_swap_k2": {
+              "ab_retention_pct": 69.67,
+              "ba_retention_pct": 69.0,
+              "abs_gap_pct": 2.0
+            }
+          }
+        }
+      }
+    },
+    "suite_c_stereochemistry_and_chiral_3d_docking": {
+      "C1_multichiral_drug_isomer_opt": {
+        "mestranol_5chiral": {
+          "display": "Mestranol (5 Stereocenters, 32 Isomers)",
+          "n_target_centers": 5,
+          "models": {
+            "ours_86m": {
+              "top1_stereo_mpo": 0.5632,
+              "top10_stereo_mpo": 0.4988,
+              "top10_chiral_sim": 0.4562,
+              "top10_mean_stereocenters": 3.8667,
+              "top20_full_chiral_count_match_pct": 16.6667,
+              "strict_single_pct": 93.5417,
+              "top10_stereo_mpo_std": 0.006
+            },
+            "safe_gpt": {
+              "top1_stereo_mpo": 0.6015,
+              "top10_stereo_mpo": 0.5481,
+              "top10_chiral_sim": 0.4743,
+              "top10_mean_stereocenters": 5.1,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 80.3906,
+              "top10_stereo_mpo_std": 0.0122
+            },
+            "genmol_v2": {
+              "top1_stereo_mpo": 0.3431,
+              "top10_stereo_mpo": 0.3326,
+              "top10_chiral_sim": 0.2506,
+              "top10_mean_stereocenters": 0.2,
+              "top20_full_chiral_count_match_pct": 0.0,
+              "strict_single_pct": 41.901,
+              "top10_stereo_mpo_std": 0.0019
+            },
+            "demodiff_07b": {
+              "top1_stereo_mpo": 0.4109,
+              "top10_stereo_mpo": 0.3044,
+              "top10_chiral_sim": 0.2617,
+              "top10_mean_stereocenters": 3.8333,
+              "top20_full_chiral_count_match_pct": 3.3333,
+              "strict_single_pct": 2.1094,
+              "top10_stereo_mpo_std": 0.0125
+            },
+            "reinvent4": {
+              "top1_stereo_mpo": 0.534,
+              "top10_stereo_mpo": 0.5188,
+              "top10_chiral_sim": 0.4426,
+              "top10_mean_stereocenters": 5.0,
+              "top20_full_chiral_count_match_pct": 96.6667,
+              "strict_single_pct": 89.8438,
+              "top10_stereo_mpo_std": 0.0056
+            },
+            "lstm_hc": {
+              "top1_stereo_mpo": 0.5917,
+              "top10_stereo_mpo": 0.5738,
+              "top10_chiral_sim": 0.5229,
+              "top10_mean_stereocenters": 5.0,
+              "top20_full_chiral_count_match_pct": 96.6667,
+              "strict_single_pct": 94.5833,
+              "top10_stereo_mpo_std": 0.0497
+            },
+            "geam": {
+              "top1_stereo_mpo": 0.6427,
+              "top10_stereo_mpo": 0.6148,
+              "top10_chiral_sim": 0.5726,
+              "top10_mean_stereocenters": 5.0,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 84.8698,
+              "top10_stereo_mpo_std": 0.0094
+            },
+            "janus": {
+              "top1_stereo_mpo": 0.6531,
+              "top10_stereo_mpo": 0.5943,
+              "top10_chiral_sim": 0.5766,
+              "top10_mean_stereocenters": 4.6667,
+              "top20_full_chiral_count_match_pct": 56.6667,
+              "strict_single_pct": 100.0,
+              "top10_stereo_mpo_std": 0.035
+            },
+            "graphga": {
+              "top1_stereo_mpo": 0.6805,
+              "top10_stereo_mpo": 0.6542,
+              "top10_chiral_sim": 0.6385,
+              "top10_mean_stereocenters": 5.1,
+              "top20_full_chiral_count_match_pct": 93.3333,
+              "strict_single_pct": 78.776,
+              "top10_stereo_mpo_std": 0.0352
+            }
+          }
+        },
+        "oseltamivir_3chiral": {
+          "display": "Oseltamivir / Tamiflu (3 Ring Stereocenters, 8 Isomers)",
+          "n_target_centers": 3,
+          "models": {
+            "ours_86m": {
+              "top1_stereo_mpo": 0.7331,
+              "top10_stereo_mpo": 0.6641,
+              "top10_chiral_sim": 0.689,
+              "top10_mean_stereocenters": 3.0,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 99.5573,
+              "top10_stereo_mpo_std": 0.0142
+            },
+            "safe_gpt": {
+              "top1_stereo_mpo": 0.7364,
+              "top10_stereo_mpo": 0.6953,
+              "top10_chiral_sim": 0.7245,
+              "top10_mean_stereocenters": 3.0,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 47.7604,
+              "top10_stereo_mpo_std": 0.0152
+            },
+            "genmol_v2": {
+              "top1_stereo_mpo": 0.3516,
+              "top10_stereo_mpo": 0.3282,
+              "top10_chiral_sim": 0.236,
+              "top10_mean_stereocenters": 0.2333,
+              "top20_full_chiral_count_match_pct": 0.0,
+              "strict_single_pct": 19.8958,
+              "top10_stereo_mpo_std": 0.0008
+            },
+            "demodiff_07b": {
+              "top1_stereo_mpo": 0.3301,
+              "top10_stereo_mpo": 0.2658,
+              "top10_chiral_sim": 0.2828,
+              "top10_mean_stereocenters": 2.1667,
+              "top20_full_chiral_count_match_pct": 20.0,
+              "strict_single_pct": 3.5677,
+              "top10_stereo_mpo_std": 0.0114
+            },
+            "reinvent4": {
+              "top1_stereo_mpo": 0.7293,
+              "top10_stereo_mpo": 0.5948,
+              "top10_chiral_sim": 0.584,
+              "top10_mean_stereocenters": 3.1,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 93.8802,
+              "top10_stereo_mpo_std": 0.0059
+            },
+            "lstm_hc": {
+              "top1_stereo_mpo": 0.674,
+              "top10_stereo_mpo": 0.6408,
+              "top10_chiral_sim": 0.6457,
+              "top10_mean_stereocenters": 3.0,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 96.5104,
+              "top10_stereo_mpo_std": 0.0544
+            },
+            "geam": {
+              "top1_stereo_mpo": 0.7635,
+              "top10_stereo_mpo": 0.7198,
+              "top10_chiral_sim": 0.7547,
+              "top10_mean_stereocenters": 3.0,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 73.1771,
+              "top10_stereo_mpo_std": 0.0092
+            },
+            "janus": {
+              "top1_stereo_mpo": 0.8064,
+              "top10_stereo_mpo": 0.7327,
+              "top10_chiral_sim": 0.7728,
+              "top10_mean_stereocenters": 3.0,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 99.9219,
+              "top10_stereo_mpo_std": 0.0322
+            },
+            "graphga": {
+              "top1_stereo_mpo": 0.7717,
+              "top10_stereo_mpo": 0.7252,
+              "top10_chiral_sim": 0.7645,
+              "top10_mean_stereocenters": 3.0,
+              "top20_full_chiral_count_match_pct": 100.0,
+              "strict_single_pct": 74.1927,
+              "top10_stereo_mpo_std": 0.0077
+            }
+          }
+        },
+        "tofacitinib_2chiral": {
+          "display": "(3R,4R)-Tofacitinib (2 cis-Ring Stereocenters, 4 Isomers)",
+          "n_target_centers": 2,
+          "models": {
+            "ours_86m": {
+              "top1_stereo_mpo": 0.5748,
+              "top10_stereo_mpo": 0.5324,
+              "top10_chiral_sim": 0.4792,
+              "top10_mean_stereocenters": 1.7667,
+              "top20_full_chiral_count_match_pct": 58.3333,
+              "strict_single_pct": 98.125,
+              "top10_stereo_mpo_std": 0.0442
+            },
+            "safe_gpt": {
+              "top1_stereo_mpo": 0.4701,
+              "top10_stereo_mpo": 0.4566,
+              "top10_chiral_sim": 0.3556,
+              "top10_mean_stereocenters": 1.5333,
+              "top20_full_chiral_count_match_pct": 58.3333,
+              "strict_single_pct": 64.8958,
+              "top10_stereo_mpo_std": 0.0129
+            },
+            "genmol_v2": {
+              "top1_stereo_mpo": 0.5086,
+              "top10_stereo_mpo": 0.4714,
+              "top10_chiral_sim": 0.404,
+              "top10_mean_stereocenters": 1.4333,
+              "top20_full_chiral_count_match_pct": 31.6667,
+              "strict_single_pct": 64.2708,
+              "top10_stereo_mpo_std": 0.0303
+            },
+            "demodiff_07b": {
+              "top1_stereo_mpo": 0.3053,
+              "top10_stereo_mpo": 0.2516,
+              "top10_chiral_sim": 0.1604,
+              "top10_mean_stereocenters": 0.2333,
+              "top20_full_chiral_count_match_pct": 6.6667,
+              "strict_single_pct": 3.5677,
+              "top10_stereo_mpo_std": 0.0102
+            },
+            "reinvent4": {
+              "top1_stereo_mpo": 0.4288,
+              "top10_stereo_mpo": 0.4136,
+              "top10_chiral_sim": 0.2511,
+              "top10_mean_stereocenters": 2.1667,
+              "top20_full_chiral_count_match_pct": 98.3333,
+              "strict_single_pct": 92.6302,
+              "top10_stereo_mpo_std": 0.0079
+            },
+            "lstm_hc": {
+              "top1_stereo_mpo": 0.484,
+              "top10_stereo_mpo": 0.4719,
+              "top10_chiral_sim": 0.3617,
+              "top10_mean_stereocenters": 2.1333,
+              "top20_full_chiral_count_match_pct": 85.0,
+              "strict_single_pct": 96.3802,
+              "top10_stereo_mpo_std": 0.0217
+            },
+            "geam": {
+              "top1_stereo_mpo": 0.4362,
+              "top10_stereo_mpo": 0.4078,
+              "top10_chiral_sim": 0.3357,
+              "top10_mean_stereocenters": 1.0,
+              "top20_full_chiral_count_match_pct": 21.6667,
+              "strict_single_pct": 87.1354,
+              "top10_stereo_mpo_std": 0.0097
+            },
+            "janus": {
+              "top1_stereo_mpo": 0.4186,
+              "top10_stereo_mpo": 0.4101,
+              "top10_chiral_sim": 0.3002,
+              "top10_mean_stereocenters": 1.5667,
+              "top20_full_chiral_count_match_pct": 75.0,
+              "strict_single_pct": 99.8438,
+              "top10_stereo_mpo_std": 0.0172
+            },
+            "graphga": {
+              "top1_stereo_mpo": 0.5556,
+              "top10_stereo_mpo": 0.4963,
+              "top10_chiral_sim": 0.4333,
+              "top10_mean_stereocenters": 1.8667,
+              "top20_full_chiral_count_match_pct": 70.0,
+              "strict_single_pct": 68.3073,
+              "top10_stereo_mpo_std": 0.0202
+            }
+          }
+        }
+      },
+      "C2_chiral_3d_pocket_lead_opt": {
+        "5ht1b_chiral_bicyclic": {
+          "target": "5ht1b",
+          "drug_label": "5-HT1B Active Chiral Lead (actives.csv #2)",
+          "start_smiles": "C1=CC2=NC=C(CCCN3CC[NH+](CCc4ccccc4)CC3)[C@H]2C=C1n1cnnc1",
+          "start_ds": 6.2,
+          "chiral_core_ported": "C1=CC2=NC=C([1*])[C@H]2C=C1[2*]",
+          "models": {
+            "ours_86m": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 4.767,
+              "mean_best_stereo_valid_ds": 10.967,
+              "mean_unique_stereo_valid_leads": 40.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 88.83,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.0,
+                  "stereo_valid_delta_ds_gain": 4.8,
+                  "num_unique_stereo_valid_leads": 46,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.0,
+                  "num_unique_naive_2d_leads": 46,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 107,
+                  "strict_single_pct": 89.67,
+                  "wall_seconds": 72.59
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.0,
+                  "stereo_valid_delta_ds_gain": 4.8,
+                  "num_unique_stereo_valid_leads": 34,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.0,
+                  "num_unique_naive_2d_leads": 34,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 81,
+                  "strict_single_pct": 86.33,
+                  "wall_seconds": 64.13
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.9,
+                  "stereo_valid_delta_ds_gain": 4.7,
+                  "num_unique_stereo_valid_leads": 41,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.9,
+                  "num_unique_naive_2d_leads": 41,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 81,
+                  "strict_single_pct": 90.5,
+                  "wall_seconds": 66.37
+                }
+              }
+            },
+            "safe_gpt": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 4.633,
+              "mean_best_stereo_valid_ds": 10.833,
+              "mean_unique_stereo_valid_leads": 40.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 1.24,
+              "strict_single_pct": 82.94,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.9,
+                  "stereo_valid_delta_ds_gain": 4.7,
+                  "num_unique_stereo_valid_leads": 55,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.9,
+                  "num_unique_naive_2d_leads": 55,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 262,
+                  "strict_single_pct": 77.5,
+                  "wall_seconds": 75.34
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.8,
+                  "stereo_valid_delta_ds_gain": 4.6,
+                  "num_unique_stereo_valid_leads": 21,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.8,
+                  "num_unique_naive_2d_leads": 25,
+                  "stereocenter_corruption_among_sim04_pct": 3.73,
+                  "n_sim04_analogs": 241,
+                  "strict_single_pct": 88.83,
+                  "wall_seconds": 82.57
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.8,
+                  "stereo_valid_delta_ds_gain": 4.6,
+                  "num_unique_stereo_valid_leads": 45,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.8,
+                  "num_unique_naive_2d_leads": 45,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 289,
+                  "strict_single_pct": 82.5,
+                  "wall_seconds": 91.31
+                }
+              }
+            },
+            "genmol_v2": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 100.0,
+              "strict_single_pct": 72.66,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.0,
+                  "num_unique_naive_2d_leads": 31,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 231,
+                  "strict_single_pct": 75.83,
+                  "wall_seconds": 95.96
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 12.0,
+                  "num_unique_naive_2d_leads": 47,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 239,
+                  "strict_single_pct": 72.83,
+                  "wall_seconds": 95.91
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.1,
+                  "num_unique_naive_2d_leads": 38,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 235,
+                  "strict_single_pct": 69.33,
+                  "wall_seconds": 100.47
+                }
+              }
+            },
+            "demodiff_07b": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 0.06,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 0.0,
+                  "wall_seconds": 36.33
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 0.0,
+                  "wall_seconds": 34.55
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 0.17,
+                  "wall_seconds": 36.25
+                }
+              }
+            },
+            "reinvent4": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 92.33,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 91.5,
+                  "wall_seconds": 2.21
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 93.17,
+                  "wall_seconds": 2.13
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 1,
+                  "strict_single_pct": 92.33,
+                  "wall_seconds": 8.27
+                }
+              }
+            },
+            "lstm_hc": {
+              "stereo_valid_success_rate_pct": 33.33,
+              "mean_stereo_valid_delta_ds_gain": 1.333,
+              "mean_best_stereo_valid_ds": 3.4,
+              "mean_unique_stereo_valid_leads": 2.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 29.82,
+              "strict_single_pct": 91.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.4,
+                  "num_unique_naive_2d_leads": 2,
+                  "stereocenter_corruption_among_sim04_pct": 17.98,
+                  "n_sim04_analogs": 178,
+                  "strict_single_pct": 93.33,
+                  "wall_seconds": 38.88
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.2,
+                  "stereo_valid_delta_ds_gain": 4.0,
+                  "num_unique_stereo_valid_leads": 6,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.2,
+                  "num_unique_naive_2d_leads": 6,
+                  "stereocenter_corruption_among_sim04_pct": 2.49,
+                  "n_sim04_analogs": 241,
+                  "strict_single_pct": 91.33,
+                  "wall_seconds": 50.99
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.4,
+                  "num_unique_naive_2d_leads": 5,
+                  "stereocenter_corruption_among_sim04_pct": 69.0,
+                  "n_sim04_analogs": 100,
+                  "strict_single_pct": 88.33,
+                  "wall_seconds": 43.12
+                }
+              }
+            },
+            "geam": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 4.1,
+              "mean_best_stereo_valid_ds": 10.3,
+              "mean_unique_stereo_valid_leads": 16.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 16.08,
+              "strict_single_pct": 84.67,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.3,
+                  "stereo_valid_delta_ds_gain": 4.1,
+                  "num_unique_stereo_valid_leads": 13,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.3,
+                  "num_unique_naive_2d_leads": 21,
+                  "stereocenter_corruption_among_sim04_pct": 14.03,
+                  "n_sim04_analogs": 335,
+                  "strict_single_pct": 88.33,
+                  "wall_seconds": 68.41
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.3,
+                  "stereo_valid_delta_ds_gain": 4.1,
+                  "num_unique_stereo_valid_leads": 22,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.3,
+                  "num_unique_naive_2d_leads": 44,
+                  "stereocenter_corruption_among_sim04_pct": 17.23,
+                  "n_sim04_analogs": 325,
+                  "strict_single_pct": 80.17,
+                  "wall_seconds": 82.95
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.3,
+                  "stereo_valid_delta_ds_gain": 4.1,
+                  "num_unique_stereo_valid_leads": 13,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.3,
+                  "num_unique_naive_2d_leads": 34,
+                  "stereocenter_corruption_among_sim04_pct": 16.97,
+                  "n_sim04_analogs": 330,
+                  "strict_single_pct": 85.5,
+                  "wall_seconds": 76.03
+                }
+              }
+            },
+            "janus": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 3.767,
+              "mean_best_stereo_valid_ds": 9.967,
+              "mean_unique_stereo_valid_leads": 9.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 9.23,
+              "strict_single_pct": 100.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.4,
+                  "stereo_valid_delta_ds_gain": 3.2,
+                  "num_unique_stereo_valid_leads": 15,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.4,
+                  "num_unique_naive_2d_leads": 18,
+                  "stereocenter_corruption_among_sim04_pct": 10.21,
+                  "n_sim04_analogs": 235,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 107.36
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.5,
+                  "stereo_valid_delta_ds_gain": 4.3,
+                  "num_unique_stereo_valid_leads": 7,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.5,
+                  "num_unique_naive_2d_leads": 7,
+                  "stereocenter_corruption_among_sim04_pct": 4.55,
+                  "n_sim04_analogs": 220,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 103.9
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.0,
+                  "stereo_valid_delta_ds_gain": 3.8,
+                  "num_unique_stereo_valid_leads": 6,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.0,
+                  "num_unique_naive_2d_leads": 6,
+                  "stereocenter_corruption_among_sim04_pct": 12.93,
+                  "n_sim04_analogs": 263,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 112.03
+                }
+              }
+            },
+            "graphga": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 4.167,
+              "mean_best_stereo_valid_ds": 10.367,
+              "mean_unique_stereo_valid_leads": 15.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 13.83,
+              "strict_single_pct": 73.44,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.9,
+                  "stereo_valid_delta_ds_gain": 4.7,
+                  "num_unique_stereo_valid_leads": 17,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.9,
+                  "num_unique_naive_2d_leads": 29,
+                  "stereocenter_corruption_among_sim04_pct": 12.01,
+                  "n_sim04_analogs": 283,
+                  "strict_single_pct": 72.33,
+                  "wall_seconds": 70.46
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.3,
+                  "stereo_valid_delta_ds_gain": 4.1,
+                  "num_unique_stereo_valid_leads": 13,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.3,
+                  "num_unique_naive_2d_leads": 20,
+                  "stereocenter_corruption_among_sim04_pct": 17.59,
+                  "n_sim04_analogs": 290,
+                  "strict_single_pct": 75.0,
+                  "wall_seconds": 78.89
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.9,
+                  "stereo_valid_delta_ds_gain": 3.7,
+                  "num_unique_stereo_valid_leads": 15,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.9,
+                  "num_unique_naive_2d_leads": 22,
+                  "stereocenter_corruption_among_sim04_pct": 11.89,
+                  "n_sim04_analogs": 286,
+                  "strict_single_pct": 73.0,
+                  "wall_seconds": 62.24
+                }
+              }
+            }
+          }
+        },
+        "fa7_chiral_tripeptide": {
+          "target": "fa7",
+          "drug_label": "Factor VIIa 3-Chiral-Center Lead (actives.csv #1)",
+          "start_smiles": "NC(N)=NCCC[C@@H](CCl)NC(=O)[C@@H]1CCCN1C(=O)[C@H](N)Cc1ccccc1",
+          "start_ds": 7.2,
+          "chiral_core_ported": "[1*]C(=O)N1CCC[C@H]1C(=O)N[C@H]([2*])[3*]",
+          "models": {
+            "ours_86m": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 0.767,
+              "mean_best_stereo_valid_ds": 7.967,
+              "mean_unique_stereo_valid_leads": 6.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 62.86,
+              "strict_single_pct": 91.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 7.6,
+                  "stereo_valid_delta_ds_gain": 0.4,
+                  "num_unique_stereo_valid_leads": 5,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.1,
+                  "num_unique_naive_2d_leads": 15,
+                  "stereocenter_corruption_among_sim04_pct": 64.57,
+                  "n_sim04_analogs": 175,
+                  "strict_single_pct": 90.5,
+                  "wall_seconds": 82.61
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.2,
+                  "stereo_valid_delta_ds_gain": 1.0,
+                  "num_unique_stereo_valid_leads": 4,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.2,
+                  "num_unique_naive_2d_leads": 15,
+                  "stereocenter_corruption_among_sim04_pct": 61.93,
+                  "n_sim04_analogs": 176,
+                  "strict_single_pct": 90.67,
+                  "wall_seconds": 56.92
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.1,
+                  "stereo_valid_delta_ds_gain": 0.9,
+                  "num_unique_stereo_valid_leads": 10,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.3,
+                  "num_unique_naive_2d_leads": 19,
+                  "stereocenter_corruption_among_sim04_pct": 62.07,
+                  "n_sim04_analogs": 174,
+                  "strict_single_pct": 91.83,
+                  "wall_seconds": 70.66
+                }
+              }
+            },
+            "safe_gpt": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.167,
+              "mean_best_stereo_valid_ds": 4.967,
+              "mean_unique_stereo_valid_leads": 1.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 50.9,
+              "strict_single_pct": 44.55,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 7.6,
+                  "num_unique_naive_2d_leads": 1,
+                  "stereocenter_corruption_among_sim04_pct": 70.59,
+                  "n_sim04_analogs": 51,
+                  "strict_single_pct": 46.83,
+                  "wall_seconds": 39.27
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 7.4,
+                  "stereo_valid_delta_ds_gain": 0.2,
+                  "num_unique_stereo_valid_leads": 1,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 7.8,
+                  "num_unique_naive_2d_leads": 5,
+                  "stereocenter_corruption_among_sim04_pct": 73.42,
+                  "n_sim04_analogs": 79,
+                  "strict_single_pct": 39.33,
+                  "wall_seconds": 41.26
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 7.5,
+                  "stereo_valid_delta_ds_gain": 0.3,
+                  "num_unique_stereo_valid_leads": 2,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 7.5,
+                  "num_unique_naive_2d_leads": 2,
+                  "stereocenter_corruption_among_sim04_pct": 8.7,
+                  "n_sim04_analogs": 46,
+                  "strict_single_pct": 47.5,
+                  "wall_seconds": 27.58
+                }
+              }
+            },
+            "genmol_v2": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 100.0,
+              "strict_single_pct": 60.45,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.4,
+                  "num_unique_naive_2d_leads": 22,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 60,
+                  "strict_single_pct": 68.17,
+                  "wall_seconds": 70.22
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.0,
+                  "num_unique_naive_2d_leads": 2,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 20,
+                  "strict_single_pct": 65.0,
+                  "wall_seconds": 46.62
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 7.9,
+                  "num_unique_naive_2d_leads": 7,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 73,
+                  "strict_single_pct": 48.17,
+                  "wall_seconds": 54.72
+                }
+              }
+            },
+            "demodiff_07b": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 2.83,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 3.33,
+                  "wall_seconds": 39.1
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 2.5,
+                  "wall_seconds": 42.37
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 2.67,
+                  "wall_seconds": 37.51
+                }
+              }
+            },
+            "reinvent4": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 33.33,
+              "strict_single_pct": 93.61,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 1,
+                  "strict_single_pct": 92.0,
+                  "wall_seconds": 5.32
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 94.33,
+                  "wall_seconds": 2.16
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 94.5,
+                  "wall_seconds": 3.94
+                }
+              }
+            },
+            "lstm_hc": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.6,
+              "mean_best_stereo_valid_ds": 5.4,
+              "mean_unique_stereo_valid_leads": 10.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 30.08,
+              "strict_single_pct": 95.17,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 7.8,
+                  "stereo_valid_delta_ds_gain": 0.6,
+                  "num_unique_stereo_valid_leads": 19,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 7.9,
+                  "num_unique_naive_2d_leads": 29,
+                  "stereocenter_corruption_among_sim04_pct": 18.09,
+                  "n_sim04_analogs": 282,
+                  "strict_single_pct": 95.17,
+                  "wall_seconds": 41.48
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.4,
+                  "num_unique_naive_2d_leads": 9,
+                  "stereocenter_corruption_among_sim04_pct": 33.91,
+                  "n_sim04_analogs": 289,
+                  "strict_single_pct": 95.33,
+                  "wall_seconds": 29.98
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.4,
+                  "stereo_valid_delta_ds_gain": 1.2,
+                  "num_unique_stereo_valid_leads": 13,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.8,
+                  "num_unique_naive_2d_leads": 27,
+                  "stereocenter_corruption_among_sim04_pct": 38.25,
+                  "n_sim04_analogs": 285,
+                  "strict_single_pct": 95.0,
+                  "wall_seconds": 48.5
+                }
+              }
+            },
+            "geam": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 1.0,
+              "mean_best_stereo_valid_ds": 8.2,
+              "mean_unique_stereo_valid_leads": 5.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 29.96,
+              "strict_single_pct": 87.33,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 7.9,
+                  "stereo_valid_delta_ds_gain": 0.7,
+                  "num_unique_stereo_valid_leads": 4,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.3,
+                  "num_unique_naive_2d_leads": 25,
+                  "stereocenter_corruption_among_sim04_pct": 27.34,
+                  "n_sim04_analogs": 406,
+                  "strict_single_pct": 86.67,
+                  "wall_seconds": 56.69
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.7,
+                  "stereo_valid_delta_ds_gain": 1.5,
+                  "num_unique_stereo_valid_leads": 8,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.8,
+                  "num_unique_naive_2d_leads": 25,
+                  "stereocenter_corruption_among_sim04_pct": 31.57,
+                  "n_sim04_analogs": 396,
+                  "strict_single_pct": 86.0,
+                  "wall_seconds": 48.59
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.0,
+                  "stereo_valid_delta_ds_gain": 0.8,
+                  "num_unique_stereo_valid_leads": 3,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.1,
+                  "num_unique_naive_2d_leads": 24,
+                  "stereocenter_corruption_among_sim04_pct": 30.98,
+                  "n_sim04_analogs": 397,
+                  "strict_single_pct": 89.33,
+                  "wall_seconds": 57.77
+                }
+              }
+            },
+            "janus": {
+              "stereo_valid_success_rate_pct": 33.33,
+              "mean_stereo_valid_delta_ds_gain": 0.267,
+              "mean_best_stereo_valid_ds": 2.667,
+              "mean_unique_stereo_valid_leads": 3.67,
+              "naive_2d_success_rate_pct": 66.67,
+              "stereocenter_corruption_pct": 53.13,
+              "strict_single_pct": 100.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.0,
+                  "stereo_valid_delta_ds_gain": 0.8,
+                  "num_unique_stereo_valid_leads": 11,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.1,
+                  "num_unique_naive_2d_leads": 16,
+                  "stereocenter_corruption_among_sim04_pct": 53.95,
+                  "n_sim04_analogs": 304,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 90.91
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 43.9,
+                  "n_sim04_analogs": 164,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 69.55
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 7.9,
+                  "num_unique_naive_2d_leads": 7,
+                  "stereocenter_corruption_among_sim04_pct": 61.54,
+                  "n_sim04_analogs": 182,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 79.74
+                }
+              }
+            },
+            "graphga": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 0.933,
+              "mean_best_stereo_valid_ds": 8.133,
+              "mean_unique_stereo_valid_leads": 8.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 22.45,
+              "strict_single_pct": 71.17,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 7.9,
+                  "stereo_valid_delta_ds_gain": 0.7,
+                  "num_unique_stereo_valid_leads": 7,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 7.9,
+                  "num_unique_naive_2d_leads": 8,
+                  "stereocenter_corruption_among_sim04_pct": 25.44,
+                  "n_sim04_analogs": 283,
+                  "strict_single_pct": 71.67,
+                  "wall_seconds": 50.74
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.3,
+                  "stereo_valid_delta_ds_gain": 1.1,
+                  "num_unique_stereo_valid_leads": 13,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.3,
+                  "num_unique_naive_2d_leads": 20,
+                  "stereocenter_corruption_among_sim04_pct": 14.55,
+                  "n_sim04_analogs": 275,
+                  "strict_single_pct": 68.83,
+                  "wall_seconds": 49.06
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.2,
+                  "stereo_valid_delta_ds_gain": 1.0,
+                  "num_unique_stereo_valid_leads": 4,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.2,
+                  "num_unique_naive_2d_leads": 12,
+                  "stereocenter_corruption_among_sim04_pct": 27.37,
+                  "n_sim04_analogs": 274,
+                  "strict_single_pct": 73.0,
+                  "wall_seconds": 43.2
+                }
+              }
+            }
+          }
+        },
+        "parp1_niraparib_S": {
+          "target": "parp1",
+          "drug_label": "PARP1 (S)-Niraparib Chiral Clinical Inhibitor",
+          "start_smiles": "NC(=O)c1cccc2cn(-c3ccc([C@@H]4CCCNC4)cc3)nc12",
+          "start_ds": 10.1,
+          "chiral_core_ported": "[1*]c1ccc([C@@H]2CCCNC2)cc1",
+          "models": {
+            "ours_86m": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 1.0,
+              "mean_best_stereo_valid_ds": 11.1,
+              "mean_unique_stereo_valid_leads": 10.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 81.94,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.4,
+                  "stereo_valid_delta_ds_gain": 1.3,
+                  "num_unique_stereo_valid_leads": 14,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.4,
+                  "num_unique_naive_2d_leads": 14,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 182,
+                  "strict_single_pct": 82.0,
+                  "wall_seconds": 76.02
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.3,
+                  "stereo_valid_delta_ds_gain": 1.2,
+                  "num_unique_stereo_valid_leads": 10,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.3,
+                  "num_unique_naive_2d_leads": 10,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 202,
+                  "strict_single_pct": 82.0,
+                  "wall_seconds": 59.24
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.6,
+                  "stereo_valid_delta_ds_gain": 0.5,
+                  "num_unique_stereo_valid_leads": 8,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.6,
+                  "num_unique_naive_2d_leads": 8,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 144,
+                  "strict_single_pct": 81.83,
+                  "wall_seconds": 82.27
+                }
+              }
+            },
+            "safe_gpt": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.567,
+              "mean_best_stereo_valid_ds": 7.3,
+              "mean_unique_stereo_valid_leads": 1.0,
+              "naive_2d_success_rate_pct": 66.67,
+              "stereocenter_corruption_pct": 38.93,
+              "strict_single_pct": 69.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.1,
+                  "stereo_valid_delta_ds_gain": 1.0,
+                  "num_unique_stereo_valid_leads": 2,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.1,
+                  "num_unique_naive_2d_leads": 3,
+                  "stereocenter_corruption_among_sim04_pct": 40.38,
+                  "n_sim04_analogs": 104,
+                  "strict_single_pct": 64.17,
+                  "wall_seconds": 34.56
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.8,
+                  "stereo_valid_delta_ds_gain": 0.7,
+                  "num_unique_stereo_valid_leads": 1,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.0,
+                  "num_unique_naive_2d_leads": 2,
+                  "stereocenter_corruption_among_sim04_pct": 46.24,
+                  "n_sim04_analogs": 93,
+                  "strict_single_pct": 65.83,
+                  "wall_seconds": 30.59
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 30.16,
+                  "n_sim04_analogs": 63,
+                  "strict_single_pct": 77.0,
+                  "wall_seconds": 29.85
+                }
+              }
+            },
+            "genmol_v2": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 100.0,
+              "strict_single_pct": 64.17,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.0,
+                  "num_unique_naive_2d_leads": 5,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 226,
+                  "strict_single_pct": 67.0,
+                  "wall_seconds": 70.73
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.2,
+                  "num_unique_naive_2d_leads": 16,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 244,
+                  "strict_single_pct": 66.17,
+                  "wall_seconds": 65.77
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.4,
+                  "num_unique_naive_2d_leads": 6,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 248,
+                  "strict_single_pct": 59.33,
+                  "wall_seconds": 60.66
+                }
+              }
+            },
+            "demodiff_07b": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 33.33,
+              "strict_single_pct": 6.28,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 3.5,
+                  "wall_seconds": 43.06
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 1,
+                  "strict_single_pct": 6.83,
+                  "wall_seconds": 42.89
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 8.5,
+                  "wall_seconds": 43.02
+                }
+              }
+            },
+            "reinvent4": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 33.33,
+              "stereocenter_corruption_pct": 33.33,
+              "strict_single_pct": 89.89,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 93.33,
+                  "wall_seconds": 2.15
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.5,
+                  "num_unique_naive_2d_leads": 1,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 2,
+                  "strict_single_pct": 87.83,
+                  "wall_seconds": 11.19
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 88.5,
+                  "wall_seconds": 4.15
+                }
+              }
+            },
+            "lstm_hc": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.2,
+              "mean_best_stereo_valid_ds": 6.933,
+              "mean_unique_stereo_valid_leads": 0.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 18.97,
+              "strict_single_pct": 90.11,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.4,
+                  "stereo_valid_delta_ds_gain": 0.3,
+                  "num_unique_stereo_valid_leads": 1,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.4,
+                  "num_unique_naive_2d_leads": 2,
+                  "stereocenter_corruption_among_sim04_pct": 11.62,
+                  "n_sim04_analogs": 241,
+                  "strict_single_pct": 91.33,
+                  "wall_seconds": 22.25
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.5,
+                  "num_unique_naive_2d_leads": 3,
+                  "stereocenter_corruption_among_sim04_pct": 38.98,
+                  "n_sim04_analogs": 118,
+                  "strict_single_pct": 88.83,
+                  "wall_seconds": 19.63
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.4,
+                  "stereo_valid_delta_ds_gain": 0.3,
+                  "num_unique_stereo_valid_leads": 1,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.4,
+                  "num_unique_naive_2d_leads": 1,
+                  "stereocenter_corruption_among_sim04_pct": 6.31,
+                  "n_sim04_analogs": 111,
+                  "strict_single_pct": 90.17,
+                  "wall_seconds": 25.15
+                }
+              }
+            },
+            "geam": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 1.267,
+              "mean_best_stereo_valid_ds": 11.367,
+              "mean_unique_stereo_valid_leads": 7.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 41.87,
+              "strict_single_pct": 89.11,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.7,
+                  "stereo_valid_delta_ds_gain": 1.6,
+                  "num_unique_stereo_valid_leads": 11,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.7,
+                  "num_unique_naive_2d_leads": 15,
+                  "stereocenter_corruption_among_sim04_pct": 42.29,
+                  "n_sim04_analogs": 253,
+                  "strict_single_pct": 89.17,
+                  "wall_seconds": 53.34
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.4,
+                  "stereo_valid_delta_ds_gain": 1.3,
+                  "num_unique_stereo_valid_leads": 6,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.4,
+                  "num_unique_naive_2d_leads": 13,
+                  "stereocenter_corruption_among_sim04_pct": 40.96,
+                  "n_sim04_analogs": 271,
+                  "strict_single_pct": 93.0,
+                  "wall_seconds": 54.99
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.0,
+                  "stereo_valid_delta_ds_gain": 0.9,
+                  "num_unique_stereo_valid_leads": 5,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.0,
+                  "num_unique_naive_2d_leads": 9,
+                  "stereocenter_corruption_among_sim04_pct": 42.37,
+                  "n_sim04_analogs": 236,
+                  "strict_single_pct": 85.17,
+                  "wall_seconds": 43.59
+                }
+              }
+            },
+            "janus": {
+              "stereo_valid_success_rate_pct": 33.33,
+              "mean_stereo_valid_delta_ds_gain": 0.133,
+              "mean_best_stereo_valid_ds": 3.5,
+              "mean_unique_stereo_valid_leads": 0.67,
+              "naive_2d_success_rate_pct": 66.67,
+              "stereocenter_corruption_pct": 29.06,
+              "strict_single_pct": 100.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.5,
+                  "stereo_valid_delta_ds_gain": 0.4,
+                  "num_unique_stereo_valid_leads": 2,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.9,
+                  "num_unique_naive_2d_leads": 5,
+                  "stereocenter_corruption_among_sim04_pct": 30.0,
+                  "n_sim04_analogs": 100,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 73.8
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.4,
+                  "num_unique_naive_2d_leads": 1,
+                  "stereocenter_corruption_among_sim04_pct": 32.61,
+                  "n_sim04_analogs": 46,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 71.61
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 24.56,
+                  "n_sim04_analogs": 57,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 66.03
+                }
+              }
+            },
+            "graphga": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 1.033,
+              "mean_best_stereo_valid_ds": 11.133,
+              "mean_unique_stereo_valid_leads": 9.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 32.63,
+              "strict_single_pct": 73.33,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.4,
+                  "stereo_valid_delta_ds_gain": 1.3,
+                  "num_unique_stereo_valid_leads": 6,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.4,
+                  "num_unique_naive_2d_leads": 10,
+                  "stereocenter_corruption_among_sim04_pct": 38.6,
+                  "n_sim04_analogs": 228,
+                  "strict_single_pct": 72.67,
+                  "wall_seconds": 42.39
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.7,
+                  "stereo_valid_delta_ds_gain": 0.6,
+                  "num_unique_stereo_valid_leads": 7,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.0,
+                  "num_unique_naive_2d_leads": 15,
+                  "stereocenter_corruption_among_sim04_pct": 28.81,
+                  "n_sim04_analogs": 236,
+                  "strict_single_pct": 72.33,
+                  "wall_seconds": 43.21
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.3,
+                  "stereo_valid_delta_ds_gain": 1.2,
+                  "num_unique_stereo_valid_leads": 14,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.3,
+                  "num_unique_naive_2d_leads": 25,
+                  "stereocenter_corruption_among_sim04_pct": 30.49,
+                  "n_sim04_analogs": 223,
+                  "strict_single_pct": 75.0,
+                  "wall_seconds": 42.91
+                }
+              }
+            }
+          }
+        },
+        "jak2_tofacitinib_3R4R": {
+          "target": "jak2",
+          "drug_label": "JAK2 (3R,4R)-Tofacitinib Chiral Clinical Inhibitor",
+          "start_smiles": "C[C@@H]1CCN(C(=O)CC#N)C[C@@H]1N(C)c1ncnc2[nH]ccc12",
+          "start_ds": 7.9,
+          "chiral_core_ported": "C[C@@H]1CCN([1*])C[C@@H]1N(C)[2*]",
+          "models": {
+            "ours_86m": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 2.533,
+              "mean_best_stereo_valid_ds": 10.433,
+              "mean_unique_stereo_valid_leads": 71.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 82.55,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.9,
+                  "stereo_valid_delta_ds_gain": 2.0,
+                  "num_unique_stereo_valid_leads": 76,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.9,
+                  "num_unique_naive_2d_leads": 76,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 270,
+                  "strict_single_pct": 81.33,
+                  "wall_seconds": 55.64
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.7,
+                  "stereo_valid_delta_ds_gain": 2.8,
+                  "num_unique_stereo_valid_leads": 64,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.7,
+                  "num_unique_naive_2d_leads": 64,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 265,
+                  "strict_single_pct": 82.33,
+                  "wall_seconds": 49.62
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.7,
+                  "stereo_valid_delta_ds_gain": 2.8,
+                  "num_unique_stereo_valid_leads": 75,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.7,
+                  "num_unique_naive_2d_leads": 75,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 226,
+                  "strict_single_pct": 84.0,
+                  "wall_seconds": 44.01
+                }
+              }
+            },
+            "safe_gpt": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 1.767,
+              "mean_best_stereo_valid_ds": 9.667,
+              "mean_unique_stereo_valid_leads": 31.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 27.66,
+              "strict_single_pct": 68.39,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.4,
+                  "stereo_valid_delta_ds_gain": 1.5,
+                  "num_unique_stereo_valid_leads": 39,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.4,
+                  "num_unique_naive_2d_leads": 48,
+                  "stereocenter_corruption_among_sim04_pct": 33.74,
+                  "n_sim04_analogs": 163,
+                  "strict_single_pct": 61.67,
+                  "wall_seconds": 48.48
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.4,
+                  "stereo_valid_delta_ds_gain": 1.5,
+                  "num_unique_stereo_valid_leads": 18,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.4,
+                  "num_unique_naive_2d_leads": 22,
+                  "stereocenter_corruption_among_sim04_pct": 26.54,
+                  "n_sim04_analogs": 162,
+                  "strict_single_pct": 72.0,
+                  "wall_seconds": 36.66
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.2,
+                  "stereo_valid_delta_ds_gain": 2.3,
+                  "num_unique_stereo_valid_leads": 37,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.2,
+                  "num_unique_naive_2d_leads": 39,
+                  "stereocenter_corruption_among_sim04_pct": 22.7,
+                  "n_sim04_analogs": 141,
+                  "strict_single_pct": 71.5,
+                  "wall_seconds": 40.2
+                }
+              }
+            },
+            "genmol_v2": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 100.0,
+              "strict_single_pct": 43.11,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.6,
+                  "num_unique_naive_2d_leads": 44,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 250,
+                  "strict_single_pct": 44.67,
+                  "wall_seconds": 68.02
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.6,
+                  "num_unique_naive_2d_leads": 42,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 205,
+                  "strict_single_pct": 46.17,
+                  "wall_seconds": 57.54
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.8,
+                  "num_unique_naive_2d_leads": 49,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 203,
+                  "strict_single_pct": 38.5,
+                  "wall_seconds": 53.73
+                }
+              }
+            },
+            "demodiff_07b": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 1.56,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 1.17,
+                  "wall_seconds": 34.89
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 2.5,
+                  "wall_seconds": 35.8
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 1.0,
+                  "wall_seconds": 36.0
+                }
+              }
+            },
+            "reinvent4": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 33.33,
+              "strict_single_pct": 92.05,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 1,
+                  "strict_single_pct": 91.83,
+                  "wall_seconds": 8.43
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 91.33,
+                  "wall_seconds": 4.98
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 3,
+                  "strict_single_pct": 93.0,
+                  "wall_seconds": 10.21
+                }
+              }
+            },
+            "lstm_hc": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 2.3,
+              "mean_best_stereo_valid_ds": 10.2,
+              "mean_unique_stereo_valid_leads": 10.0,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 42.92,
+              "strict_single_pct": 94.44,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.8,
+                  "stereo_valid_delta_ds_gain": 1.9,
+                  "num_unique_stereo_valid_leads": 13,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.8,
+                  "num_unique_naive_2d_leads": 31,
+                  "stereocenter_corruption_among_sim04_pct": 36.55,
+                  "n_sim04_analogs": 290,
+                  "strict_single_pct": 94.0,
+                  "wall_seconds": 38.33
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.1,
+                  "stereo_valid_delta_ds_gain": 1.2,
+                  "num_unique_stereo_valid_leads": 2,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.7,
+                  "num_unique_naive_2d_leads": 19,
+                  "stereocenter_corruption_among_sim04_pct": 77.98,
+                  "n_sim04_analogs": 277,
+                  "strict_single_pct": 95.0,
+                  "wall_seconds": 25.54
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 11.7,
+                  "stereo_valid_delta_ds_gain": 3.8,
+                  "num_unique_stereo_valid_leads": 15,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 11.7,
+                  "num_unique_naive_2d_leads": 23,
+                  "stereocenter_corruption_among_sim04_pct": 14.23,
+                  "n_sim04_analogs": 239,
+                  "strict_single_pct": 94.33,
+                  "wall_seconds": 32.88
+                }
+              }
+            },
+            "geam": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 2.5,
+              "mean_best_stereo_valid_ds": 10.4,
+              "mean_unique_stereo_valid_leads": 68.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 16.94,
+              "strict_single_pct": 87.72,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.3,
+                  "stereo_valid_delta_ds_gain": 2.4,
+                  "num_unique_stereo_valid_leads": 75,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.3,
+                  "num_unique_naive_2d_leads": 82,
+                  "stereocenter_corruption_among_sim04_pct": 14.29,
+                  "n_sim04_analogs": 336,
+                  "strict_single_pct": 89.83,
+                  "wall_seconds": 68.61
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.7,
+                  "stereo_valid_delta_ds_gain": 2.8,
+                  "num_unique_stereo_valid_leads": 76,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.7,
+                  "num_unique_naive_2d_leads": 82,
+                  "stereocenter_corruption_among_sim04_pct": 18.27,
+                  "n_sim04_analogs": 312,
+                  "strict_single_pct": 86.83,
+                  "wall_seconds": 60.35
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.2,
+                  "stereo_valid_delta_ds_gain": 2.3,
+                  "num_unique_stereo_valid_leads": 55,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.2,
+                  "num_unique_naive_2d_leads": 63,
+                  "stereocenter_corruption_among_sim04_pct": 18.27,
+                  "n_sim04_analogs": 312,
+                  "strict_single_pct": 86.5,
+                  "wall_seconds": 61.02
+                }
+              }
+            },
+            "janus": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.4,
+              "mean_best_stereo_valid_ds": 5.667,
+              "mean_unique_stereo_valid_leads": 4.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 44.75,
+              "strict_single_pct": 100.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.5,
+                  "stereo_valid_delta_ds_gain": 0.6,
+                  "num_unique_stereo_valid_leads": 9,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.7,
+                  "num_unique_naive_2d_leads": 18,
+                  "stereocenter_corruption_among_sim04_pct": 45.04,
+                  "n_sim04_analogs": 242,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 86.22
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.2,
+                  "num_unique_naive_2d_leads": 3,
+                  "stereocenter_corruption_among_sim04_pct": 53.61,
+                  "n_sim04_analogs": 97,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 68.42
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.5,
+                  "stereo_valid_delta_ds_gain": 0.6,
+                  "num_unique_stereo_valid_leads": 4,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.8,
+                  "num_unique_naive_2d_leads": 25,
+                  "stereocenter_corruption_among_sim04_pct": 35.59,
+                  "n_sim04_analogs": 222,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 91.44
+                }
+              }
+            },
+            "graphga": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 0.467,
+              "mean_best_stereo_valid_ds": 8.367,
+              "mean_unique_stereo_valid_leads": 11.33,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 19.29,
+              "strict_single_pct": 80.06,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.4,
+                  "stereo_valid_delta_ds_gain": 0.5,
+                  "num_unique_stereo_valid_leads": 19,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.4,
+                  "num_unique_naive_2d_leads": 25,
+                  "stereocenter_corruption_among_sim04_pct": 18.34,
+                  "n_sim04_analogs": 289,
+                  "strict_single_pct": 79.67,
+                  "wall_seconds": 52.39
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.4,
+                  "stereo_valid_delta_ds_gain": 0.5,
+                  "num_unique_stereo_valid_leads": 10,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.6,
+                  "num_unique_naive_2d_leads": 14,
+                  "stereocenter_corruption_among_sim04_pct": 22.54,
+                  "n_sim04_analogs": 284,
+                  "strict_single_pct": 79.0,
+                  "wall_seconds": 50.23
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 8.3,
+                  "stereo_valid_delta_ds_gain": 0.4,
+                  "num_unique_stereo_valid_leads": 5,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.3,
+                  "num_unique_naive_2d_leads": 9,
+                  "stereocenter_corruption_among_sim04_pct": 17.0,
+                  "n_sim04_analogs": 300,
+                  "strict_single_pct": 81.5,
+                  "wall_seconds": 56.83
+                }
+              }
+            }
+          }
+        },
+        "braf_encorafenib_S": {
+          "target": "braf",
+          "drug_label": "BRAF (S)-Encorafenib Chiral Clinical Inhibitor",
+          "start_smiles": "COC(=O)N[C@H](C)CNC(=O)c1cn(-c2cc(NC(=O)NS(C)(=O)=O)c(C)cc2Cl)nc1-c1ccnc(N)n1",
+          "start_ds": 8.6,
+          "chiral_core_ported": "[1*]N[C@H](C)CNC(=O)[2*]",
+          "models": {
+            "ours_86m": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.533,
+              "mean_best_stereo_valid_ds": 6.267,
+              "mean_unique_stereo_valid_leads": 2.0,
+              "naive_2d_success_rate_pct": 66.67,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 93.89,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.4,
+                  "stereo_valid_delta_ds_gain": 0.8,
+                  "num_unique_stereo_valid_leads": 2,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.4,
+                  "num_unique_naive_2d_leads": 2,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 17,
+                  "strict_single_pct": 92.83,
+                  "wall_seconds": 38.71
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.4,
+                  "stereo_valid_delta_ds_gain": 0.8,
+                  "num_unique_stereo_valid_leads": 4,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.4,
+                  "num_unique_naive_2d_leads": 4,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 21,
+                  "strict_single_pct": 95.0,
+                  "wall_seconds": 46.99
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 22,
+                  "strict_single_pct": 93.83,
+                  "wall_seconds": 37.62
+                }
+              }
+            },
+            "safe_gpt": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 33.33,
+              "stereocenter_corruption_pct": 72.22,
+              "strict_single_pct": 50.17,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 100.0,
+                  "n_sim04_analogs": 1,
+                  "strict_single_pct": 52.83,
+                  "wall_seconds": 24.08
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.8,
+                  "num_unique_naive_2d_leads": 1,
+                  "stereocenter_corruption_among_sim04_pct": 66.67,
+                  "n_sim04_analogs": 12,
+                  "strict_single_pct": 51.5,
+                  "wall_seconds": 33.42
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 50.0,
+                  "n_sim04_analogs": 8,
+                  "strict_single_pct": 46.17,
+                  "wall_seconds": 20.17
+                }
+              }
+            },
+            "genmol_v2": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 26.67,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 8.17,
+                  "wall_seconds": 21.28
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 31.33,
+                  "wall_seconds": 22.87
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 40.5,
+                  "wall_seconds": 25.53
+                }
+              }
+            },
+            "demodiff_07b": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 6.06,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 4.5,
+                  "wall_seconds": 37.59
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 8.0,
+                  "wall_seconds": 38.41
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 5.67,
+                  "wall_seconds": 35.96
+                }
+              }
+            },
+            "reinvent4": {
+              "stereo_valid_success_rate_pct": 0.0,
+              "mean_stereo_valid_delta_ds_gain": 0.0,
+              "mean_best_stereo_valid_ds": 0.0,
+              "mean_unique_stereo_valid_leads": 0.0,
+              "naive_2d_success_rate_pct": 0.0,
+              "stereocenter_corruption_pct": 0.0,
+              "strict_single_pct": 91.39,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 89.67,
+                  "wall_seconds": 2.3
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 92.0,
+                  "wall_seconds": 4.3
+                },
+                "303": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 0.0,
+                  "n_sim04_analogs": 0,
+                  "strict_single_pct": 92.5,
+                  "wall_seconds": 5.7
+                }
+              }
+            },
+            "lstm_hc": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.667,
+              "mean_best_stereo_valid_ds": 6.4,
+              "mean_unique_stereo_valid_leads": 3.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 1.54,
+              "strict_single_pct": 91.83,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 8.8,
+                  "num_unique_naive_2d_leads": 1,
+                  "stereocenter_corruption_among_sim04_pct": 1.41,
+                  "n_sim04_analogs": 71,
+                  "strict_single_pct": 93.83,
+                  "wall_seconds": 27.16
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.4,
+                  "stereo_valid_delta_ds_gain": 0.8,
+                  "num_unique_stereo_valid_leads": 3,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.4,
+                  "num_unique_naive_2d_leads": 3,
+                  "stereocenter_corruption_among_sim04_pct": 2.33,
+                  "n_sim04_analogs": 43,
+                  "strict_single_pct": 88.83,
+                  "wall_seconds": 30.79
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.8,
+                  "stereo_valid_delta_ds_gain": 1.2,
+                  "num_unique_stereo_valid_leads": 8,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.8,
+                  "num_unique_naive_2d_leads": 8,
+                  "stereocenter_corruption_among_sim04_pct": 0.89,
+                  "n_sim04_analogs": 112,
+                  "strict_single_pct": 92.83,
+                  "wall_seconds": 36.07
+                }
+              }
+            },
+            "geam": {
+              "stereo_valid_success_rate_pct": 66.67,
+              "mean_stereo_valid_delta_ds_gain": 0.9,
+              "mean_best_stereo_valid_ds": 6.633,
+              "mean_unique_stereo_valid_leads": 2.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 32.86,
+              "strict_single_pct": 71.72,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 10.3,
+                  "stereo_valid_delta_ds_gain": 1.7,
+                  "num_unique_stereo_valid_leads": 3,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.3,
+                  "num_unique_naive_2d_leads": 4,
+                  "stereocenter_corruption_among_sim04_pct": 34.54,
+                  "n_sim04_analogs": 388,
+                  "strict_single_pct": 71.17,
+                  "wall_seconds": 31.3
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.6,
+                  "num_unique_naive_2d_leads": 1,
+                  "stereocenter_corruption_among_sim04_pct": 37.37,
+                  "n_sim04_analogs": 388,
+                  "strict_single_pct": 71.5,
+                  "wall_seconds": 30.77
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.6,
+                  "stereo_valid_delta_ds_gain": 1.0,
+                  "num_unique_stereo_valid_leads": 5,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.2,
+                  "num_unique_naive_2d_leads": 6,
+                  "stereocenter_corruption_among_sim04_pct": 26.67,
+                  "n_sim04_analogs": 390,
+                  "strict_single_pct": 72.5,
+                  "wall_seconds": 26.65
+                }
+              }
+            },
+            "janus": {
+              "stereo_valid_success_rate_pct": 33.33,
+              "mean_stereo_valid_delta_ds_gain": 0.433,
+              "mean_best_stereo_valid_ds": 3.3,
+              "mean_unique_stereo_valid_leads": 3.67,
+              "naive_2d_success_rate_pct": 33.33,
+              "stereocenter_corruption_pct": 25.57,
+              "strict_single_pct": 100.0,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 30.34,
+                  "n_sim04_analogs": 178,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 66.87
+                },
+                "202": {
+                  "stereo_valid_succeeded": false,
+                  "best_stereo_valid_ds": 0.0,
+                  "stereo_valid_delta_ds_gain": 0.0,
+                  "num_unique_stereo_valid_leads": 0,
+                  "naive_2d_succeeded": false,
+                  "best_naive_2d_ds": 0.0,
+                  "num_unique_naive_2d_leads": 0,
+                  "stereocenter_corruption_among_sim04_pct": 23.53,
+                  "n_sim04_analogs": 119,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 76.82
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.9,
+                  "stereo_valid_delta_ds_gain": 1.3,
+                  "num_unique_stereo_valid_leads": 11,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.9,
+                  "num_unique_naive_2d_leads": 15,
+                  "stereocenter_corruption_among_sim04_pct": 22.83,
+                  "n_sim04_analogs": 184,
+                  "strict_single_pct": 100.0,
+                  "wall_seconds": 76.55
+                }
+              }
+            },
+            "graphga": {
+              "stereo_valid_success_rate_pct": 100.0,
+              "mean_stereo_valid_delta_ds_gain": 0.967,
+              "mean_best_stereo_valid_ds": 9.567,
+              "mean_unique_stereo_valid_leads": 3.67,
+              "naive_2d_success_rate_pct": 100.0,
+              "stereocenter_corruption_pct": 23.31,
+              "strict_single_pct": 54.11,
+              "per_seed": {
+                "101": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.5,
+                  "stereo_valid_delta_ds_gain": 0.9,
+                  "num_unique_stereo_valid_leads": 4,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 10.1,
+                  "num_unique_naive_2d_leads": 6,
+                  "stereocenter_corruption_among_sim04_pct": 25.0,
+                  "n_sim04_analogs": 204,
+                  "strict_single_pct": 57.67,
+                  "wall_seconds": 36.79
+                },
+                "202": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.7,
+                  "stereo_valid_delta_ds_gain": 1.1,
+                  "num_unique_stereo_valid_leads": 1,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.7,
+                  "num_unique_naive_2d_leads": 3,
+                  "stereocenter_corruption_among_sim04_pct": 20.55,
+                  "n_sim04_analogs": 219,
+                  "strict_single_pct": 55.0,
+                  "wall_seconds": 38.59
+                },
+                "303": {
+                  "stereo_valid_succeeded": true,
+                  "best_stereo_valid_ds": 9.5,
+                  "stereo_valid_delta_ds_gain": 0.9,
+                  "num_unique_stereo_valid_leads": 6,
+                  "naive_2d_succeeded": true,
+                  "best_naive_2d_ds": 9.5,
+                  "num_unique_naive_2d_leads": 7,
+                  "stereocenter_corruption_among_sim04_pct": 24.37,
+                  "n_sim04_analogs": 197,
+                  "strict_single_pct": 49.67,
+                  "wall_seconds": 34.9
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "completed_at_epoch": 1797325546.4413133,
+  "all_done": true
+}

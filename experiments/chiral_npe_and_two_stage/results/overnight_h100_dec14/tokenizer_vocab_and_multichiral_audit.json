@@ -1,0 +1,183 @@
+{
+  "vocabularies": {
+    "1000": {
+      "vocab_size": 1000,
+      "n_1atom": 197,
+      "n_multiatom": 803,
+      "test_covered": 82567,
+      "test_total": 89792,
+      "test_coverage_rate": 0.91954,
+      "mean_tokens_per_mol": 13.315
+    },
+    "3000": {
+      "vocab_size": 3000,
+      "n_1atom": 197,
+      "n_multiatom": 2803,
+      "test_covered": 89780,
+      "test_total": 89792,
+      "test_coverage_rate": 0.99987,
+      "mean_tokens_per_mol": 11.073
+    },
+    "8000": {
+      "vocab_size": 7751,
+      "n_1atom": 197,
+      "n_multiatom": 7554,
+      "test_covered": 84095,
+      "test_total": 89792,
+      "test_coverage_rate": 0.93655,
+      "mean_tokens_per_mol": 8.887
+    }
+  },
+  "multichiral_audit": {
+    "1": {
+      "n_molecules": 300,
+      "ported_1k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 98.67,
+        "mean_tokens": 13.23
+      },
+      "ported_3k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.0,
+        "mean_tokens": 10.51
+      },
+      "unported_3k_all_centers_intact_pct": 9.33,
+      "ported_8k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.67,
+        "mean_tokens": 8.7
+      }
+    },
+    "2": {
+      "n_molecules": 300,
+      "ported_1k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.67,
+        "mean_tokens": 14.99
+      },
+      "ported_3k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.67,
+        "mean_tokens": 12.25
+      },
+      "unported_3k_all_centers_intact_pct": 0.0,
+      "ported_8k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.67,
+        "mean_tokens": 10.25
+      }
+    },
+    "3": {
+      "n_molecules": 300,
+      "ported_1k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.33,
+        "mean_tokens": 16.45
+      },
+      "ported_3k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.33,
+        "mean_tokens": 13.3
+      },
+      "unported_3k_all_centers_intact_pct": 0.33,
+      "ported_8k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.67,
+        "mean_tokens": 11.44
+      }
+    },
+    "4": {
+      "n_molecules": 300,
+      "ported_1k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 98.0,
+        "mean_tokens": 17.8
+      },
+      "ported_3k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 99.67,
+        "mean_tokens": 14.59
+      },
+      "unported_3k_all_centers_intact_pct": 2.67,
+      "ported_8k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 100.0,
+        "shuffled_isomeric_exact_given_covered_pct": 100.0,
+        "mean_tokens": 12.56
+      }
+    },
+    "5_plus": {
+      "n_molecules": 301,
+      "ported_1k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 99.67,
+        "shuffled_isomeric_exact_given_covered_pct": 98.34,
+        "mean_tokens": 23.74
+      },
+      "ported_3k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 99.67,
+        "shuffled_isomeric_exact_given_covered_pct": 98.34,
+        "mean_tokens": 19.87
+      },
+      "unported_3k_all_centers_intact_pct": 0.0,
+      "ported_8k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 99.67,
+        "shuffled_isomeric_exact_given_covered_pct": 99.0,
+        "mean_tokens": 17.77
+      }
+    },
+    "bridged_or_spiro_chiral": {
+      "n_molecules": 300,
+      "ported_1k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 99.67,
+        "shuffled_isomeric_exact_given_covered_pct": 97.67,
+        "mean_tokens": 21.65
+      },
+      "ported_3k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 99.67,
+        "shuffled_isomeric_exact_given_covered_pct": 99.33,
+        "mean_tokens": 19.07
+      },
+      "unported_3k_all_centers_intact_pct": 0.67,
+      "ported_8k": {
+        "covered_pct": 100.0,
+        "shuffled_2d_exact_given_covered_pct": 100.0,
+        "shuffled_cip_exact_given_covered_pct": 99.67,
+        "shuffled_isomeric_exact_given_covered_pct": 99.67,
+        "mean_tokens": 18.02
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+
+============================================================================
+RUNNING: /opt/conda/bin/python3 /root/rivermind-data/two_stage_safe_experiment/step3_train_diffusion_and_eval.py --work-dir outputs/run_full --preset base --epochs 25 --batch-size 256 --device auto --num-gen 1000 --num-inpaint 500
+============================================================================
+[Step 3] Device=cuda (AMP=True, dtype=torch.bfloat16) | Preset=base (11,215,416 params) | lr=0.0004 | Equiv err=5.36e-07
+  Epoch 01/25 (121.4s) | train_NLL=4.3485 | val_NLL=4.0861 [saved best]
+  Epoch 02/25 (250.8s) | train_NLL=4.1165 | val_NLL=3.9923 [saved best]
+  Epoch 03/25 (382.9s) | train_NLL=4.0511 | val_NLL=3.9331 [saved best]
+  Epoch 04/25 (506.4s) | train_NLL=4.0087 | val_NLL=3.9138 [saved best]
+  Epoch 05/25 (629.3s) | train_NLL=3.9795 | val_NLL=3.8656 [saved best]
+  Epoch 06/25 (761.6s) | train_NLL=3.9546 | val_NLL=3.8646 [saved best]
+  Epoch 07/25 (897.0s) | train_NLL=3.9379 | val_NLL=3.8402 [saved best]
+  Epoch 08/25 (1019.9s) | train_NLL=3.9186 | val_NLL=3.8308 [saved best]
+  Epoch 09/25 (1129.8s) | train_NLL=3.9062 | val_NLL=3.8232 [saved best]
+  Epoch 10/25 (1233.8s) | train_NLL=3.8900 | val_NLL=3.8195 [saved best]
+  Epoch 11/25 (1354.1s) | train_NLL=3.8791 | val_NLL=3.7692 [saved best]
+  Epoch 12/25 (1462.6s) | train_NLL=3.8632 | val_NLL=3.7771
+  Epoch 13/25 (1558.6s) | train_NLL=3.8529 | val_NLL=3.7915
+  Epoch 14/25 (1676.5s) | train_NLL=3.8453 | val_NLL=3.7628 [saved best]
+  Epoch 15/25 (1794.4s) | train_NLL=3.8342 | val_NLL=3.7503 [saved best]
+  Epoch 16/25 (1918.9s) | train_NLL=3.8229 | val_NLL=3.7346 [saved best]
+  Epoch 17/25 (2050.6s) | train_NLL=3.8154 | val_NLL=3.7497
+  Epoch 18/25 (2183.3s) | train_NLL=3.8077 | val_NLL=3.7227 [saved best]
+  Epoch 19/25 (2315.1s) | train_NLL=3.8004 | val_NLL=3.7302
+  Epoch 20/25 (2438.2s) | train_NLL=3.7918 | val_NLL=3.7240
+  Epoch 21/25 (2559.6s) | train_NLL=3.7885 | val_NLL=3.7255
+  Epoch 22/25 (2691.2s) | train_NLL=3.7828 | val_NLL=3.7014 [saved best]
+  Epoch 23/25 (2815.2s) | train_NLL=3.7790 | val_NLL=3.7185
+  Epoch 24/25 (2941.8s) | train_NLL=3.7740 | val_NLL=3.7175
+  Epoch 25/25 (3061.4s) | train_NLL=3.7736 | val_NLL=3.7167
+{
+  "preset": "base",
+  "model1_parameters": 11215416,
+  "device": "cuda",
+  "best_val_nll": 3.70138,
+  "model1_permutation_equivariance_max_error": 5.364418029785156e-07,
+  "de_novo": {
+    "attempted": 1000,
+    "stage1_port_balanced_rate": 1.0,
+    "validity_rate": 0.967,
+    "connected_single_molecule_rate": 0.967,
+    "connected_of_valid_rate": 1.0,
+    "uniqueness_rate": 1.0,
+    "novelty_vs_train_rate": 0.97932,
+    "mean_qed": 0.6423,
+    "mean_mw": 333.39,
+    "mean_logp": 2.97,
+    "wasserstein1_vs_test": {
+      "qed": 0.0878,
+      "mw": 65.21,
+      "logp": 0.491
+    },
+    "wall_seconds": 78.39,
+    "molecules_per_second": 12.76,
+    "showcase_novel_molecules": [
+      {
+        "num_fragments": 19,
+        "safe_plusplus": "C%(113)%(102).C%(111)%(112)=%(118).C%(103)%(106).N%(116)=%(119).C%(101)%(103)%(102).N%(115)=%(117).C%(106)%(111)=%(120).O%(108).C%(104)=%(107).C%(114)%(110)=%(119).N%(109)=%(121).C%(114)%(113)=%(120).C%(116)%(112)=%(122).C%(115)%(110)=%(121).CC(C)(C)%(101).C%(109)%(108)=%(117).C%(105)=%(107).C%(105)=%(118).C%(104)=%(122)",
+        "smiles": "CC(C)(C)C1Cc2c(C3=NC(O)=N3)nc3ccccc3c2C1",
+        "qed": 0.872
+      },
+      {
+        "num_fragments": 18,
+        "safe_plusplus": "C%(114)%(118)=%(116).C%(114)%(115)=%(117).C%(108)%(113)=%(109).C%(106)=%(104).C%(110)%(115)=%(120).C%(106)%(107)=%(119).C%(102)%(103)=%(116).O=%(117).O=%(112).C%(105)%(111)=%(109).C%(103)=%(104).C%(118)%(111)=%(112).C%(105)=%(120).C%(101)%(110).C%(108)=%(119).CO%(107).CC%(102).O%(113)%(101)",
+        "smiles": "CCC1=C2C(=O)C3=CC(=C(C=C(OC)C=C1)OC3)C2=O",
+        "qed": 0.721
+      },
+      {
+        "num_fragments": 5,
+        "safe_plusplus": "N#C%(104).O=C(O)C1=CC%(103)=C%(102)C=C1.O=C(C%(101))N%(102).C1=CC2=C(C=C1%(101))C%(104)=NN2.Cl%(103)",
+        "smiles": "N#Cc1n[nH]c2ccc(CC(=O)Nc3ccc(C(=O)O)cc3Cl)cc12",
+        "qed": 0.665
+      },
+      {
+        "num_fragments": 15,
+        "safe_plusplus": "CS(=O)(=O)NC1=CC=C%(102)C=C1.C%(103)%(104).N%(101)=%(111).C%(110)%(108)=%(117).C%(112)%(103).C%(115)%(112)=%(116).C%(110)=%(114).C%(104)%(105).N%(107)%(115)%(108).C%(109)=%(114).C%(113)%(109)=%(117).N%(101)=%(116).C%(105)%(102)%(106).C%(107)%(106)=%(111).C%(113)",
+        "smiles": "CC1=C(n2c3nnc2C(c2ccc(NS(C)(=O)=O)cc2)CCC3)C=C1",
+        "qed": 0.914
+      },
+      {
+        "num_fragments": 4,
+        "safe_plusplus": "C1CC%(103)CCN1.COC(=O)C%(102).O=C(O)C1=CC%(101)=CC%(102)=C1.C1=CC%(103)=CC=C1%(101)",
+        "smiles": "COC(=O)Cc1cc(C(=O)O)cc(-c2ccc(C3CCNCC3)cc2)c1",
+        "qed": 0.807
+      },
+      {
+        "num_fragments": 7,
+        "safe_plusplus": "C%(104)%(105).C%(105)%(107).C1CNC%(101)=N1.N%(102)%(101).C1=CC=C(CCO%(103))C=C1.C%(103)%(104)%(106).C%(107)%(102)%(106)",
+        "smiles": "c1ccc(CCOC2CCC2NC2=NCCN2)cc1",
+        "qed": 0.838
+      },
+      {
+        "num_fragments": 3,
+        "safe_plusplus": "C1=CC=C2C(=C1)N=C%(102)C=C2%(101).FC(F)(F)%(102).O%(101)",
+        "smiles": "Oc1cc(C(F)(F)F)nc2ccccc12",
+        "qed": 0.729
+      },
+      {
+        "num_fragments": 17,
+        "safe_plusplus": "NC%(111).C%(106)%(103)=%(105).C%(113)=%(115).O=S(=O)%(101)%(102).C%(107)%(104)=%(115).F%(104).C%(112)=%(116).C%(114)=%(118).C%(113)%(109)=%(119).N%(110)%(108)%(103).C%(108)%(111)=%(118).C%(110)=%(117).C%(107)=%(116).C%(102)%(106)=%(117).CCN(CC)%(101).C%(114)%(112)=%(119).N%(109)=%(105)",
+        "smiles": "CCN(CC)S(=O)(=O)c1cn2c(CN)cc3ccc(F)cc3nc1-2",
+        "qed": 0.764
+      },
+      {
+        "num_fragments": 2,
+        "safe_plusplus": "NC(=O)C1=CC=C%(101)C=C1.O=S(=O)(NC1=CC=CC=C1)%(101)",
+        "smiles": "NC(=O)c1ccc(S(=O)(=O)Nc2ccccc2)cc1",
+        "qed": 0.888
+      },
+      {
+        "num_fragments": 12,
+        "safe_plusplus": "C%(109)%(107)=%(110).C%(109)=%(112).CCC1=CC=C%(101)C=C1.C%(106)=%(113).O=C(NC%(101))%(102).C%(106)%(105)=%(111).C%(108)=%(111).C%(108)=%(112).C%(104)%(105)=%(110).C%(102)%(103)=%(113).N%(104)%(103).Cl%(107)",
+        "smiles": "CCc1ccc(CNC(=O)c2cc3cccc(Cl)c3[nH]2)cc1",
+        "qed": 0.74
+      }
+    ]
+  },
+  "inpainting_unordered_scaffold_retention": {
+    "k=1": {
+      "attempted": 500,
+      "validity_rate": 0.952,
+      "connected_rate": 0.944,
+      "all_kept_retained_of_valid_rate": 0.9244,
+      "all_kept_retained_overall_rate": 0.88
+    },
+    "k=2": {
+      "attempted": 500,
+      "validity_rate": 0.982,
+      "connected_rate": 0.976,
+      "all_kept_retained_of_valid_rate": 0.8819,
+      "all_kept_retained_overall_rate": 0.866
+    },
+    "k=3": {
+      "attempted": 500,
+      "validity_rate": 0.982,
+      "connected_rate": 0.958,
+      "all_kept_retained_of_valid_rate": 0.8167,
+      "all_kept_retained_overall_rate": 0.802
+    }
+  }
+}
+
+All 3 stages finished in 3300.1s -> outputs/run_full/master_summary.json
