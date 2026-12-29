@@ -188,34 +188,44 @@ def score_chiral_rediscovery(smi: str | None, target_key: str, rng_seed: int = 0
 
 def _embed_lowest_mmff_mol(smi: str, seed: int = 0) -> Chem.Mol | None:
     """Deterministic `ETKDGv3(enforceChirality=True)` 4-conformer search + `MMFF94` lowest-energy conformer."""
-    m = Chem.MolFromSmiles(smi)
-    if m is None:
-        return None
-    mh = Chem.AddHs(m)
-    ps = AllChem.ETKDGv3()
-    ps.randomSeed = int(seed)
-    ps.enforceChirality = True
-    ps.numThreads = 1
-    cids = list(AllChem.EmbedMultipleConfs(mh, numConfs=4, params=ps))
-    if not cids:
-        ps.useRandomCoords = True
-        cids = list(AllChem.EmbedMultipleConfs(mh, numConfs=2, params=ps))
-        if not cids:
-            return None
-    best_cid = cids[0]
     try:
-        res = AllChem.MMFFOptimizeMoleculeConfs(mh, numThreads=1, maxIters=120)
-        valid_e = [(e, cid) for (not_conv, e), cid in zip(res, cids) if np.isfinite(e)]
-        if valid_e:
-            valid_e.sort(key=lambda x: x[0])
-            best_cid = valid_e[0][1]
-    except Exception:
-        pass
+        m = Chem.MolFromSmiles(smi)
+        if m is None or m.GetNumHeavyAtoms() > 55:
+            return None
+        mh = Chem.AddHs(m)
+        ps = AllChem.ETKDGv3()
+        ps.randomSeed = int(seed)
+        ps.enforceChirality = True
+        ps.numThreads = 1
+        ps.maxIterations = 60
+        if hasattr(ps, "timeout"):
+            ps.timeout = 4
+        cids = [int(c) for c in AllChem.EmbedMultipleConfs(mh, numConfs=4, params=ps) if int(c) >= 0]
+        if not cids:
+            ps.useRandomCoords = True
+            ps.maxIterations = 40
+            if hasattr(ps, "timeout"):
+                ps.timeout = 3
+            cids = [int(c) for c in AllChem.EmbedMultipleConfs(mh, numConfs=2, params=ps) if int(c) >= 0]
+            if not cids or mh.GetNumConformers() == 0:
+                return None
+        best_cid = cids[0]
+        try:
+            res = AllChem.MMFFOptimizeMoleculeConfs(mh, numThreads=1, maxIters=120)
+            valid_e = [(e, cid) for (not_conv, e), cid in zip(res, cids) if np.isfinite(e)]
+            if valid_e:
+                valid_e.sort(key=lambda x: x[0])
+                best_cid = valid_e[0][1]
+        except Exception:
+            pass
 
-    out = Chem.Mol(mh)
-    out.RemoveAllConformers()
-    out.AddConformer(Chem.Conformer(mh.GetConformer(best_cid)), assignId=True)
-    return out
+        conf_ref = mh.GetConformer(int(best_cid))
+        out = Chem.Mol(mh)
+        out.RemoveAllConformers()
+        out.AddConformer(Chem.Conformer(conf_ref), assignId=True)
+        return out
+    except Exception:
+        return None
 
 
 def _single_smina_worker(args: tuple[str, str, str, int]) -> tuple[str, float]:
@@ -352,7 +362,7 @@ def _single_stda_cd_worker(args: tuple[str, str, int]) -> tuple[str, dict[str, f
         x_arr = np.asarray(xs[::-1], dtype=np.float64)
         y_arr = np.asarray(ys[::-1], dtype=np.float64)
 
-        _trapz = getattr(np, "trapezoid", getattr(np, "trapz"))
+        _trapz = getattr(np, "trapezoid", None) or getattr(np, "trapz")
         m_vis = (x_arr > 450.0) & (x_arr < 550.0)
         m_uv = (x_arr > 210.0) & (x_arr < 380.0)
         auc_vis = float(_trapz(y_arr[m_vis], x=x_arr[m_vis])) if m_vis.sum() >= 2 else 0.0

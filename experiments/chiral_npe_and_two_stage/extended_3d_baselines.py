@@ -204,6 +204,7 @@ class SafeGPT3DBundle:
         self.rxn_attach = AllChem.ReactionFromSmarts("[*:1]-[1*].[1*]-[*:2]>>[*:1]-[*:2]")
         self.conv_full = sf.SAFEConverter(ignore_stereo=False)
         self.conv_frag = sf.SAFEConverter(slicer=None, ignore_stereo=False)
+        self._attach_core_cache: dict[str, list[str]] = {}
 
         try:
             from safe.trainer.model import SAFEDoubleHeadsModel
@@ -302,12 +303,26 @@ class SafeGPT3DBundle:
         except Exception:
             pass
         try:
-            m = Chem.MolFromSmiles(smi)
-            cores = list(self.sf.utils.list_individual_attach_points(m, depth=3)) if m else []
-            if cores:
-                enc_c = self.conv_frag.encoder(rng.choice(cores), allow_empty=True)
-                if enc_c:
-                    return enc_c + "."
+            cached_enc_cores = self._attach_core_cache.get(smi)
+            if cached_enc_cores is None:
+                m = Chem.MolFromSmiles(smi)
+                depth_use = 1 if (m is not None and m.GetNumHeavyAtoms() >= 16) else 2
+                raw_cores = list(self.sf.utils.list_individual_attach_points(m, depth=depth_use)) if m else []
+                if len(raw_cores) > 24:
+                    raw_cores = raw_cores[:24]
+                cached_enc_cores = []
+                for rc in raw_cores:
+                    try:
+                        ec = self.conv_frag.encoder(rc, allow_empty=True)
+                        if ec:
+                            cached_enc_cores.append(ec + ".")
+                    except Exception:
+                        continue
+                if len(self._attach_core_cache) > 4096:
+                    self._attach_core_cache.clear()
+                self._attach_core_cache[smi] = cached_enc_cores
+            if cached_enc_cores:
+                return rng.choice(cached_enc_cores)
         except Exception:
             pass
         return ""

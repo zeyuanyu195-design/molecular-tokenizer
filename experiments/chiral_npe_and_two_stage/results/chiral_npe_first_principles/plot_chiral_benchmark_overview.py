@@ -21,7 +21,7 @@ mpl.rcParams.update({
     "legend.frameon": False,
 })
 
-SKILL_SCRIPTS = Path(r"C:\Users\zeyua.ELAINA\.gemini\config\skills\nature-figure\scripts")
+SKILL_SCRIPTS = Path("")
 sys.path.insert(0, str(SKILL_SCRIPTS))
 from audit_panel_alignment import require_matplotlib_panel_alignment
 

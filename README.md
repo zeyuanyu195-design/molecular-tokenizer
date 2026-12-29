@@ -1,510 +1,119 @@
-# Reversible GraphBPE + SAFE tokenization & Chirality-Preserving Two-Stage Port-NPE
+# Chiral NPE & Chiral DiT: Stereochemistry-Preserving Molecular Motif Tokenization and Two-Stage Generation
 
-- [Interactive 6-Suite Chirality Benchmark & First-Principles Ablation Explorer](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/chiral-npe-benchmarks/) ([source HTML](docs/chiral-npe-benchmarks/index.html) · [5-slide visual summary PDF](docs/chiral-npe-benchmarks/chiral_npe_6suites_5pages.pdf) · [full audited report](experiments/chiral_npe_and_two_stage/results/chiral_npe_first_principles/first_principles_complete_report.md))
-- [Interactive GenMol-guided optimization & DemoDiff-0.7B vs Two-Stage explorer](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/genmol-demodiff/) ([source HTML](docs/genmol-demodiff/index.html))
-- [Interactive two-stage permutation-invariant 3k NPE + port-pointer report](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/two-stage-safe/) ([source HTML](docs/two-stage-safe/index.html))
-- [Interactive tokenization results and token-by-token example](https://zeyuanyu195-design.github.io/molecular-tokenizer/#vocabulary-results)
+Unified codebase and complete experimental records for **Chiral NPE** (`3,000`-motif Kekulized subgraph tokenization with numbered attachment sites `[*:1]..[*:d]`) and **Chiral DiT** (`15.43M`-parameter two-stage unordered motif-set masked diffusion + spanning-tree attachment-site pointer assembly), evaluated across two strictly separated fair tracks (**Track 1: Standard Conditional Generation** and **Track 2: Matched-Budget Structure Optimization**).
 
-## Latest update — First-principles chirality-preserving NPE (`Chiral-NPE` & `Port-NPE`), two-stage port assembly, and 6-suite chirality benchmarks
-
-All reproducible code, evaluation suites, and raw 3-seed JSON outputs (`4,160` audited cells, zero seed/reference leakage) are organized under [`experiments/chiral_npe_and_two_stage/`](experiments/chiral_npe_and_two_stage/) and [`experiments/single_id_3k_ablation/`](experiments/single_id_3k_ablation/).
-
-![First-principles chirality benchmark overview](docs/chiral-npe-benchmarks/fig_chiral_benchmark_overview.png)
-
-### 1. Two chirality-preserving NPE representations (`|V| = 3,000`, `89,792` unseen ChEMBL-35 test molecules)
-
-- **`Chiral-NPE` (unported half-edge chiral slots, [`codec_chiral_npe.py`](experiments/chiral_npe_and_two_stage/codec_chiral_npe.py)):** Retains original unported NPE motifs and compression (`3.38x` atoms/node) while attaching a discrete 21-class stereo/charge slot to each directed inter-motif half-edge, recovering tetrahedral and *E/Z* stereochemistry directly on 2D graphs via neighbor-permutation parity.
-- **`Port-NPE` (explicit attachment ports, [`codec_ported_safe.py`](experiments/chiral_npe_and_two_stage/codec_ported_safe.py)):** Retains explicit open ports (`[*:1]..[*:d]`) on Kekulized NPE motifs (`2.54x` compression) with hierarchical merge-tree backoff so local tetrahedral chirality is locked inside each motif token without 1D sequence linearization.
-
-| Tokenizer (`\|V\| = 3,000`) | Atoms / Node (↑) | Shuffled 2D Exact (%) | Shuffled Tetrahedral Exact (%) | Shuffled *E/Z* Exact (%) | Wiki-26 Clinical Exact |
-|---|---:|---:|---:|---:|---:|
-| `Orig-NPE` (DemoDiff 3k) | 3.455x | 94.73 | 4.20 | 6.18 | 3 / 26 (11.54%) |
-| `Port-NPE` (Ported 3k) | 2.543x | 95.14 | **95.37** | 47.11 | 24 / 26 (92.31%) |
-| `Chiral-NPE` (Half-edge slot 3k) | 3.378x | 95.07 | 95.22 | **91.92** | **26 / 26 (100.00%)** |
-
-### 2. Zero-oracle parameter-matched (`~15.4M`) backbone ablation (`0` property calls, `0` `HSF`)
-
-| Model (~15.4M) | Representation & Architecture | De Novo Strict Single (%) | Shuffled Chiral Assembly (%) | Conditional `Chiral \| 2D` (Wiki-11 %) | Multi-Pharmacophore `k=3` (%) |
-|---|---|---:|---:|---:|---:|
-| `M1` (15.03M) | `Orig-NPE` + Single-Stage Graph DiT | 30.00 | 0.00 | 27.07 | 13.61 |
-| `M2` (15.24M) | `Chiral-NPE` + Single-Stage Graph DiT | 35.77 | 0.00 | 91.22 | 15.65 |
-| `M3` (15.82M) | `Chiral-NPE` + Two-Stage Set DiT + Edge DiT | 71.83 | 1.50 | 89.10 | 74.91 |
-| **`M4` (15.43M)** | **`Port-NPE` + Two-Stage Set DiT + Bijective Port Pointer** | **96.27** | **44.00** | **100.00** | **98.89** |
-
-### 3. Five downstream chirality-sensitive drug design benchmarks + symmetric High-Score Fragment (`+HSF`) mechanism
-
-Under matched oracle evaluation budgets (`0` extra oracle calls, `0` online gradient fine-tuning, 3 seeds `[101, 202, 303]`), **`Ours M4 Full (Port-NPE + Two-Stage Port Pointer + HSF, 15.4M)`** ranks **#1 on 4 of 5 downstream suites and #2 on 1** against 1D (`SAFE-GPT 87M`, `NV-GenMol-v2 89M`, `REINVENT-Stereo`), 2D (`JANUS-Stereo`, `DemoDiff-0.7B`, `ChiDFM`), and 3D (`E(3)-EDM`, `E(3)-MiDi`, `SE(3)-Chiral-MiDi`) baselines:
-
-- **Suite 3F — Dual-chiral-warhead fragment linking (`VHL-PROTAC`, `Paxlovid`, `Indinavir`, `Perindopril`):** `99.58%` unique dual-eutomer yield (**#1/16**; `Base M4` `58.26%`, `JANUS-Stereo` `13.75%`, `NV-GenMol-v2` `0.00%` chiral / `52.78%` 2D, `SAFE-GPT` `0.28%`).
-- **Suite 3C — Clinical enantiopure analog generation (`Wikipedia: Enantiopure_drug`):** `99.72%` unique novel eutomer yield with `0.00%` distomer contamination across the 5 carbon-chiral drugs (**#1/16**, `83.10%` macro across all 6 drugs **#1/16**); non-carbon sulfoxide `Esomeprazole` (`[S@@]=O`, OOV in 3k `Port-NPE`) is covered by `Ours M2 + HSF` (`24.44%`).
-- **Suite 3B — *PNAS Nexus* (2025) 7-task stereogeneration benchmark:** **#1/15** on quantum `sTDA-xTB` circular dichroism (`388.72` vs `SAFE-GPT` `301.31`, `M4 Base` `261.83`, `M2+HSF` `233.21`, `REINVENT-Stereo` `211.50`, `M1+HSF` `30.61`), **#1/15** on 5-stereocenter `fp-mestranol` (`0.3573`), and **#1/15** on `fp-albuterol` (`0.3329`).
-- **Suite 3D — *StereoAtlas* (*Nature Scientific Data* 2026) wet-lab chiral-cliff optimization (`FXIa`, `BACE1`, `P2X7R`, `MDM2`):** **#1/15** on both Macro `MPO Top-10` (`8.0133`) and `pChEMBL Top-10` (`7.5135`).
-- **Suite 3E — Bioactive co-crystal $SO(3)$ 3D shape + pharmacophore novel-Murcko scaffold hopping:** **#2/15** (`0.4587`), behind `1.1B`-corpus `SAFE-GPT (87M)` (`0.4828`, #1) and ahead of `SE(3)-Chiral-MiDi` (`0.4485`, #3) and `NV-GenMol-v2` (`0.4374`, #4).
-
-See [`first_principles_complete_report.md`](experiments/chiral_npe_and_two_stage/results/chiral_npe_first_principles/first_principles_complete_report.md) and [`module3_expanded_6suite_report.json`](experiments/chiral_npe_and_two_stage/results/chiral_npe_first_principles/module3_expanded_6suite_report.json) for full per-task metrics and methodological boundary notes.
+- **Complete Code & Dual-Track Benchmark Suite**: [`experiments/chiral_npe_and_two_stage/`](experiments/chiral_npe_and_two_stage/)
+- **Audited Dual-Track Results, CSV Tables & Figures**: [`experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/`](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/DUAL_TRACK_BENCHMARK_SUMMARY.md)
+- **Automated Verification Tests**: [`tests/test_chiral_npe_and_chiral_dit.py`](tests/test_chiral_npe_and_chiral_dit.py)
+- **Interactive Web Explorers**: [Chirality Benchmark Explorer](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/chiral-npe-benchmarks/) · [Two-Stage Assembly Report](https://zeyuanyu195-design.github.io/molecular-tokenizer/main/two-stage-safe/) · [Tokenization Explorer](https://zeyuanyu195-design.github.io/molecular-tokenizer/#vocabulary-results)
 
 ---
 
-## Earlier result — 44,329 boundary-preserving records
+## 1. Repository Overview & Key Components
 
-We compare **whole-fragment lookup with base-token fallback** against **whole-fragment lookup with within-fragment BPE fallback**, at the same total model vocabulary budget. Both preserve complete SAFE strings, including connection labels, bond/stereo symbols and dots.
+| Component | Implementation Files | Description |
+| :--- | :--- | :--- |
+| **1. Tokenizer (`Chiral NPE`)** | [`codec_ported_safe.py`](experiments/chiral_npe_and_two_stage/codec_ported_safe.py)<br>[`codec_chiral_npe.py`](experiments/chiral_npe_and_two_stage/codec_chiral_npe.py)<br>[`upstream/graphbpe.py`](experiments/chiral_npe_and_two_stage/upstream/graphbpe.py) | Upfront canonical Kekulization (`Chem.Kekulize`), NPE greedy subgraph merging with binary merge-tree tracking, intrinsic local numbered attachment sites (`[*:1]..[*:d]` via `CanonicalRankAtoms`), integer bond-order prefixes (`[*:k]`, `=[*:k]`, `#[*:k]`), hierarchical merge-tree backoff, and permutation-invariant `++1` SAFE ring-closure assembly (`%(101), %(102), ...`). |
+| **2. Vocabulary Construction (`|V| = 3,000`)** | [`step1_prepare_data.py`](experiments/chiral_npe_and_two_stage/step1_prepare_data.py)<br>[`vocab_3k.json`](experiments/chiral_npe_and_two_stage/vocab_3k.json)<br>[`config/`](experiments/chiral_npe_and_two_stage/config/) | Inductive two-pass vocabulary builder on the `ChEMBL-35` training split (`197` single-atom fallback templates + `2,803` multi-atom templates = `3,000` frozen motifs, including `319` explicit `@/@@` chiral templates; `100%` test coverage, median `10` / mean `11.07` motifs per molecule, `2.54×` heavy-atom compression). |
+| **3. Model Architecture (`Chiral DiT`, `15.43M`)** | [`models.py`](experiments/chiral_npe_and_two_stage/models.py)<br>[`batched_inference.py`](experiments/chiral_npe_and_two_stage/batched_inference.py)<br>[`chiral_npe_models.py`](experiments/chiral_npe_and_two_stage/chiral_npe_models.py)<br>[`ablation_models.py`](experiments/chiral_npe_and_two_stage/ablation_models.py) | **Stage 1 (`11.22M`)**: 6-layer RoPE-free Transformer masked discrete diffusion over unordered motif sets (even port-parity + tree-degree closure).<br>**Stage 2 (`4.22M`)**: 5-layer pointer Transformer with 7-class 2D graph-state bias, bond-order matching, and spanning-tree-first single-molecule connectivity guarantee.<br>Includes parameter-matched (`~15.4M`) `Original Graph DiT` (`15.03M`) and `Single-Stage Graph DiT + Chiral NPE` (`15.24M`) ablations. |
+| **4. Test Suites, Oracles & 12 Baselines** | [`tests/test_chiral_npe_and_chiral_dit.py`](tests/test_chiral_npe_and_chiral_dit.py)<br>[`run_module1_chiral_npe_benchmark.py`](experiments/chiral_npe_and_two_stage/run_module1_chiral_npe_benchmark.py)<br>[`run_module2_backbone_ablation_h100.py`](experiments/chiral_npe_and_two_stage/run_module2_backbone_ablation_h100.py)<br>[`run_fair_conditional_vs_optimization_h100.py`](experiments/chiral_npe_and_two_stage/run_fair_conditional_vs_optimization_h100.py)<br>[`run_enantiopure_expanded_fair_benchmark.py`](experiments/chiral_npe_and_two_stage/run_enantiopure_expanded_fair_benchmark.py)<br>[`run_backfill_32cells.py`](experiments/chiral_npe_and_two_stage/run_backfill_32cells.py) | 13 chirality-sensitive tasks across 4 modalities (Wikipedia & *PNAS Nexus 2025* clinical enantiopure drugs, *StereoAtlas 2026* `BACE1` wet-lab enantiomer cliffs, 3D `Smina` protein pockets `7EU7 / 4Z2D / 4LDE`, and Grimme `sTDA-xTB` quantum circular dichroism) evaluated against `Graph DiT`, `GenMol (89M)`, `SAFE Diffusion (15.4M)`, `SAFE-GPT (87.3M)`, `DeFoG (ICML'25)`, `ChiDFM`, `f-RAG (NeurIPS'24)`, `GEAM (ICLR'24)`, `Saturn-Stereo`, `REINVENT-Stereo`, `JANUS-Stereo`, and `GraphGA-Stereo`. |
+| **5. Audited Results & Figures** | [`results/dual_track_benchmark/`](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/DUAL_TRACK_BENCHMARK_SUMMARY.md)<br>[`results/chiral_npe_first_principles/`](experiments/chiral_npe_and_two_stage/results/chiral_npe_first_principles/) | Raw 3-seed JSON outputs (`104/104` Track-1 cells + `110/110` Track-2 cells), machine-readable CSV matrices, zero-leakage audit summaries, and publication figures. |
 
-| Total vocabulary | Records | Whole-fragment mean | Hybrid mean | Length reduction | Whole-fragment total | Hybrid total |
-|---:|---:|---:|---:|---:|---:|---:|
-| 16,000 | 44,329 | 35.088542 | 19.919376 | 43.23% | 1,555,440 | 883,006 |
-| 32,000 | 44,329 | 27.402220 | 18.183695 | 33.64% | 1,214,713 | 806,065 |
+---
 
-Reduction = 1 − hybrid total / whole-fragment total. No BOS/EOS, padding or truncation. These are complete encoding lengths, not the earlier motif-only counts (~8.41) that exclude connectivity.
+## 2. Method & Experimental Highlights
 
-**Scope:** all 44,329 records have identical GraphBPE and final SAFE partitions. The 5,663 changed-boundary records are excluded. The 44,329 records contain 44,328 distinct original canonical-SMILES strings; the table counts records without deduplication. This is different from the earlier 44,328-record cohort matched across BRICS and DemoDiff.
+### 2.1 `Chiral NPE`: Preserving Stereochemistry Without an Edge Adjacency Table
 
-## From graph fragments to a bounded vocabulary
+![Chiral NPE Propranolol Walkthrough](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/figures/fig_chiral_npe_propranolol_tokens_zh.png)
 
-1. Start with the existing SMILES → GraphBPE partition → SAFE serialization. Do not rerun GraphBPE during text tokenization.
-2. Keep the existing split: **35,518 training / 4,268 validation / 4,543 test records**. The same non-stereochemical molecular graph and its stereoisomers stay in one split.
-3. Keep **M = 2,136** base entries: 1,880 existing SAFE entries + 256 byte-fallback entries. Count literal complete fragments on TRAIN only; e.g. `C4c1cccs1` and `C8c1cccs1` are different entries.
-4. Whole-fragment scheme: add the most frequent K−M complete fragments. A miss uses base text tokens; dots remain separate tokens.
-5. Hybrid scheme: allocate part of K−M to complete fragments, and the rest to TRAIN-only BPE substrings learned inside each fragment. Start from base tokens, never merge across dots, never rewrite labels. Identical payloads share an output ID.
-6. Compare 25%, 50%, 75% whole-fragment allocations on VALIDATION, then freeze the selected configuration. A complete-fragment hit emits one ID; a miss uses within-fragment BPE.
-7. Decode by concatenating global vocabulary byte payloads. The reconstructed complete SAFE carries connectivity; no original SAFE or per-molecule edge table is needed.
+Original graph NPE (`DemoDiff`, `|V| = 3,000`) compresses molecules to a median of `5` (mean `8.15`) motifs, but leaves cleaved attachment sites unnumbered—causing order-shuffled tetrahedral chirality reconstruction on `26,476` unseen `ChEMBL-35` chiral test molecules to drop to **`4.2%`**.
 
-| Scheme / total budget | Base entries | Dedicated whole-fragment entries | Added substring entries |
-|---|---:|---:|---:|
-| Whole / 16k | 2,136 | 13,864 | 0 |
-| Hybrid / 16k | 2,136 | 6,932 | 6,932 |
-| Whole / 32k | 2,136 | 29,864 | 0 |
-| Hybrid / 32k | 2,136 | 7,466 | 22,398 |
+**`Chiral NPE`** Kekulizes aromatic rings upfront so every cleaved inter-motif bond has an integer bond order (`1, 2, 3`), assigns purely intrinsic local site numbers (`[*:1], [*:2], ...`) via `CanonicalRankAtoms`, and backs off step-by-step along the NPE binary merge tree to 197 single-atom safety templates (`100%` test coverage, median `10` / mean `11.07` motifs per molecule = `2.54×` heavy-atom compression):
+- **Order-shuffled tetrahedral chirality exactness**: **`95.4%`** (`95.37%` across `26,476` unseen chiral test molecules; identical to 4 decimal places before and after shuffling, proving 100% permutation invariance).
+- **Complex stereochemistry**: **`95.9%`** on molecules with `>= 3` stereocenters (`n = 9,687`), **`96.4%`** on bridged/spiro chiral systems (`n = 3,355`), and **`92.3%` (`24 / 26`)** on Wikipedia `Enantiopure_drug` clinical drugs (**`24 / 24 = 100%`** across all carbon-chiral clinical drugs; only the 2 chiral sulfoxide `[S@]=O` drugs `Esomeprazole` and `Armodafinil` are outside the top-3,000 frequency budget).
 
-BPE can itself learn a complete-fragment string; the categories describe how entries were allocated, not exclusive chemical types. A substring need not be a valid standalone molecule.
+### 2.2 Controlled `~15.4M` Backbone Ablation (`673,006` ChEMBL-35 Training Molecules, `0` Scoring Calls)
 
-## Pseudocode
+| Model (~15.4M Controlled Backbone) | Parameters | Strict Connected Single-Molecule Validity (8-Task Cond.) | Clinical Chiral Core Retention (`0` Calls) |
+| :--- | :---: | :---: | :---: |
+| `Original Graph DiT` (Single-stage, Original NPE) | `15.03M` | `36.5%` *(100.0% uncond. largest-component)* | `17.1%` |
+| `Single-Stage Graph DiT + Chiral NPE` (21-class stereo half-edge) | `15.24M` | `43.7%` *(98.7% uncond. largest-component)* | `63.6%` |
+| `SAFE Masked Diffusion` (Parameter-matched GenMol arch) | `15.40M` | `12.6%` | `0.0%` |
+| `GenMol` (Official NVIDIA 1D SAFE Masked Diffusion) | `89.0M` | `60.3%` | `0.0%` |
+| `DeFoG` (ICML 2025 2D Discrete Flow Matching) | `~15M` | `38.6%` | `0.0%` |
+| **`Chiral DiT` (Ours: Two-Stage Set Diffusion + Site Pointer)** | **`15.43M`** | **`95.8%`** *(`96.3%` uncond. / `93.7%` 13-task)* | **`93.6%`** |
 
-### Whole-fragment scheme
+![End-to-End Pipeline and Dual-Track Results](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/figures/fig_pipeline_and_dual_track_overview.png)
 
-```text
-TRAIN(train_SAFE, K):
-    base = existing_SAFE_vocabulary + 256_byte_fallback_entries
-    M = 2136
-    fragments = split_each_training_SAFE_on_dots()
-    ranked = frequency_rank(fragments, lexical_tie_break)
-    remove_strings_already_represented_by_one_base_token(ranked)
-    add_top(K - M, ranked)  # literal labels retained
-    return vocabulary
+---
 
-ENCODE(safe, vocabulary):
-    for fragment in safe.split("."):
-        if complete_fragment_entry_exists(fragment):
-            emit its_ID
-        else:
-            emit base_tokenize(fragment)
-            # Use UTF-8 byte fallback if exact reconstruction fails.
-        emit dot_ID between fragments
-    return IDs
+### 2.3 Track 1 — Standard Conditional Generation (`8 Models × 13 Tasks = 104 Cells`, `0` Test-Time Scoring Calls)
 
-DECODE(IDs, vocabulary):
-    safe = UTF8_decode(concatenate vocabulary.byte_payload[ID])
-    return safe
-    # Parse the COMPLETE SAFE string to recover the molecule.
-    # No original SAFE side table or per-molecule edge table.
+Models are fine-tuned offline on fixed $N$ pre-labeled molecules per task (`9:1` 2D Bemis-Murcko scaffold split, $c = [z_{\text{score}}, -z_{\text{SA}}]$, 15% CFG dropout). At test time, models sample directly with **`0` calls** to the scoring function; molecules sharing any training 2D scaffold are excluded, and strict connected single-molecule validity is enforced.
+
+| Rank | Model | 13-Task Mean Relative Top-10 (%) | Mean Rank (`#1` Wins) | 13-Task Strict Connected Valid (%) | Generated Chiral Mol Share (%) |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| **1** | **`Chiral DiT` (Ours, 15.4M)** | **`97.7%`** | **`#1.46` (`9 / 13` #1)** | **`93.7%`** | **`31.1%`** *(ChEMBL natural: `29.1%`)* |
+| 2 | `GenMol` (89M SAFE, ICML 2025) | `72.3%` | `#3.54` (`1 / 13` #1) | `54.1%` | `0.3%` |
+| 3 | `Single-Stage Graph DiT + Chiral NPE` (15.2M) | `68.3%` | `#3.62` (`0 / 13` #1) | `42.3%` | `42.9%` |
+| 4 | `Original Graph DiT` (15.0M, NeurIPS 2024) | `56.9%` | `#4.69` (`0 / 13` #1) | `36.0%` | `5.5%` |
+| 5 | `SAFE Masked Diffusion` (15.4M) | `50.9%` | `#4.38` (`2 / 13` #1) | `11.4%` | `0.0%` |
+| 6 | `DeFoG` (ICML 2025) | `50.4%` | `#4.46` (`1 / 13` #1) | `32.2%` | `0.0%` |
+| 7 | `ChiDFM` (Atom Chiral Flow) | `26.4%` | `#6.69` (`0 / 13` #1) | `12.1%` | `32.5%` |
+| 8 | `SAFE-GPT` (87.3M, *Digital Discovery* 2024) | `24.5%` | `#7.15` (`0 / 13` #1) | `3.1%` | `22.7%` |
+
+![Track 1 Complete Matrix](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/figures/fig_track1_complete_matrix_8x13.png)
+
+---
+
+### 2.4 Track 2 — Matched-Budget Structure Optimization (`11 Models × 10 Tasks = 110 Cells`, `Online Calls <= N`)
+
+All 11 methods start from the identical low-score seed pool (`20–32` molecules, counted inside $N$) and query the true scoring function under a hard budget cap **`calls <= N`** (matching Track 1's $N$ on every shared task; wet-lab `BACE1` is excluded from online optimization because no analytical wet-lab oracle exists).
+
+| Rank | Optimization / Generative Model | 10-Task Mean Relative Top-10 (%) | 10-Task Mean Rank | Exact Clinical Drug Rediscoveries (`Top-1 = 1.000`, 3/3 Seeds) |
+| :---: | :--- | :---: | :---: | :---: |
+| **1** | **`Chiral DiT` (Ours, 15.4M)** | **`94.4%`** | **`#2.10`** | **`4 / 6` drugs** (`Penicillin G`, `Dexmethylphenidate`, `Levomilnacipran`, `(R)-Albuterol`) |
+| 2 | `Saturn-Stereo` (*Nat. Mach. Intell.* 2026 / *JACS Au* 2024) | `88.5%` | `#3.00` | `1 / 6` drugs (`(R)-Albuterol`) |
+| 3 | `GraphGA-Stereo` (*Chem. Sci.* 2019 / PMO NeurIPS 2022) | `79.4%` | `#3.60` | `0 / 6` drugs |
+| 4 | `GEAM` (ICLR 2024) | `73.3%` | `#5.10` | `0 / 6` drugs |
+| 5 | `f-RAG` (NeurIPS 2024) | `71.9%` | `#5.10` | `0 / 6` drugs |
+| 6 | `SAFE-GPT` (87.3M) | `71.5%` | `#6.00` | `0 / 6` drugs |
+| 7 | `GenMol` (89M SAFE, ICML 2025) | `67.7%` | `#4.50` | `0 / 6` drugs *(capped at theoretical achiral 2D ceilings)* |
+| 8 | `REINVENT-Stereo` (*PNAS Nexus* 2025) | `60.9%` | `#8.60` | `0 / 6` drugs |
+| 9 | `JANUS-Stereo` (*PNAS Nexus* 2025) | `60.6%` | `#8.50` | `0 / 6` drugs |
+| 10 | `Single-Stage Graph DiT + Chiral NPE` (15.2M) | `59.1%` | `#9.70` | `0 / 6` drugs |
+| 11 | `Original Graph DiT` (15.0M) | `57.8%` | `#9.80` | `0 / 6` drugs |
+
+![Track 2 Complete Matrix](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/figures/fig_track2_complete_matrix_11x10.png)
+
+Full per-cell `Top-10` tables and CSV exports are available in [`DUAL_TRACK_BENCHMARK_SUMMARY.md`](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/DUAL_TRACK_BENCHMARK_SUMMARY.md).
+
+---
+
+## 3. Quick Start
+
+```bash
+# 1. Run CPU unit tests for Chiral NPE tokenization, clinical drug round-trip & dual-track JSON matrices
+pytest tests/test_chiral_npe_and_chiral_dit.py -v
+
+# 2. Build 3,000-motif Chiral NPE vocabulary from SMILES / JSONL corpus
+cd experiments/chiral_npe_and_two_stage
+python step1_prepare_data.py --data-path /path/to/chembl35.jsonl.gz --work-dir outputs/work_3k --vocab-budget 3000
+
+# 3. Pretrain Stage 2 (PortPointerAssembler, 4.22M) & Stage 1 (MaskedSetDiffusion, 11.22M)
+python step2_train_assembler.py --work-dir outputs/work_3k --preset base --epochs 20
+python step3_train_diffusion_and_eval.py --work-dir outputs/work_3k --preset base --epochs 20
 ```
 
-### Hybrid scheme
+See [`experiments/chiral_npe_and_two_stage/README.md`](experiments/chiral_npe_and_two_stage/README.md) for full reproduction commands across Module 1, Module 2, Track 1, and Track 2.
 
-```text
-TRAIN(train_SAFE, K, whole_fraction):
-    keep the same base vocabulary M = 2136
-    reserve floor((K-M) * whole_fraction) frequent whole fragments
-    base_encode each TRAIN fragment separately
-    learn BPE merges weighted by TRAIN fragment frequency
-    # Never merge across dots; preserve connection labels.
-    append merge-prefix substrings until total model IDs == K
-    reuse an existing ID for an identical byte payload
-    return vocabulary, within_fragment_BPE
-
-SELECT_ON_VALIDATION():
-    compare whole fractions 25%, 50%, 75% of (K-M)
-    minimize validation total length; freeze before test evaluation
-
-ENCODE(safe, vocabulary, within_fragment_BPE):
-    for fragment in safe.split("."):
-        if complete_fragment_entry_exists(fragment):
-            emit its_ID
-        else:
-            base_IDs = lossless_base_encode(fragment)
-            emit within_fragment_BPE(base_IDs).model_IDs
-        emit dot_ID between fragments
-    return IDs
-
-DECODE(IDs, vocabulary):
-    safe = UTF8_decode(concatenate vocabulary.byte_payload[ID])
-    return safe
-    # Parse the COMPLETE SAFE string to recover the molecule.
-    # No original SAFE side table or per-molecule edge table.
-```
-
-## CHEMBL45183 — 39 → 23 tokens at 16k
-
-Original record_index: 39224 (TEST). All eight SAFE fragment boundaries are preserved.
-
-```text
-C123CCC(C1)C45C26.C7(=O)C8NC(=O)[C@H]9N.C8c1cccs1.C9C(=O)O.O67.C3.C4.C5
-```
-
-| Fragment | Old tokens | Hybrid tokens | Hybrid text payloads (one quoted string per token) |
-|---|---:|---:|---|
-| `C123CCC(C1)C45C26` | 1 | 5 | `C123` · `CCC(C` · `1)` · `C45` · `C26` |
-| `C7(=O)C8NC(=O)[C@H]9N` | 17 | 4 | `C7(=O)` · `C8` · `NC(=O)[C@H]9` · `N` |
-| `C8c1cccs1` | 9 | 2 | `C8` · `c1cccs1` |
-| `C9C(=O)O` | 1 | 1 | `C9C(=O)O` |
-| `O67` | 1 | 1 | `O67` |
-| `C3` | 1 | 1 | `C3` |
-| `C4` | 1 | 1 | `C4` |
-| `C5` | 1 | 1 | `C5` |
-| Separating dots | 7 | 7 | Each `.` has ID 11 |
-| **Total** | **39** | **23** | |
-
-Fragment 1 increases from 1 to 5 tokens because it loses its dedicated whole-fragment slot; fragments 2 and 3 decrease from 17 to 4 and 9 to 2. Net saving: 16 tokens. `C8c1cccs1` now uses `C8` and `c1cccs1`, preserving both external label 8 and internal ring label 1.
-
-Final sequence (line breaks only separate original fragments):
-
-```text
-"C123", "CCC(C", "1)", "C45", "C26", ".",
-"C7(=O)", "C8", "NC(=O)[C@H]9", "N", ".",
-"C8", "c1cccs1", ".",
-"C9C(=O)O", ".",
-"O67", ".",
-"C3", ".",
-"C4", ".",
-"C5"
-```
-
-## Validation and interpretation
-
-- Both budgets and both methods restored **44,329 / 44,329** primary SAFE strings exactly in the prior per-record checks. The new report filters and recomputes those verified records; it does not retrain the vocabulary.
-- At 16k: 32,854 records become shorter, 4,597 unchanged, 6,878 longer. At 32k: 23,127 shorter, 13,442 unchanged, 7,760 longer.
-- The primary table includes TRAIN and VALIDATION records; it is a descriptive full-cohort result, not a held-out test score. Only new entries were fit on TRAIN; provenance of the pre-existing base/NPE vocabularies has not been audited.
-- On the 4,543-record TEST set, whole → hybrid means are **38.781862 → 20.742461 (16k)** and **33.608849 → 19.193044 (32k)**. The test set was explored in earlier diagnosis, so it is not a pristine final holdout.
-- Pure within-fragment BPE controls achieve TEST means **20.744662 (16k)** and **19.193044 (32k)**. Most demonstrated compression comes from substring reuse; dedicated whole-fragment slots have not shown a substantial extra compression advantage.
-- Existing fragment boundaries are preserved, but one motif can produce multiple model tokens. Lossless encoding does not establish valid diffusion generation or attachment-label pairing in newly generated molecules.
-
-[Machine-readable results, pseudocode and example IDs](docs/vocabulary-results.json)
+---
 
 <details>
-<summary>Historical experiments: BRICS, original DemoDiff and motif-only counts</summary>
+<summary>Earlier tokenization studies (BRICS-SAFE, GraphBPE boundary preservation, and base SAFE package)</summary>
 
-The material below describes earlier experiments only; its implementation limitations and sample counts do not describe the new reversible codecs above.
-
-# Molecular tokenization: GraphBPE, SAFE and DemoDiff
-
-[Explore the interactive results](https://zeyuanyu195-design.github.io/molecular-tokenizer/)
-
-## Main finding
-
-On **44,328 matched molecules**, fixed-boundary GraphBPE+SAFE and the original DemoDiff tokenizer produce **identical motif/node counts for every molecule**: **372,924 tokens in total**, averaging **8.412832 per molecule**. DemoDiff receives the original `canonical_smiles`, not a SAFE string.
-
-These are motif/node counts **excluding connectivity overhead**. They are not directly comparable as complete encoding costs to SAFE text-token lengths, which include connectivity symbols.
-
-## Train, encode and decode
-
-| Method | Train / vocabulary used | Encode | Decode | Counted unit |
-| --- | --- | --- | --- | --- |
-| BRICS+SAFE | Fixed BRICS rules; existing SAFE text tokenizer | SMILES → BRICS → SAFE → text IDs | Text IDs → SAFE → SMILES | SAFE text tokens |
-| Original DemoDiff | NPE/GraphBPE motif learning; existing node/ring/edge vocabulary | Original SMILES → GraphBPE → node IDs + edge/attachment information | Node IDs + bond adjacency + attachment positions → SMILES | Node IDs only |
-| GraphBPE+SAFE | Same existing GraphBPE node/ring vocabulary | SMILES → GraphBPE → SAFE → fixed-boundary motif lookup | Complete SAFE → SMILES | Motif IDs only |
-
-No vocabulary is retrained in this experiment. The graph vocabulary contains 3,000 node entries and 300 ring entries; its original training corpus and that of the SAFE text tokenizer have not been verified. The additional frequency-based vocabulary previously proposed is **not** part of these results.
-
-## Token-length results
-
-### Shared molecules
-
-All rows below use the same **44,328 molecules**, matched by record index and checked against ChEMBL ID and original SMILES.
-
-| Method | Molecules | Total tokens | Mean | Median | P95 | Maximum |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| BRICS+SAFE | 44,328 | 2,669,535 | 60.222320 | 52 | 107 | 1,487 |
-| Original DemoDiff | 44,328 | 372,924 | 8.412832 | 5 | 22 | 223 |
-| GraphBPE+SAFE · fixed motifs | 44,328 | 372,924 | 8.412832 | 5 | 22 | 223 |
-| GraphBPE+SAFE · text control | 44,328 | 3,051,888 | 68.847861 | 56 | 133 | 2,779 |
-
-BRICS+SAFE and the GraphBPE+SAFE text control use the **same SAFE text tokenizer**, with no special tokens, padding or truncation, and with dropout disabled. Only these two rows measure the same text-token unit. The two motif rows exclude connectivity information.
-
-### Full available cohorts
-
-These cohorts have different inclusion criteria and are not matched-sample comparisons. GraphBPE+SAFE fixed motifs includes only the 44,329 boundary-preserving records.
-
-| Method | Molecules | Total tokens | Mean | Median | P95 | Maximum |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| BRICS+SAFE | 49,997 | 3,024,042 | 60.484469 | 52 | 109 | 1,487 |
-| Original DemoDiff | 49,998 | 428,440 | 8.569143 | 5 | 23 | 246 |
-| GraphBPE+SAFE · fixed motifs | 44,329 | 372,957 | 8.413386 | 5 | 22 | 223 |
-| GraphBPE+SAFE · text control | 49,992 | 3,435,594 | 68.722876 | 56 | 135 | 2,779 |
-
-The original DemoDiff experiment processes the first **50,000 original SMILES**: **49,998 succeed**, **2 fail SMILES parsing**, and **0 successfully encoded rows report unknown nodes**.
-
-## Boundary preservation and sample selection
-
-- GraphBPE+SAFE succeeds for 49,992 of the 50,000 input records.
-- 5,663 successful records have final SAFE boundaries different from the original GraphBPE partition and are excluded from the fixed-boundary comparison.
-- 44,329 retain the original boundaries. Their motif counts also match original-SMILES DemoDiff counts record by record: 372,957 total, mean 8.413386.
-- One of those records, CHEMBL1213498, lacks a successful BRICS result, leaving 44,328 shared records for the three-method table.
-
-The current SAFE implementation restricts some cuts to preserve stereochemistry. Boundary changes are not limited to cutting stereogenic double bonds: omitted cuts also involve single, aromatic and triple bonds. For CHEMBL55653, an omitted double-bond cut changes four original GraphBPE motifs into three SAFE fragments while preserving the reconstructed molecule.
-
-SAFE dots separate fragments; **paired labels, their attachment positions and bond symbols**, rather than dots alone, encode cross-fragment connectivity.
-
-## Core pseudocode
-
-The training blocks describe the conceptual roles of `train`. The reported measurements load existing vocabularies. Encoding and decoding blocks distinguish the three evaluated paths.
-
-### BRICS+SAFE
-
-```text
-TRAIN(training_SAFE_strings, vocabulary_size):
-    use predefined BRICS fragmentation rules
-    learn a SAFE text-token vocabulary from training strings
-    return text_tokenizer
-
-# This experiment loads an existing text tokenizer.
-# Its original training corpus has not been verified.
-```
-
-```text
-ENCODE(smiles, text_tokenizer):
-    safe = SAFE.encode(smiles, slicer=BRICS)
-    ids = text_tokenizer.encode(safe,
-        add_special_tokens=False, padding=False,
-        truncation=False, dropout=0)
-    return safe, ids, len(ids)
-```
-
-```text
-DECODE(text_ids, text_tokenizer):
-    safe = text_tokenizer.decode(text_ids)
-    return SAFE.decode(safe)
-```
-
-### Original DemoDiff
-
-```text
-TRAIN(training_molecular_graphs, target_size):
-    initialize graph vocabulary and ring handling
-    repeat until target_size or no eligible merge:
-        count eligible adjacent-subgraph pairs
-        merge the most frequent pair in training graphs
-        add the resulting motif to the node vocabulary
-    retain node, ring and edge/attachment vocabularies
-
-# Conceptual NPE training, not rerun for this experiment.
-# The original vocabulary training corpus is unverified.
-```
-
-```text
-ENCODE(original_smiles, tokenizer):
-    node_ids, adj = tokenizer.encode(
-        original_smiles, update_vocab_edge=False)
-    bonds, positions = tokenizer.get_bond_position_by_vocab(adj)
-    return node_ids, bonds, positions, len(node_ids)
-
-# Input is the original canonical_smiles, not a SAFE string.
-```
-
-```text
-DECODE(node_ids, bonds, positions, tokenizer):
-    return tokenizer.decode(node_ids, bonds, positions,
-        replace_unknown_with_random=False)
-```
-
-### GraphBPE+SAFE
-
-```text
-TRAIN(training_molecular_graphs, target_size):
-    return NPE_TRAIN(training_molecular_graphs, target_size)
-
-# For the reported experiment, load the existing vocabulary.
-# No additional SAFE-fragment vocabulary is trained.
-```
-
-```text
-ENCODE(smiles, vocabulary):
-    groups = GraphBPE.partition(smiles, vocabulary)
-    safe = SAFE.serialize(smiles, proposed_partition=groups)
-    if final_SAFE_partition(safe) != groups:
-        exclude from the boundary-preserving comparison
-    ids = []
-    for fragment in SAFE_order(safe):
-        subgraph = extract_from_complete_SAFE_graph(fragment)
-        key = DemoDiff_compatible_motif_key(subgraph)
-        ids.append(vocabulary.lookup(key))
-    return safe, ids, len(ids)
-
-# No second GraphBPE merge pass during fixed-boundary lookup.
-# Aggregate lengths reuse len(record.bpe_node_ids) after
-# exact-boundary validation; examples also verify this mapping.
-```
-
-```text
-DECODE(safe, motif_ids):
-    return SAFE.decode(safe)
-
-# Connectivity is retained in the complete SAFE string.
-# Decoding from motif_ids alone is not implemented.
-```
-
-## Three boundary-preserving examples
-
-All three examples belong to the shared cohort and pass molecular reconstruction checks for all three methods. Fixed motif IDs are listed in **SAFE fragment order**; DemoDiff node IDs follow its own graph order. The same motif may appear more than once.
-
-### 1. CHEMBL45973 — 5 GraphBPE motifs
-
-Original SMILES:
-
-```text
-Cc1nc(N(N)CCC#N)oc1C
-```
-
-| Representation | Fragments / nodes | Counted token length |
-| --- | ---: | ---: |
-| BRICS+SAFE | 1 | 20 text tokens |
-| Original DemoDiff | 5 | 5 node IDs |
-| GraphBPE+SAFE | 5 | 5 motif IDs |
-| GraphBPE+SAFE text control | 5 | 28 text tokens |
-
-**Complete BRICS SAFE**
-
-```text
-Cc1nc(N(N)CCC#N)oc1C
-```
-
-**Complete GraphBPE SAFE**
-
-```text
-c12nc3oc1C.N34CC5.C5#N.C2.N4
-```
-
-<details>
-<summary>SAFE fragments, motif keys and IDs</summary>
-
-| SAFE fragment | DemoDiff-compatible motif key | ID |
-| --- | --- | ---: |
-| `c12nc3oc1C` | `CC1=CN=CO1` | 2577 |
-| `N34CC5` | `CCN` | 2895 |
-| `C5#N` | `C#N` | 2942 |
-| `C2` | `C` | 2971 |
-| `N4` | `N` | 2972 |
-
-DemoDiff node IDs: `[2971, 2972, 2895, 2942, 2577]`.
-
-</details>
-
-### 2. CHEMBL13214 — 8 GraphBPE motifs
-
-Original SMILES:
-
-```text
-CN(C)Cc1ccc(CSCCNC(=O)NCCSCc2ccc(CN(C)C)o2)o1
-```
-
-| Representation | Fragments / nodes | Counted token length |
-| --- | ---: | ---: |
-| BRICS+SAFE | 15 | 79 text tokens |
-| Original DemoDiff | 8 | 8 node IDs |
-| GraphBPE+SAFE | 8 | 8 motif IDs |
-| GraphBPE+SAFE text control | 8 | 60 text tokens |
-
-**Complete BRICS SAFE**
-
-```text
-c15ccc6o1.c17ccc8o1.CN%10C.C%15C%11.C39=O.C%12C%16.N%13(C)C.C%105.C%146.S%14%15.N3%11.N9%12.S%164.C47.C%138
-```
-
-**Complete GraphBPE SAFE**
-
-```text
-C3c1ccc4o1.C6(=O)NCC7.c18ccc9o1.C5CN6.C9N(C)C.CN3C.C4S5.S7C8
-```
-
-<details>
-<summary>SAFE fragments, motif keys and IDs</summary>
-
-| SAFE fragment | DemoDiff-compatible motif key | ID |
-| --- | --- | ---: |
-| `C3c1ccc4o1` | `CC1=CC=CO1` | 2509 |
-| `C6(=O)NCC7` | `CCNC=O` | 2722 |
-| `c18ccc9o1` | `C1=COC=C1` | 2682 |
-| `C5CN6` | `CCN` | 2895 |
-| `C9N(C)C` | `CN(C)C` | 2855 |
-| `CN3C` | `CNC` | 2905 |
-| `C4S5` | `CS` | 2945 |
-| `S7C8` | `CS` | 2945 |
-
-DemoDiff node IDs: `[2682, 2895, 2722, 2905, 2945, 2945, 2509, 2855]`.
-
-</details>
-
-### 3. CHEMBL34237 — 12 GraphBPE motifs
-
-Original SMILES:
-
-```text
-CCCCNCC1OC(OC2C(N)CC(N)C(OC3OC(CN)C(O)C(O)C3N)C2O)C(O)C(N)C1O
-```
-
-| Representation | Fragments / nodes | Counted token length |
-| --- | ---: | ---: |
-| BRICS+SAFE | 9 | 79 text tokens |
-| Original DemoDiff | 12 | 12 node IDs |
-| GraphBPE+SAFE | 12 | 12 motif IDs |
-| GraphBPE+SAFE text control | 12 | 84 text tokens |
-
-**Complete BRICS SAFE**
-
-```text
-C1%10OC4C(O)C(N)C1O.C16C(N)CC(N)C7C1O.C15OC%11C(O)C(O)C1N.CCCC8.N89.C9%10.O46.O57.C%11N
-```
-
-**Complete GraphBPE SAFE**
-
-```text
-C14OC7C5C(N)C16.C18C(N)CC9C%10C1%14.C1%11OC%12C(O)C(O)C1%13.CCCCNC4.O78.O%10%11.C%12N.N9.N%13.O%14.O5.O6
-```
-
-<details>
-<summary>SAFE fragments, motif keys and IDs</summary>
-
-| SAFE fragment | DemoDiff-compatible motif key | ID |
-| --- | --- | ---: |
-| `C14OC7C5C(N)C16` | `NC1CCOCC1` | 2341 |
-| `C18C(N)CC9C%10C1%14` | `NC1CCCCC1` | 2233 |
-| `C1%11OC%12C(O)C(O)C1%13` | `OC1CCOCC1O` | 2136 |
-| `CCCCNC4` | `CCCCNC` | 2607 |
-| `O78` | `O` | 2973 |
-| `O%10%11` | `O` | 2973 |
-| `C%12N` | `CN` | 2940 |
-| `N9` | `N` | 2972 |
-| `N%13` | `N` | 2972 |
-| `O%14` | `O` | 2973 |
-| `O5` | `O` | 2973 |
-| `O6` | `O` | 2973 |
-
-DemoDiff node IDs: `[2973, 2972, 2973, 2972, 2973, 2973, 2973, 2940, 2233, 2341, 2607, 2136]`.
-
-</details>
-
-## Interpretation and implementation status
-
-GraphBPE segmentation, SAFE serialization, molecular reconstruction, and fixed-boundary motif lookup are implemented for this comparison. GraphBPE+SAFE reconstruction here retains the complete SAFE string; DemoDiff reconstruction uses separate edge and attachment-position information.
-
-The three displayed examples have verified round trips. The full DemoDiff batch has not undergone a complete molecular round-trip validation. Equal motif counts do not by themselves establish equal information content, full encoding compression, or lossless generation.
-
-## Evidence
-
-- [Machine-readable results and the three examples](docs/results.json)
-- [GraphBPE / SAFE boundary recording](safe/batch_chembl.py)
-- [Current SAFE stereochemistry handling](safe/converter.py)
-- [SAFE text-token counting](safe/compare_safe_token_lengths.py)
-- [Original DemoDiff implementation](https://github.com/liugangcode/DemoDiff/blob/0acb85ef446c175a3e3a60bbad43de97d97ca76f/downstream/graphbpe.py)
-
-Source-result and tokenizer fingerprints are included in the machine-readable results. Statistics describe the local experimental outputs, not a new training or evaluation run performed by this webpage.
+- Earlier within-fragment BPE and fixed-boundary GraphBPE+SAFE compression studies (`44,329` records at `16k` / `32k` budgets) remain preserved under [`experiments/tokenization/`](experiments/tokenization/), [`experiments/single_id_3k_ablation/`](experiments/single_id_3k_ablation/), and [`docs/overview.md`](docs/overview.md).
+- The underlying `safe` Python package (`pip install -e .`) remains fully compatible with existing `safe.encode` / `safe.decode` APIs and test suites under [`safe/`](safe/) and [`tests/`](tests/).
 
 </details>

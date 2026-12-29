@@ -1,0 +1,50 @@
+{
+  "E1_dextromethorphan": {
+    "count": 3000,
+    "chiral_fraction": 0.65,
+    "score_mean": 0.099,
+    "score_std": 0.0352,
+    "score_p90": 0.1439,
+    "score_max": 0.3182
+  },
+  "E2_benzylpenicillin": {
+    "count": 3000,
+    "chiral_fraction": 0.65,
+    "score_mean": 0.1219,
+    "score_std": 0.0397,
+    "score_p90": 0.1752,
+    "score_max": 0.339
+  },
+  "E3_dexmethylphenidate": {
+    "count": 3000,
+    "chiral_fraction": 0.65,
+    "score_mean": 0.1194,
+    "score_std": 0.0434,
+    "score_p90": 0.1736,
+    "score_max": 0.5065
+  },
+  "E4_levomilnacipran": {
+    "count": 3000,
+    "chiral_fraction": 0.65,
+    "score_mean": 0.1133,
+    "score_std": 0.0375,
+    "score_p90": 0.163,
+    "score_max": 0.4773
+  },
+  "E5_pdb7eu7_esketamine": {
+    "count": 500,
+    "chiral_fraction": 0.65,
+    "score_mean": 6.1504,
+    "score_std": 2.9075,
+    "score_p90": 8.5186,
+    "score_max": 9.7117
+  },
+  "E6_pdb4z2d_levofloxacin": {
+    "count": 500,
+    "chiral_fraction": 0.65,
+    "score_mean": 8.579,
+    "score_std": 3.0026,
+    "score_p90": 10.7706,
+    "score_max": 12.0076
+  }
+}

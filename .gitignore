@@ -53,6 +53,10 @@ docs/_build
 MANIFEST
 
 *.tif
+*.tiff
+*.pt
+*.ckpt
+encoded_*.pkl
 
 # Rever
 rever/

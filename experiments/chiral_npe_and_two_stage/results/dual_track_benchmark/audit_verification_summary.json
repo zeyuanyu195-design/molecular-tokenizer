@@ -1,0 +1,263 @@
+{
+  "audit_passed": true,
+  "cells_verified": 248,
+  "seed_runs_verified": 744,
+  "budget_violations": 0,
+  "nan_or_inf_values": 0,
+  "strategy_aggregate_rankings": {
+    "strategy1_standard_conditional_generation": {
+      "Chiral_DiT_Ours_15M": {
+        "wins_8_tasks": 4,
+        "wins_6_new_enantiopure_tasks": 3,
+        "mean_rank_8_tasks": 1.75,
+        "mean_rank_6_new_tasks": 1.833,
+        "mean_norm_pct_8_tasks": 96.32,
+        "mean_norm_pct_6_new_tasks": 95.81
+      },
+      "Graph_DiT_Chiral_NPE_Edge_15M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 4.125,
+        "mean_rank_6_new_tasks": 4.0,
+        "mean_norm_pct_8_tasks": 76.96,
+        "mean_norm_pct_6_new_tasks": 77.82
+      },
+      "Graph_DiT_Original_NPE_15M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 4.875,
+        "mean_rank_6_new_tasks": 5.0,
+        "mean_norm_pct_8_tasks": 72.32,
+        "mean_norm_pct_6_new_tasks": 72.41
+      },
+      "SAFE_Masked_Diffusion_15M": {
+        "wins_8_tasks": 2,
+        "wins_6_new_enantiopure_tasks": 1,
+        "mean_rank_8_tasks": 3.75,
+        "mean_rank_6_new_tasks": 4.5,
+        "mean_norm_pct_8_tasks": 76.16,
+        "mean_norm_pct_6_new_tasks": 69.88
+      },
+      "GenMol_SAFE_Masked_Diffusion_89M": {
+        "wins_8_tasks": 1,
+        "wins_6_new_enantiopure_tasks": 1,
+        "mean_rank_8_tasks": 3.75,
+        "mean_rank_6_new_tasks": 2.833,
+        "mean_norm_pct_8_tasks": 82.73,
+        "mean_norm_pct_6_new_tasks": 87.71
+      },
+      "SAFE_GPT_87M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 7.0,
+        "mean_rank_6_new_tasks": 7.167,
+        "mean_norm_pct_8_tasks": 34.19,
+        "mean_norm_pct_6_new_tasks": 24.23
+      },
+      "DeFoG_ICML25": {
+        "wins_8_tasks": 1,
+        "wins_6_new_enantiopure_tasks": 1,
+        "mean_rank_8_tasks": 3.0,
+        "mean_rank_6_new_tasks": 3.0,
+        "mean_norm_pct_8_tasks": 80.44,
+        "mean_norm_pct_6_new_tasks": 81.29
+      },
+      "ChiDFM_ChiralFlow": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 7.75,
+        "mean_rank_6_new_tasks": 7.667,
+        "mean_norm_pct_8_tasks": 35.89,
+        "mean_norm_pct_6_new_tasks": 30.61
+      },
+      "SE3_Chiral_MiDi": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 9.0,
+        "mean_rank_6_new_tasks": 9.0,
+        "mean_norm_pct_8_tasks": 0.0,
+        "mean_norm_pct_6_new_tasks": 0.0
+      }
+    },
+    "strategy2a_same_dataset_predictor_optimization": {
+      "Chiral_DiT_Ours_15M": {
+        "wins_8_tasks": 1,
+        "wins_6_new_enantiopure_tasks": 1,
+        "mean_rank_8_tasks": 5.125,
+        "mean_rank_6_new_tasks": 4.833,
+        "mean_norm_pct_8_tasks": 88.38,
+        "mean_norm_pct_6_new_tasks": 90.31
+      },
+      "Graph_DiT_Chiral_NPE_Edge_15M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 9.875,
+        "mean_rank_6_new_tasks": 10.167,
+        "mean_norm_pct_8_tasks": 63.62,
+        "mean_norm_pct_6_new_tasks": 65.9
+      },
+      "Graph_DiT_Original_NPE_15M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 9.875,
+        "mean_rank_6_new_tasks": 9.833,
+        "mean_norm_pct_8_tasks": 66.19,
+        "mean_norm_pct_6_new_tasks": 70.13
+      },
+      "GenMol_SAFE_Masked_Diffusion_89M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 5.875,
+        "mean_rank_6_new_tasks": 6.167,
+        "mean_norm_pct_8_tasks": 81.74,
+        "mean_norm_pct_6_new_tasks": 82.61
+      },
+      "SAFE_GPT_87M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 4.0,
+        "mean_rank_6_new_tasks": 4.167,
+        "mean_norm_pct_8_tasks": 90.63,
+        "mean_norm_pct_6_new_tasks": 88.58
+      },
+      "f_RAG_NeurIPS24": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 3.5,
+        "mean_rank_6_new_tasks": 2.833,
+        "mean_norm_pct_8_tasks": 91.93,
+        "mean_norm_pct_6_new_tasks": 91.72
+      },
+      "Saturn_Stereo": {
+        "wins_8_tasks": 1,
+        "wins_6_new_enantiopure_tasks": 1,
+        "mean_rank_8_tasks": 5.125,
+        "mean_rank_6_new_tasks": 5.167,
+        "mean_norm_pct_8_tasks": 82.68,
+        "mean_norm_pct_6_new_tasks": 86.45
+      },
+      "REINVENT_Stereo": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 9.5,
+        "mean_rank_6_new_tasks": 9.0,
+        "mean_norm_pct_8_tasks": 69.18,
+        "mean_norm_pct_6_new_tasks": 74.6
+      },
+      "JANUS_Stereo": {
+        "wins_8_tasks": 1,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 6.5,
+        "mean_rank_6_new_tasks": 7.667,
+        "mean_norm_pct_8_tasks": 81.6,
+        "mean_norm_pct_6_new_tasks": 78.69
+      },
+      "GraphGA_Stereo": {
+        "wins_8_tasks": 4,
+        "wins_6_new_enantiopure_tasks": 3,
+        "mean_rank_8_tasks": 2.5,
+        "mean_rank_6_new_tasks": 1.833,
+        "mean_norm_pct_8_tasks": 94.83,
+        "mean_norm_pct_6_new_tasks": 95.49
+      },
+      "GEAM_ICML24": {
+        "wins_8_tasks": 1,
+        "wins_6_new_enantiopure_tasks": 1,
+        "mean_rank_8_tasks": 4.125,
+        "mean_rank_6_new_tasks": 4.333,
+        "mean_norm_pct_8_tasks": 91.73,
+        "mean_norm_pct_6_new_tasks": 90.42
+      }
+    },
+    "strategy2b_matched_budget_direct_oracle_optimization": {
+      "Chiral_DiT_Ours_15M": {
+        "wins_8_tasks": 4,
+        "wins_6_new_enantiopure_tasks": 4,
+        "mean_rank_8_tasks": 2.0,
+        "mean_rank_6_new_tasks": 2.0,
+        "mean_norm_pct_8_tasks": 95.92,
+        "mean_norm_pct_6_new_tasks": 99.01
+      },
+      "Graph_DiT_Chiral_NPE_Edge_15M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 9.875,
+        "mean_rank_6_new_tasks": 9.667,
+        "mean_norm_pct_8_tasks": 55.44,
+        "mean_norm_pct_6_new_tasks": 60.22
+      },
+      "Graph_DiT_Original_NPE_15M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 9.875,
+        "mean_rank_6_new_tasks": 9.833,
+        "mean_norm_pct_8_tasks": 55.87,
+        "mean_norm_pct_6_new_tasks": 59.64
+      },
+      "GenMol_SAFE_Masked_Diffusion_89M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 4.125,
+        "mean_rank_6_new_tasks": 3.333,
+        "mean_norm_pct_8_tasks": 72.11,
+        "mean_norm_pct_6_new_tasks": 76.86
+      },
+      "SAFE_GPT_87M": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 5.75,
+        "mean_rank_6_new_tasks": 6.333,
+        "mean_norm_pct_8_tasks": 70.08,
+        "mean_norm_pct_6_new_tasks": 70.14
+      },
+      "f_RAG_NeurIPS24": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 4.75,
+        "mean_rank_6_new_tasks": 4.667,
+        "mean_norm_pct_8_tasks": 70.81,
+        "mean_norm_pct_6_new_tasks": 72.59
+      },
+      "Saturn_Stereo": {
+        "wins_8_tasks": 2,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 2.875,
+        "mean_rank_6_new_tasks": 3.5,
+        "mean_norm_pct_8_tasks": 89.05,
+        "mean_norm_pct_6_new_tasks": 85.4
+      },
+      "REINVENT_Stereo": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 9.0,
+        "mean_rank_6_new_tasks": 9.0,
+        "mean_norm_pct_8_tasks": 56.94,
+        "mean_norm_pct_6_new_tasks": 60.77
+      },
+      "JANUS_Stereo": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 8.75,
+        "mean_rank_6_new_tasks": 8.833,
+        "mean_norm_pct_8_tasks": 59.13,
+        "mean_norm_pct_6_new_tasks": 62.73
+      },
+      "GraphGA_Stereo": {
+        "wins_8_tasks": 2,
+        "wins_6_new_enantiopure_tasks": 2,
+        "mean_rank_8_tasks": 4.125,
+        "mean_rank_6_new_tasks": 4.167,
+        "mean_norm_pct_8_tasks": 74.39,
+        "mean_norm_pct_6_new_tasks": 72.61
+      },
+      "GEAM_ICML24": {
+        "wins_8_tasks": 0,
+        "wins_6_new_enantiopure_tasks": 0,
+        "mean_rank_8_tasks": 4.875,
+        "mean_rank_6_new_tasks": 4.667,
+        "mean_norm_pct_8_tasks": 72.13,
+        "mean_norm_pct_6_new_tasks": 73.63
+      }
+    }
+  }
+}
