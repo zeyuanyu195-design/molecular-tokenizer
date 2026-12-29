@@ -25,7 +25,7 @@ Unified codebase and complete experimental records for **Chiral NPE** (`3,000`-m
 
 ### 2.1 `Chiral NPE`: Preserving Stereochemistry Without an Edge Adjacency Table
 
-![Chiral NPE Propranolol Walkthrough](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/figures/fig_chiral_npe_propranolol_tokens_zh.png)
+![Chiral NPE Propranolol Walkthrough](experiments/chiral_npe_and_two_stage/results/dual_track_benchmark/figures/fig_chiral_npe_propranolol_tokens.png)
 
 Original graph NPE (`DemoDiff`, `|V| = 3,000`) compresses molecules to a median of `5` (mean `8.15`) motifs, but leaves cleaved attachment sites unnumbered—causing order-shuffled tetrahedral chirality reconstruction on `26,476` unseen `ChEMBL-35` chiral test molecules to drop to **`4.2%`**.
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -9,24 +9,24 @@
 <body class="bg-white text-slate-800 antialiased p-4 md:p-6 max-w-5xl mx-auto">
   <div class="space-y-4">
     <div class="border-b border-slate-200 pb-3">
-      <h1 class="text-lg md:text-xl font-bold text-slate-900">Chiral NPE &amp; Chiral DiT (15.43M) — 双赛道公平评测看板</h1>
+      <h1 class="text-lg md:text-xl font-bold text-slate-900">Chiral NPE &amp; Chiral DiT (15.43M) — Dual-Track Benchmark Explorer</h1>
       <p class="text-xs md:text-sm text-slate-600 mt-1">
-        分词表示：<strong>Chiral NPE</strong>（3,000 词表带编号连接位点，无额外边邻接表） · 两阶段架构：<strong>Chiral DiT</strong>（11.22M 无序基序集合扩散 + 4.22M 生成树位点指针网络）
+        Tokenization: <strong>Chiral NPE</strong> (3,000-motif vocabulary with numbered attachment sites, no edge adjacency table) &middot; Architecture: <strong>Chiral DiT</strong> (11.22M RoPE-free Motif-Set Diffusion + 4.22M Spanning-Tree Site Pointer)
       </p>
     </div>
 
     <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-200">
       <div class="flex flex-wrap items-center gap-1.5 text-xs" id="tabs">
-        <button data-tab="track1" class="px-3 py-1.5 rounded font-semibold bg-[#881E56] text-white">赛道一：标准条件生成 (13任务 0次查分)</button>
-        <button data-tab="track2" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">赛道二：同预算结构优化 (10任务 查分≤N)</button>
-        <button data-tab="clinical" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">临床单一对映体药 (冲破无手性上限)</button>
-        <button data-tab="ablation" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">15.4M 同参数骨干消融</button>
-        <button data-tab="tokenizer" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Chiral NPE 手性重构率</button>
+        <button data-tab="track1" class="px-3 py-1.5 rounded font-semibold bg-[#881E56] text-white">Track 1: Conditional Gen (13 Tasks, 0 Calls)</button>
+        <button data-tab="track2" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Track 2: Matched-Budget Opt (10 Tasks, &le; N)</button>
+        <button data-tab="clinical" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Clinical Enantiopure Drugs (vs Achiral Ceiling)</button>
+        <button data-tab="ablation" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">15.4M Controlled Backbone Ablation</button>
+        <button data-tab="tokenizer" class="px-3 py-1.5 rounded font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Chiral NPE Shuffled Exactness</button>
       </div>
       <div class="flex items-center gap-3 text-xs text-slate-500">
         <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#881E56"></span>Chiral DiT / Chiral NPE</span>
-        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#6A3D9A"></span>手性对比模型</span>
-        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#8C96A6"></span>无手性对比模型</span>
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#6A3D9A"></span>Stereo Baselines</span>
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm inline-block" style="background:#8C96A6"></span>Achiral Baselines</span>
       </div>
     </div>
 
@@ -37,68 +37,68 @@
   <script>
     const DATA = {
       track1: {
-        sub: "赛道一：标准条件生成（固定 N 条离线带标签数据微调，测试阶段 0 次调用打分函数，8 模型 × 13 任务 = 104 格平均相对最高分 %）",
+        sub: "Track 1 — Standard Conditional Generation (offline fine-tuning on fixed N pre-labeled molecules; 0 test-time scorer calls; 8 models x 13 tasks = 104 cells mean relative Top-10 %)",
         max: 100,
         items: [
-          { name: "Chiral DiT (我们, 15.4M)", val: 97.7, tag: "97.7% | 均排 #1.46 (9/13 第1) | 单连通率 93.7% | 手性占比 31.1%", color: "#881E56", bold: true },
-          { name: "GenMol (89M SAFE, ICML'25)", val: 72.3, tag: "72.3% | 均排 #3.54 | 单连通率 54.1% | 光谱 0.0 (无手性)", color: "#8C96A6" },
-          { name: "单阶段 Graph DiT + Chiral NPE (15.2M)", val: 68.3, tag: "68.3% | 均排 #3.62 | 单连通率 42.3% | 手性占比 42.9%", color: "#6A3D9A" },
-          { name: "原版 Graph DiT (15.0M, NeurIPS'24)", val: 56.9, tag: "56.9% | 均排 #4.69 | 单连通率 36.0% | 手性占比 5.5%", color: "#B88456" },
-          { name: "SAFE 掩码扩散 (同参 15.4M)", val: 50.9, tag: "50.9% | 均排 #4.38 | 单连通率 11.4% | 手性占比 0.0%", color: "#94A3B8" },
-          { name: "DeFoG (ICML'25 离散图流匹配)", val: 50.4, tag: "50.4% | 均排 #4.46 | 单连通率 32.2% | 手性占比 0.0%", color: "#334E68" },
-          { name: "ChiDFM (原子手性流)", val: 26.4, tag: "26.4% | 均排 #6.69 | 单连通率 12.1% | 手性占比 32.5%", color: "#4C8C86" },
-          { name: "SAFE-GPT (87.3M)", val: 24.5, tag: "24.5% | 均排 #7.15 | 单连通率 3.1% | 手性占比 22.7%", color: "#7BA3CC" }
+          { name: "Chiral DiT (Ours, 15.4M)", val: 97.7, tag: "97.7% | Mean Rank #1.46 (9/13 #1) | Connected Valid 93.7% | Chiral Share 31.1%", color: "#881E56", bold: true },
+          { name: "GenMol (89M SAFE, ICML'25)", val: 72.3, tag: "72.3% | Mean Rank #3.54 | Connected Valid 54.1% | Quantum CD 0.0 (achiral)", color: "#8C96A6" },
+          { name: "1-Stage Graph DiT + Chiral NPE (15.2M)", val: 68.3, tag: "68.3% | Mean Rank #3.62 | Connected Valid 42.3% | Chiral Share 42.9%", color: "#6A3D9A" },
+          { name: "Original Graph DiT (15.0M, NeurIPS'24)", val: 56.9, tag: "56.9% | Mean Rank #4.69 | Connected Valid 36.0% | Chiral Share 5.5%", color: "#B88456" },
+          { name: "SAFE Masked Diffusion (15.4M)", val: 50.9, tag: "50.9% | Mean Rank #4.38 | Connected Valid 11.4% | Chiral Share 0.0%", color: "#94A3B8" },
+          { name: "DeFoG (ICML'25 Discrete Flow)", val: 50.4, tag: "50.4% | Mean Rank #4.46 | Connected Valid 32.2% | Chiral Share 0.0%", color: "#334E68" },
+          { name: "ChiDFM (Atom Chiral Flow)", val: 26.4, tag: "26.4% | Mean Rank #6.69 | Connected Valid 12.1% | Chiral Share 32.5%", color: "#4C8C86" },
+          { name: "SAFE-GPT (87.3M)", val: 24.5, tag: "24.5% | Mean Rank #7.15 | Connected Valid 3.1% | Chiral Share 22.7%", color: "#7BA3CC" }
         ]
       },
       track2: {
-        sub: "赛道二：同预算结构优化（相同初始低分种子池计入预算，在线查分次数严格 <= N，11 模型 × 10 任务 = 110 格平均相对最高分 %）",
+        sub: "Track 2 — Matched-Budget Structure Optimization (identical initial seed pool counted inside N; online scorer calls <= N; 11 models x 10 tasks = 110 cells mean relative Top-10 %)",
         max: 100,
         items: [
-          { name: "Chiral DiT (我们, 15.4M)", val: 94.4, tag: "94.4% | 均排 #2.10 (第1) | 4 项临床真药 Top-1 = 1.000 精确找回", color: "#881E56", bold: true },
-          { name: "Saturn-Stereo (手性增强记忆 RL)", val: 88.5, tag: "88.5% | 均排 #3.00 | 1 项临床真药 Top-1 = 1.000", color: "#6A3D9A" },
-          { name: "GraphGA-Stereo (手性图遗传算法)", val: 79.4, tag: "79.4% | 均排 #3.60 | 局部物理爬山强，临床药骨架偏低", color: "#4B5563" },
-          { name: "GEAM (ICLR'24 动态片段 RL)", val: 73.3, tag: "73.3% | 均排 #5.10 | BRICS 片段队列 + GCN-SAC + GraphGA", color: "#6B84A8" },
-          { name: "f-RAG (NeurIPS'24 片段检索增强)", val: 71.9, tag: "71.9% | 均排 #5.10 | 动态硬/软片段词表检索注入", color: "#6B84A8" },
-          { name: "SAFE-GPT (87.3M)", val: 71.5, tag: "71.5% | 均排 #6.00 | 精英前缀重塑采样", color: "#7BA3CC" },
-          { name: "GenMol (89M SAFE, 无手性)", val: 67.7, tag: "67.7% | 均排 #4.50 | 受限于无手性 2D 理论上限，光谱 0.0", color: "#8C96A6" },
-          { name: "REINVENT-Stereo (PNAS Nexus'25)", val: 60.9, tag: "60.9% | 均排 #8.60 | 官方手性 SMILES Prior RL", color: "#334E68" },
-          { name: "JANUS-Stereo (PNAS Nexus'25)", val: 60.6, tag: "60.6% | 均排 #8.50 | 双种群立体感知 SELFIES 进化", color: "#334E68" },
-          { name: "单阶段 Graph DiT + Chiral NPE", val: 59.1, tag: "59.1% | 均排 #9.70 | 单阶段子图重掩码交界处易断链", color: "#6A3D9A" },
-          { name: "原版 Graph DiT (15.0M)", val: 57.8, tag: "57.8% | 均排 #9.80 | 无手性位点且单阶段易断链", color: "#B88456" }
+          { name: "Chiral DiT (Ours, 15.4M)", val: 94.4, tag: "94.4% | Mean Rank #2.10 (#1) | Exact Top-1 = 1.000 rediscovery on 4 clinical drugs", color: "#881E56", bold: true },
+          { name: "Saturn-Stereo (Augmented Memory RL)", val: 88.5, tag: "88.5% | Mean Rank #3.00 | Exact Top-1 = 1.000 rediscovery on 1 clinical drug", color: "#6A3D9A" },
+          { name: "GraphGA-Stereo (Chiral Graph GA)", val: 79.4, tag: "79.4% | Mean Rank #3.60 | Strong local physics hill-climb, lower drug scaffold similarity", color: "#4B5563" },
+          { name: "GEAM (ICLR'24 Dynamic Fragment RL)", val: 73.3, tag: "73.3% | Mean Rank #5.10 | BRICS motif queue + GCN-SAC RL + GraphGA", color: "#6B84A8" },
+          { name: "f-RAG (NeurIPS'24 Fragment RAG)", val: 71.9, tag: "71.9% | Mean Rank #5.10 | Hard/soft fragment retrieval injection on SAFE-GPT", color: "#6B84A8" },
+          { name: "SAFE-GPT (87.3M)", val: 71.5, tag: "71.5% | Mean Rank #6.00 | Elite prefix remodeling sampling", color: "#7BA3CC" },
+          { name: "GenMol (89M SAFE, achiral)", val: 67.7, tag: "67.7% | Mean Rank #4.50 | Capped by achiral 2D ceilings; Quantum CD = 0.0", color: "#8C96A6" },
+          { name: "REINVENT-Stereo (PNAS Nexus'25)", val: 60.9, tag: "60.9% | Mean Rank #8.60 | Official stereochemical SMILES Prior RL", color: "#334E68" },
+          { name: "JANUS-Stereo (PNAS Nexus'25)", val: 60.6, tag: "60.6% | Mean Rank #8.50 | Two-population stereochemical SELFIES evolution", color: "#334E68" },
+          { name: "1-Stage Graph DiT + Chiral NPE", val: 59.1, tag: "59.1% | Mean Rank #9.70 | Single-stage subgraph remasking fragments at boundaries", color: "#6A3D9A" },
+          { name: "Original Graph DiT (15.0M)", val: 57.8, tag: "57.8% | Mean Rank #9.80 | Unnumbered sites + single-stage boundary fragmentation", color: "#B88456" }
         ]
       },
       clinical: {
-        sub: "赛道二 6 项临床单一对映体药物 Top-10 手性相似度（对比无手性 2D 理论上限；* 表示 3/3 种子全部实现 Top-1 = 1.000 精确找回目标真药）",
+        sub: "Track 2 — Six Clinical Enantiopure Drugs Top-10 Chiral Tanimoto Similarity (* indicates Top-1 = 1.000 exact target drug rediscovery across all 3 seeds)",
         max: 1.0,
         items: [
-          { name: "右旋哌甲酯 (2手性中心, N=3,000) — Chiral DiT", val: 0.748, tag: "Top-10: 0.748* (Top-1 = 1.000) | Saturn: 0.732 | GenMol: 0.550 | 无手性上限: 0.595", color: "#881E56", bold: true },
-          { name: "青霉素 G (3手性中心, N=3,000) — Chiral DiT", val: 0.742, tag: "Top-10: 0.742* (Top-1 = 1.000) | Saturn: 0.544 | GenMol: 0.431 | 无手性上限: 0.571", color: "#881E56", bold: true },
-          { name: "(R)-左沙丁胺醇 (1手性中心, N=5,000) — Chiral DiT", val: 0.732, tag: "Top-10: 0.732* (Top-1 = 1.000) | Saturn: 0.759* | GenMol: 0.427 (Top-1=0.465撞上限)", color: "#881E56", bold: true },
-          { name: "左米那普仑 (2手性中心, N=3,000) — Chiral DiT", val: 0.731, tag: "Top-10: 0.731* (Top-1 = 1.000) | Saturn: 0.492 | GenMol: 0.467 | 无手性上限: 0.611", color: "#881E56", bold: true },
-          { name: "右美沙芬 (3桥环手性中心, N=3,000) — Chiral DiT", val: 0.531, tag: "Top-10: 0.531 (#1/11, Top-1 = 0.620 破上限 0.579) | Saturn: 0.431 | GenMol: 0.380", color: "#881E56", bold: true },
-          { name: "美雌醇 (5手性中心甾体, N=5,000) — Chiral DiT", val: 0.427, tag: "Top-10: 0.427 (破无手性上限 0.342) | Saturn: 0.555 | GenMol: 0.330 (Top-1=0.342撞上限)", color: "#881E56", bold: true }
+          { name: "Dexmethylphenidate (2c, N=3,000) — Chiral DiT", val: 0.748, tag: "Top-10: 0.748* (Top-1 = 1.000) | Saturn: 0.732 | GenMol: 0.550 | Achiral ceiling: 0.595", color: "#881E56", bold: true },
+          { name: "Penicillin G (3c, N=3,000) — Chiral DiT", val: 0.742, tag: "Top-10: 0.742* (Top-1 = 1.000) | Saturn: 0.544 | GenMol: 0.431 | Achiral ceiling: 0.571", color: "#881E56", bold: true },
+          { name: "(R)-Albuterol (1c, N=5,000) — Chiral DiT", val: 0.732, tag: "Top-10: 0.732* (Top-1 = 1.000) | Saturn: 0.759* | GenMol: 0.427 (Top-1=0.465 ceiling)", color: "#881E56", bold: true },
+          { name: "Levomilnacipran (2c, N=3,000) — Chiral DiT", val: 0.731, tag: "Top-10: 0.731* (Top-1 = 1.000) | Saturn: 0.492 | GenMol: 0.467 | Achiral ceiling: 0.611", color: "#881E56", bold: true },
+          { name: "Dextromethorphan (3c, N=3,000) — Chiral DiT", val: 0.531, tag: "Top-10: 0.531 (#1/11, Top-1 = 0.620 > 0.579 ceiling) | Saturn: 0.431 | GenMol: 0.380", color: "#881E56", bold: true },
+          { name: "Mestranol (5c steroid, N=5,000) — Chiral DiT", val: 0.427, tag: "Top-10: 0.427 (> 0.342 ceiling) | Saturn: 0.555 | GenMol: 0.330 (Top-1=0.342 ceiling)", color: "#881E56", bold: true }
         ]
       },
       ablation: {
-        sub: "Module 2：固定约 15.4M 参数量与 67.3 万 ChEMBL-35 预训练集（0 次查分），实心条 = 严格完整单分子率 (%)，浅底条 = 临床手性母核留存率 (%)",
+        sub: "Module 2 — Controlled ~15.4M Parameter & 673k ChEMBL-35 Backbone Ablation (0 scorer calls): solid bar = strict connected single-molecule %, translucent bar = clinical chiral core retention %",
         max: 100,
         items: [
-          { name: "Chiral DiT (两阶段 11.22M + 4.22M = 15.43M)", val: 95.8, bg: 93.6, tag: "完整单分子率 95.8% (无条件 96.3%) | 临床手性母核留存率 93.6%", color: "#881E56", bold: true },
-          { name: "单阶段 Graph DiT + Chiral NPE (15.24M)", val: 43.7, bg: 63.6, tag: "完整单分子率 43.7% (最大连通块 98.7%) | 临床手性母核留存率 63.6%", color: "#6A3D9A" },
-          { name: "原版 Graph DiT (15.03M, 原版无编号 NPE)", val: 36.5, bg: 17.1, tag: "完整单分子率 36.5% (最大连通块 100%) | 临床手性母核留存率 17.1%", color: "#B88456" },
-          { name: "GenMol (89M SAFE, 外部无手性对照)", val: 60.3, bg: 0.0, tag: "完整单分子率 60.3% | 临床手性母核留存率 0.0%", color: "#8C96A6" },
-          { name: "DeFoG (ICML'25 原子图流匹配)", val: 38.6, bg: 0.0, tag: "完整单分子率 38.6% | 临床手性母核留存率 0.0%", color: "#334E68" },
-          { name: "SAFE 掩码扩散 (同参 15.4M)", val: 12.6, bg: 0.0, tag: "完整单分子率 12.6% | 临床手性母核留存率 0.0%", color: "#94A3B8" }
+          { name: "Chiral DiT (2-Stage: 11.22M + 4.22M = 15.43M)", val: 95.8, bg: 93.6, tag: "Connected Valid 95.8% (uncond. 96.3%) | Clinical Chiral Core Retention 93.6%", color: "#881E56", bold: true },
+          { name: "1-Stage Graph DiT + Chiral NPE (15.24M)", val: 43.7, bg: 63.6, tag: "Connected Valid 43.7% (largest-comp. 98.7%) | Clinical Chiral Core Retention 63.6%", color: "#6A3D9A" },
+          { name: "Original Graph DiT (15.03M, Unported NPE)", val: 36.5, bg: 17.1, tag: "Connected Valid 36.5% (largest-comp. 100.0%) | Clinical Chiral Core Retention 17.1%", color: "#B88456" },
+          { name: "GenMol (89M SAFE, External Achiral Ref)", val: 60.3, bg: 0.0, tag: "Connected Valid 60.3% | Clinical Chiral Core Retention 0.0%", color: "#8C96A6" },
+          { name: "DeFoG (ICML'25 2D Discrete Flow)", val: 38.6, bg: 0.0, tag: "Connected Valid 38.6% | Clinical Chiral Core Retention 0.0%", color: "#334E68" },
+          { name: "SAFE Masked Diffusion (Matched 15.4M)", val: 12.6, bg: 0.0, tag: "Connected Valid 12.6% | Clinical Chiral Core Retention 0.0%", color: "#94A3B8" }
         ]
       },
       tokenizer: {
-        sub: "Module 1：ChEMBL-35 未见测试集 (89,792 条分子，|V| = 3,000) 随机打乱基序与边顺序后的手性精确重构率 (%)；浅底条为原版 NPE 对照",
+        sub: "Module 1 — Unseen ChEMBL-35 Test Set (89,792 molecules, |V| = 3,000) Order-Shuffled Tetrahedral Chirality Exactness % (translucent bar = Original NPE)",
         max: 100,
         items: [
-          { name: "全测试集四面体手性分子 (26,476 条)", val: 95.4, bg: 4.2, tag: "Chiral NPE: 95.4% (按原序与乱序完全一致) vs 原版 NPE: 4.2%", color: "#881E56", bold: true },
-          { name: ">= 3 个手性中心复杂分子 (9,687 条)", val: 95.9, bg: 2.8, tag: "Chiral NPE: 95.9% vs 原版 NPE: 2.8%", color: "#881E56", bold: true },
-          { name: "桥环 / 螺环刚性手性分子 (3,355 条)", val: 96.4, bg: 1.5, tag: "Chiral NPE: 96.4% vs 原版 NPE: 1.5%", color: "#881E56", bold: true },
-          { name: "Wikipedia 26 种临床单一对映体药", val: 92.3, bg: 11.5, tag: "Chiral NPE: 92.3% (24/24 碳手性药 100%，仅 2 种亚砜硫手性未进 3k 词表) vs 原版 NPE: 11.5%", color: "#881E56", bold: true }
+          { name: "All Chiral Test Molecules (n = 26,476)", val: 95.4, bg: 4.2, tag: "Chiral NPE: 95.4% (identical ordered & shuffled) vs Original NPE: 4.2%", color: "#881E56", bold: true },
+          { name: ">= 3 Stereocenters (n = 9,687)", val: 95.9, bg: 2.8, tag: "Chiral NPE: 95.9% vs Original NPE: 2.8%", color: "#881E56", bold: true },
+          { name: "Bridged / Spiro Chiral Rings (n = 3,355)", val: 96.4, bg: 1.5, tag: "Chiral NPE: 96.4% vs Original NPE: 1.5%", color: "#881E56", bold: true },
+          { name: "Wikipedia Clinical Enantiopure Drugs (n = 26)", val: 92.3, bg: 11.5, tag: "Chiral NPE: 92.3% (24/24 = 100% on carbon-chiral drugs; 2 chiral sulfoxides OOV) vs Original NPE: 11.5%", color: "#881E56", bold: true }
         ]
       }
     };

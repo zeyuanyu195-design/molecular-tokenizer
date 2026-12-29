@@ -1,16 +1,17 @@
-"""Export two standalone 1:1 slide-scale matrix figures for Slide 9 of the 9-page presentation.
+"""Export two standalone complete dual-track benchmark matrix figures (English by default).
 
-Figure 1A (Left half of Slide 9):
+Figure 1A:
   - Track 1 Complete Matrix: Standard Conditional Generation (0 test-time scorer calls)
   - 8 conditional models x 13 tested tasks + 3 summary columns (16 columns total)
 
-Figure 1B (Right half of Slide 9):
+Figure 1B:
   - Track 2 Complete Matrix: Matched-Budget Direct Scoring Optimization (online calls <= N)
   - 11 optimization models + Theoretical Achiral 2D Ceiling (12 rows) x 10 tasks + 2 summary columns (12 columns total)
 """
 from __future__ import annotations
 
 import json
+import os as _os
 import sys
 from pathlib import Path
 
@@ -21,7 +22,6 @@ from matplotlib.colors import LinearSegmentedColormap
 import matplotlib.pyplot as plt
 import numpy as np
 
-import os as _os
 _SKILL_DIR = _os.environ.get("NATURE_FIGURE_SCRIPTS", "")
 if _SKILL_DIR and Path(_SKILL_DIR).exists():
     if _SKILL_DIR not in sys.path:
@@ -39,20 +39,25 @@ HEAT_CMAP = LinearSegmentedColormap.from_list(
 )
 
 
-def apply_slide_matrix_style() -> None:
+def apply_slide_matrix_style(lang: str = "en") -> None:
+    fonts = (
+        ["Arial", "Helvetica", "DejaVu Sans", "sans-serif"]
+        if lang == "en"
+        else ["Microsoft YaHei", "SimHei", "Arial", "Helvetica", "sans-serif"]
+    )
     mpl.rcParams.update({
         "figure.facecolor": "#FFFFFF",
         "axes.facecolor": "#FFFFFF",
         "savefig.facecolor": "#FFFFFF",
         "font.family": "sans-serif",
-        "font.sans-serif": ["Microsoft YaHei", "SimHei", "Arial", "Helvetica", "sans-serif"],
+        "font.sans-serif": fonts,
         "svg.fonttype": "none",
         "pdf.fonttype": 42,
         "font.size": 6.2,
-        "axes.titlesize": 8.0,
+        "axes.titlesize": 7.8,
         "axes.labelsize": 6.4,
         "xtick.labelsize": 5.6,
-        "ytick.labelsize": 6.4,
+        "ytick.labelsize": 6.3,
         "legend.fontsize": 5.8,
         "text.color": "#1E293B",
         "axes.labelcolor": "#334155",
@@ -139,33 +144,62 @@ def draw_heatmap_panel(
     return im
 
 
-def build_track1_data(t_exp: dict, t_prev: dict):
-    s1_models = [
-        ("Chiral_DiT_Ours_15M", "Chiral DiT (我们 15.4M)"),
-        ("GenMol_SAFE_Masked_Diffusion_89M", "GenMol (89M SAFE)"),
-        ("Graph_DiT_Chiral_NPE_Edge_15M", "Graph DiT + Chiral NPE"),
-        ("Graph_DiT_Original_NPE_15M", "Graph DiT (原版 NPE)"),
-        ("SAFE_Masked_Diffusion_15M", "SAFE 扩散 (15.4M)"),
-        ("DeFoG_ICML25", "DeFoG (ICML'25)"),
-        ("ChiDFM_ChiralFlow", "ChiDFM (原子手性流)"),
-        ("SAFE_GPT_87M", "SAFE-GPT (87.3M)"),
-    ]
-    s1_tasks = [
-        (t_exp, "E1_dextromethorphan", "E1\n右美"),
-        (t_exp, "E2_benzylpenicillin", "E2\n青霉素"),
-        (t_exp, "E3_dexmethylphenidate", "E3\n哌甲酯"),
-        (t_exp, "E4_levomilnacipran", "E4\n米那"),
-        (t_exp, "E5_pdb7eu7_esketamine", "E5\n7EU7"),
-        (t_exp, "E6_pdb4z2d_levofloxacin", "E6\n4Z2D"),
-        (t_exp, "fp_albuterol", "沙丁\n(5k)"),
-        (t_exp, "fp_mestranol", "美雌\n(5k)"),
-        (t_prev, "stereoatlas_bace1", "BACE1\n悬崖"),
-        (t_prev, "quantum_cd_n1000", "光谱\n(1k)"),
-        (t_prev, "quantum_cd_n200", "光谱\n(200)"),
-        (t_prev, "smina_4lde_n1000", "4LDE\n(1k)"),
-        (t_prev, "smina_4lde_n100", "4LDE\n(100)"),
-    ]
-    s1_sum_cols = ["13任务\n相对分", "单连通\n完整率", "含手性\n占比%"]
+def build_track1_data(t_exp: dict, t_prev: dict, lang: str = "en"):
+    if lang == "en":
+        s1_models = [
+            ("Chiral_DiT_Ours_15M", "Chiral DiT (Ours, 15.4M)"),
+            ("GenMol_SAFE_Masked_Diffusion_89M", "GenMol (89M SAFE)"),
+            ("Graph_DiT_Chiral_NPE_Edge_15M", "Graph DiT + Chiral NPE"),
+            ("Graph_DiT_Original_NPE_15M", "Graph DiT (Orig. NPE)"),
+            ("SAFE_Masked_Diffusion_15M", "SAFE Diff. (15.4M)"),
+            ("DeFoG_ICML25", "DeFoG (ICML'25)"),
+            ("ChiDFM_ChiralFlow", "ChiDFM (Atom Flow)"),
+            ("SAFE_GPT_87M", "SAFE-GPT (87.3M)"),
+        ]
+        s1_tasks = [
+            (t_exp, "E1_dextromethorphan", "E1\nDXM"),
+            (t_exp, "E2_benzylpenicillin", "E2\nPenG"),
+            (t_exp, "E3_dexmethylphenidate", "E3\nd-MPH"),
+            (t_exp, "E4_levomilnacipran", "E4\nLevom."),
+            (t_exp, "E5_pdb7eu7_esketamine", "E5\n7EU7"),
+            (t_exp, "E6_pdb4z2d_levofloxacin", "E6\n4Z2D"),
+            (t_exp, "fp_albuterol", "Albut.\n(5k)"),
+            (t_exp, "fp_mestranol", "Mestr.\n(5k)"),
+            (t_prev, "stereoatlas_bace1", "BACE1\nCliff"),
+            (t_prev, "quantum_cd_n1000", "Q-CD\n(1k)"),
+            (t_prev, "quantum_cd_n200", "Q-CD\n(200)"),
+            (t_prev, "smina_4lde_n1000", "4LDE\n(1k)"),
+            (t_prev, "smina_4lde_n100", "4LDE\n(100)"),
+        ]
+        s1_sum_cols = ["13-Task\nRel. %", "Conn.\nValid %", "Chiral\nMol %"]
+    else:
+        s1_models = [
+            ("Chiral_DiT_Ours_15M", "Chiral DiT (我们 15.4M)"),
+            ("GenMol_SAFE_Masked_Diffusion_89M", "GenMol (89M SAFE)"),
+            ("Graph_DiT_Chiral_NPE_Edge_15M", "Graph DiT + Chiral NPE"),
+            ("Graph_DiT_Original_NPE_15M", "Graph DiT (原版 NPE)"),
+            ("SAFE_Masked_Diffusion_15M", "SAFE 扩散 (15.4M)"),
+            ("DeFoG_ICML25", "DeFoG (ICML'25)"),
+            ("ChiDFM_ChiralFlow", "ChiDFM (原子手性流)"),
+            ("SAFE_GPT_87M", "SAFE-GPT (87.3M)"),
+        ]
+        s1_tasks = [
+            (t_exp, "E1_dextromethorphan", "E1\n右美"),
+            (t_exp, "E2_benzylpenicillin", "E2\n青霉素"),
+            (t_exp, "E3_dexmethylphenidate", "E3\n哌甲酯"),
+            (t_exp, "E4_levomilnacipran", "E4\n米那"),
+            (t_exp, "E5_pdb7eu7_esketamine", "E5\n7EU7"),
+            (t_exp, "E6_pdb4z2d_levofloxacin", "E6\n4Z2D"),
+            (t_exp, "fp_albuterol", "沙丁\n(5k)"),
+            (t_exp, "fp_mestranol", "美雌\n(5k)"),
+            (t_prev, "stereoatlas_bace1", "BACE1\n悬崖"),
+            (t_prev, "quantum_cd_n1000", "光谱\n(1k)"),
+            (t_prev, "quantum_cd_n200", "光谱\n(200)"),
+            (t_prev, "smina_4lde_n1000", "4LDE\n(1k)"),
+            (t_prev, "smina_4lde_n100", "4LDE\n(100)"),
+        ]
+        s1_sum_cols = ["13任务\n相对分", "单连通\n完整率", "含手性\n占比%"]
+
     col_labels = [lbl for _, _, lbl in s1_tasks] + s1_sum_cols
     row_labels = [lb for _, lb in s1_models]
 
@@ -210,34 +244,65 @@ def build_track1_data(t_exp: dict, t_prev: dict):
     return row_labels, col_labels, norm, txt, win
 
 
-def build_track2_data(t_exp: dict, t_prev: dict):
-    s2_models = [
-        ("Chiral_DiT_Ours_15M", "Chiral DiT (我们 15.4M)"),
-        ("Saturn_Stereo", "Saturn-Stereo"),
-        ("GraphGA_Stereo", "GraphGA-Stereo"),
-        ("GEAM_ICML24", "GEAM (ICML'24)"),
-        ("f_RAG_NeurIPS24", "f-RAG (NeurIPS'24)"),
-        ("SAFE_GPT_87M", "SAFE-GPT (87.3M)"),
-        ("GenMol_SAFE_Masked_Diffusion_89M", "GenMol (89M SAFE)"),
-        ("REINVENT_Stereo", "REINVENT-Stereo (PNAS'25)"),
-        ("JANUS_Stereo", "JANUS-Stereo (PNAS'25)"),
-        ("Graph_DiT_Chiral_NPE_Edge_15M", "Graph DiT + Chiral NPE"),
-        ("Graph_DiT_Original_NPE_15M", "Graph DiT (原版 NPE)"),
-    ]
-    s2_tasks = [
-        (t_exp, "E1_dextromethorphan", "E1\n右美\n(3k)", 0.579),
-        (t_exp, "E2_benzylpenicillin", "E2\n青霉素\n(3k)", 0.571),
-        (t_exp, "E3_dexmethylphenidate", "E3\n哌甲酯\n(3k)", 0.595),
-        (t_exp, "E4_levomilnacipran", "E4\n米那\n(3k)", 0.611),
-        (t_exp, "E5_pdb7eu7_esketamine", "E5\n7EU7\n(500)", None),
-        (t_exp, "E6_pdb4z2d_levofloxacin", "E6\n4Z2D\n(500)", None),
-        (t_exp, "fp_albuterol", "沙丁\n(5k)", 0.465),
-        (t_exp, "fp_mestranol", "美雌\n(5k)", 0.342),
-        (t_prev, "quantum_cd_n200", "光谱\n(200)", 0.0),
-        (t_prev, "smina_4lde_n100", "4LDE\n(100)", None),
-    ]
-    col_labels = [lbl for _, _, lbl, _ in s2_tasks] + ["10任务\n相对分", "10任务\n均排"]
-    row_labels = [lb for _, lb in s2_models] + ["无手性2D理论上限"]
+def build_track2_data(t_exp: dict, t_prev: dict, lang: str = "en"):
+    if lang == "en":
+        s2_models = [
+            ("Chiral_DiT_Ours_15M", "Chiral DiT (Ours, 15.4M)"),
+            ("Saturn_Stereo", "Saturn-Stereo"),
+            ("GraphGA_Stereo", "GraphGA-Stereo"),
+            ("GEAM_ICML24", "GEAM (ICLR'24)"),
+            ("f_RAG_NeurIPS24", "f-RAG (NeurIPS'24)"),
+            ("SAFE_GPT_87M", "SAFE-GPT (87.3M)"),
+            ("GenMol_SAFE_Masked_Diffusion_89M", "GenMol (89M SAFE)"),
+            ("REINVENT_Stereo", "REINVENT-Stereo (PNAS'25)"),
+            ("JANUS_Stereo", "JANUS-Stereo (PNAS'25)"),
+            ("Graph_DiT_Chiral_NPE_Edge_15M", "Graph DiT + Chiral NPE"),
+            ("Graph_DiT_Original_NPE_15M", "Graph DiT (Orig. NPE)"),
+        ]
+        s2_tasks = [
+            (t_exp, "E1_dextromethorphan", "E1\nDXM\n(3k)", 0.579),
+            (t_exp, "E2_benzylpenicillin", "E2\nPenG\n(3k)", 0.571),
+            (t_exp, "E3_dexmethylphenidate", "E3\nd-MPH\n(3k)", 0.595),
+            (t_exp, "E4_levomilnacipran", "E4\nLevom.\n(3k)", 0.611),
+            (t_exp, "E5_pdb7eu7_esketamine", "E5\n7EU7\n(500)", None),
+            (t_exp, "E6_pdb4z2d_levofloxacin", "E6\n4Z2D\n(500)", None),
+            (t_exp, "fp_albuterol", "Albut.\n(5k)", 0.465),
+            (t_exp, "fp_mestranol", "Mestr.\n(5k)", 0.342),
+            (t_prev, "quantum_cd_n200", "Q-CD\n(200)", 0.0),
+            (t_prev, "smina_4lde_n100", "4LDE\n(100)", None),
+        ]
+        col_labels = [lbl for _, _, lbl, _ in s2_tasks] + ["10-Task\nRel. %", "10-Task\nRank"]
+        ceil_lbl = "Achiral 2D Ceiling"
+    else:
+        s2_models = [
+            ("Chiral_DiT_Ours_15M", "Chiral DiT (我们 15.4M)"),
+            ("Saturn_Stereo", "Saturn-Stereo"),
+            ("GraphGA_Stereo", "GraphGA-Stereo"),
+            ("GEAM_ICML24", "GEAM (ICML'24)"),
+            ("f_RAG_NeurIPS24", "f-RAG (NeurIPS'24)"),
+            ("SAFE_GPT_87M", "SAFE-GPT (87.3M)"),
+            ("GenMol_SAFE_Masked_Diffusion_89M", "GenMol (89M SAFE)"),
+            ("REINVENT_Stereo", "REINVENT-Stereo (PNAS'25)"),
+            ("JANUS_Stereo", "JANUS-Stereo (PNAS'25)"),
+            ("Graph_DiT_Chiral_NPE_Edge_15M", "Graph DiT + Chiral NPE"),
+            ("Graph_DiT_Original_NPE_15M", "Graph DiT (原版 NPE)"),
+        ]
+        s2_tasks = [
+            (t_exp, "E1_dextromethorphan", "E1\n右美\n(3k)", 0.579),
+            (t_exp, "E2_benzylpenicillin", "E2\n青霉素\n(3k)", 0.571),
+            (t_exp, "E3_dexmethylphenidate", "E3\n哌甲酯\n(3k)", 0.595),
+            (t_exp, "E4_levomilnacipran", "E4\n米那\n(3k)", 0.611),
+            (t_exp, "E5_pdb7eu7_esketamine", "E5\n7EU7\n(500)", None),
+            (t_exp, "E6_pdb4z2d_levofloxacin", "E6\n4Z2D\n(500)", None),
+            (t_exp, "fp_albuterol", "沙丁\n(5k)", 0.465),
+            (t_exp, "fp_mestranol", "美雌\n(5k)", 0.342),
+            (t_prev, "quantum_cd_n200", "光谱\n(200)", 0.0),
+            (t_prev, "smina_4lde_n100", "4LDE\n(100)", None),
+        ]
+        col_labels = [lbl for _, _, lbl, _ in s2_tasks] + ["10任务\n相对分", "10任务\n均排"]
+        ceil_lbl = "无手性2D理论上限"
+
+    row_labels = [lb for _, lb in s2_models] + [ceil_lbl]
 
     n_r, n_c = len(row_labels), len(col_labels)
     norm = np.full((n_r, n_c), np.nan, dtype=float)
@@ -282,23 +347,19 @@ def build_track2_data(t_exp: dict, t_prev: dict):
     return row_labels, col_labels, norm, txt, win
 
 
-def export_split_figures(rep_exp: dict, rep_prev: dict, report_dir: Path) -> None:
-    apply_slide_matrix_style()
+def export_split_figures(rep_exp: dict, rep_prev: dict, out_dir: Path, lang: str = "en") -> None:
+    apply_slide_matrix_style(lang=lang)
     t_exp = rep_exp["tasks"]
     t_prev = rep_prev["tasks"]
 
-    # Shared vertical axes bounds so left & right matrices align to 0.00 pt on Slide 9
     ax_bottom = 0.132
     ax_height = 0.793
 
-    # -------------------------------------------------------------------------
-    # Figure 1A: Track 1 (Left Half of Slide 9: 6.38" x 5.86")
-    # -------------------------------------------------------------------------
-    r1_labels, c1_labels, norm1, txt1, win1 = build_track1_data(t_exp, t_prev)
-    out_a = report_dir / "向刘老师汇报_图1A_赛道一完整结果矩阵"
+    r1_labels, c1_labels, norm1, txt1, win1 = build_track1_data(t_exp, t_prev, lang=lang)
+    out_a = out_dir / "fig_track1_complete_matrix_8x13"
 
-    fig_a = plt.figure(figsize=(6.38, 5.86), dpi=600, facecolor="#FFFFFF")
-    ax_a = fig_a.add_axes([0.194, ax_bottom, 0.794, ax_height])
+    fig_a = plt.figure(figsize=(6.55, 5.86), dpi=600, facecolor="#FFFFFF")
+    ax_a = fig_a.add_axes([0.212, ax_bottom, 0.776, ax_height])
     draw_heatmap_panel(
         ax_a,
         r1_labels,
@@ -311,8 +372,10 @@ def export_split_figures(rep_exp: dict, rep_prev: dict, report_dir: Path) -> Non
         ref_row_idx=None,
     )
     ax_a.set_title(
-        "赛道一：标准条件生成（测试 0 次查分，8 模型 × 13 任务 Top-10 均值）",
-        fontsize=8.0,
+        "Track 1: Standard Conditional Generation (0 Test-Time Calls, 8 Models x 13 Tasks Top-10)"
+        if lang == "en"
+        else "赛道一：标准条件生成（测试 0 次查分，8 模型 × 13 任务 Top-10 均值）",
+        fontsize=7.5,
         fontweight="bold",
         pad=8,
     )
@@ -327,10 +390,12 @@ def export_split_figures(rep_exp: dict, rep_prev: dict, report_dir: Path) -> Non
         va="bottom",
     )
     fig_a.text(
-        0.194,
+        0.032,
         0.022,
-        "注：单元格为严格单分子 Top-10 均值；末三列汇总 13 任务相对分、单连通率及手性占比（ChEMBL 自然占比 29.1%）。",
-        fontsize=5.55,
+        "Note: Strict single-molecule Top-10 means; right 3 cols summarize 13-task relative %, connected validity & chiral share (ChEMBL: 29.1%)."
+        if lang == "en"
+        else "注：单元格为严格单分子 Top-10 均值；末三列汇总 13 任务相对分、单连通率及手性占比（ChEMBL 自然占比 29.1%）。",
+        fontsize=5.45,
         color="#475569",
         ha="left",
         va="bottom",
@@ -347,14 +412,11 @@ def export_split_figures(rep_exp: dict, rep_prev: dict, report_dir: Path) -> Non
     fig_a.savefig(str(out_a.with_suffix(".png")), dpi=600)
     plt.close(fig_a)
 
-    # -------------------------------------------------------------------------
-    # Figure 1B: Track 2 (Right Half of Slide 9: 6.08" x 5.86")
-    # -------------------------------------------------------------------------
-    r2_labels, c2_labels, norm2, txt2, win2 = build_track2_data(t_exp, t_prev)
-    out_b = report_dir / "向刘老师汇报_图1B_赛道二完整结果矩阵"
+    r2_labels, c2_labels, norm2, txt2, win2 = build_track2_data(t_exp, t_prev, lang=lang)
+    out_b = out_dir / "fig_track2_complete_matrix_11x10"
 
-    fig_b = plt.figure(figsize=(6.08, 5.86), dpi=600, facecolor="#FFFFFF")
-    ax_b = fig_b.add_axes([0.232, ax_bottom, 0.756, ax_height])
+    fig_b = plt.figure(figsize=(6.35, 5.86), dpi=600, facecolor="#FFFFFF")
+    ax_b = fig_b.add_axes([0.246, ax_bottom, 0.742, ax_height])
     draw_heatmap_panel(
         ax_b,
         r2_labels,
@@ -363,12 +425,14 @@ def export_split_figures(rep_exp: dict, rep_prev: dict, report_dir: Path) -> Non
         txt2,
         win2,
         ours_row_idx=0,
-        cell_fontsize=6.25,
+        cell_fontsize=6.20,
         ref_row_idx=len(r2_labels) - 1,
     )
     ax_b.set_title(
-        "赛道二：同预算结构优化（查分 ≤ N，11 模型 × 10 任务 Top-10 均值）",
-        fontsize=8.0,
+        "Track 2: Matched-Budget Structure Optimization (Calls <= N, 11 Models x 10 Tasks Top-10)"
+        if lang == "en"
+        else "赛道二：同预算结构优化（查分 ≤ N，11 模型 × 10 任务 Top-10 均值）",
+        fontsize=7.35,
         fontweight="bold",
         pad=8,
     )
@@ -383,10 +447,12 @@ def export_split_figures(rep_exp: dict, rep_prev: dict, report_dir: Path) -> Non
         va="bottom",
     )
     fig_b.text(
-        0.232,
+        0.032,
         0.022,
-        "注：* 表示 Top-1 = 1.0 精确找回目标真药；底部红字行为丢失手性时无手性 2D 模型的理论相似度上限。",
-        fontsize=5.55,
+        "Note: * indicates Top-1 = 1.000 exact target drug rediscovery (3/3 seeds); bottom red row shows theoretical achiral 2D ceiling."
+        if lang == "en"
+        else "注：* 表示 Top-1 = 1.0 精确找回目标真药；底部红字行为丢失手性时无手性 2D 模型的理论相似度上限。",
+        fontsize=5.45,
         color="#475569",
         ha="left",
         va="bottom",
@@ -405,15 +471,15 @@ def export_split_figures(rep_exp: dict, rep_prev: dict, report_dir: Path) -> Non
 
 
 def main() -> None:
-    exp_dir = Path(r"D:\molecule\server_results\enantiopure_expanded_fair_benchmark")
-    prev_dir = Path(r"D:\molecule\server_results\fair_chiral_dit_comparison")
-    report_dir = Path(r"D:\molecule\汇报材料")
-    report_dir.mkdir(parents=True, exist_ok=True)
+    here = Path(__file__).resolve().parent
+    dual_dir = here / "results" / "dual_track_benchmark"
+    figs_dir = dual_dir / "figures"
+    figs_dir.mkdir(parents=True, exist_ok=True)
 
-    rep_exp = json.loads((exp_dir / "enantiopure_expanded_full_report.json").read_text(encoding="utf-8"))
-    rep_prev = json.loads((prev_dir / "fair_comparison_full_report.json").read_text(encoding="utf-8"))
-    export_split_figures(rep_exp, rep_prev, report_dir)
-    print("SPLIT_SLIDE9_MATRICES_OK")
+    rep_exp = json.loads((dual_dir / "enantiopure_expanded_full_report.json").read_text(encoding="utf-8"))
+    rep_prev = json.loads((dual_dir / "fair_comparison_full_report.json").read_text(encoding="utf-8"))
+    export_split_figures(rep_exp, rep_prev, figs_dir, lang="en")
+    print("SPLIT_MATRICES_ENGLISH_FIGURES_OK")
 
 
 if __name__ == "__main__":

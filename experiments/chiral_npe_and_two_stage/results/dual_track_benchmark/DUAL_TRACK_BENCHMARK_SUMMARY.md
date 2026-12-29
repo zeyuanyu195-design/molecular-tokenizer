@@ -25,6 +25,8 @@ To prevent conflating offline supervised conditional generation with online orac
 | **Original NPE** (`DemoDiff` 3k, unported) | `5` / `8.15` | `3.45×` | `94.73%` | `4.20%` | `2.8%` | `1.5%` | `3 / 26 (11.5%)` |
 | **Chiral NPE** (`vocab_3k.json`, numbered sites, no edge table) | `10` / `11.07` | `2.54×` | **`95.14%`** | **`95.37%` (`95.4%`)** | **`95.9%`** | **`96.4%`** | **`24 / 26 (92.3%)`** *(24/24 = 100% on carbon-chiral drugs)* |
 
+![Chiral NPE Tokenization Walkthrough](figures/fig_chiral_npe_propranolol_tokens.png)
+
 ### 2.2 Controlled `~15.4M` Backbone Ablation (`673,006` ChEMBL-35 Train Molecules, `0` Scoring Calls)
 
 | Model Architecture | Parameters | Unconditional Strict Connected Valid (%) | 8-Task Conditional Strict Connected Valid (%) | Clinical Chiral Core Retention (%) |

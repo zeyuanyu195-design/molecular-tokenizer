@@ -412,7 +412,7 @@ def draw_panel_d_track1_domains(ax: plt.Axes, rep_exp: dict, rep_prev: dict, lan
     ax.set_yticks([0, 25, 50, 75, 100])
     ax.set_ylabel("Normalized Top-10 (%)" if lang == "en" else "相对最高分 (%)")
     ax.set_title(
-        "Track 1 Representative Tasks (All 8 Models; Ranked #1 on 9 / 13)"
+        "Track 1 Representative Tasks (8 Models; #1 on 9/13)"
         if lang == "en"
         else "赛道一代表任务：8个模型全对比（13项任务中9项第1）",
         fontweight="bold", pad=6,
@@ -427,7 +427,7 @@ def draw_panel_e_track2_board(ax: plt.Axes, rep_exp: dict, rep_prev: dict, lang:
         ("Chiral_DiT_Ours_15M", "Chiral DiT (15.4M)" if lang == "en" else "Chiral DiT (我们)", PAL["ours"]),
         ("Saturn_Stereo", "Saturn-Stereo", PAL["plum"]),
         ("GraphGA_Stereo", "GraphGA-Stereo", PAL["navy"]),
-        ("GEAM_ICML24", "GEAM (ICML'24)", PAL["steel"]),
+        ("GEAM_ICML24", "GEAM (ICLR'24)", PAL["steel"]),
         ("f_RAG_NeurIPS24", "f-RAG (NeurIPS'24)", PAL["steel"]),
         ("SAFE_GPT_87M", "SAFE-GPT (87M)", PAL["steel"]),
         ("GenMol_SAFE_Masked_Diffusion_89M", "GenMol (89M achiral)" if lang == "en" else "GenMol (89M 无手性)", PAL["gray"]),
@@ -593,37 +593,31 @@ def render_master_figure(rep_m1: dict, rep_m2: dict, rep_exp: dict, rep_prev: di
 
     fig.savefig(str(out_base.with_suffix(".pdf")))
     fig.savefig(str(out_base.with_suffix(".png")), dpi=600)
+    fig.savefig(str(out_base.with_suffix(".svg")))
     if full_vector:
-        fig.savefig(str(out_base.with_suffix(".svg")))
         fig.savefig(str(out_base.with_suffix(".tiff")), dpi=600)
     plt.close(fig)
 
 
 def main() -> None:
-    fp_dir = Path(r"D:\molecule\server_results\chiral_npe_first_principles")
-    exp_dir = Path(r"D:\molecule\server_results\enantiopure_expanded_fair_benchmark")
-    prev_dir = Path(r"D:\molecule\server_results\fair_chiral_dit_comparison")
-    report_dir = Path(r"D:\molecule\汇报材料")
-    report_dir.mkdir(parents=True, exist_ok=True)
+    here = Path(__file__).resolve().parent
+    fp_dir = here / "results" / "chiral_npe_first_principles"
+    dual_dir = here / "results" / "dual_track_benchmark"
+    figs_dir = dual_dir / "figures"
+    figs_dir.mkdir(parents=True, exist_ok=True)
 
     rep_m1 = json.loads((fp_dir / "module1_tokenizer_report.json").read_text(encoding="utf-8"))
     rep_m2 = json.loads((fp_dir / "module2_backbone_ablation_report.json").read_text(encoding="utf-8"))
-    rep_exp = json.loads((exp_dir / "enantiopure_expanded_full_report.json").read_text(encoding="utf-8"))
-    rep_prev = json.loads((prev_dir / "fair_comparison_full_report.json").read_text(encoding="utf-8"))
+    rep_exp = json.loads((dual_dir / "enantiopure_expanded_full_report.json").read_text(encoding="utf-8"))
+    rep_prev = json.loads((dual_dir / "fair_comparison_full_report.json").read_text(encoding="utf-8"))
 
     render_master_figure(
         rep_m1, rep_m2, rep_exp, rep_prev,
-        lang="zh",
-        out_base=report_dir / "向刘老师汇报_全流程实验结果直观总图",
+        lang="en",
+        out_base=figs_dir / "fig_pipeline_and_dual_track_overview",
         full_vector=False,
     )
-    render_master_figure(
-        rep_m1, rep_m2, rep_exp, rep_prev,
-        lang="en",
-        out_base=exp_dir / "fig_liugang_pipeline_and_results_overview",
-        full_vector=True,
-    )
-    print("LIUGANG_PIPELINE_OVERVIEW_FIGURES_OK")
+    print("PIPELINE_OVERVIEW_ENGLISH_FIGURE_OK")
 
 
 if __name__ == "__main__":
